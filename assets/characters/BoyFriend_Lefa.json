@@ -1,0 +1,190 @@
+{
+    "animations": [
+        {
+            "loop": false,
+            "offsets": [
+                -55,
+                -47
+            ],
+            "anim": "idle",
+            "fps": 24,
+            "name": "BF idle dance",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -77,
+                -20
+            ],
+            "anim": "singUP",
+            "fps": 24,
+            "name": "BF NOTE UP0",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -56,
+                -48
+            ],
+            "anim": "singLEFT",
+            "fps": 24,
+            "name": "BF NOTE LEFT0",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -55,
+                -45
+            ],
+            "anim": "singRIGHT",
+            "fps": 24,
+            "name": "BF NOTE RIGHT0",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -32,
+                -102
+            ],
+            "anim": "singDOWN",
+            "fps": 24,
+            "name": "BF NOTE DOWN0",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -115,
+                -50
+            ],
+            "anim": "singUPmiss",
+            "fps": 24,
+            "name": "BF NOTE UP MISS",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -69,
+                -54
+            ],
+            "anim": "singLEFTmiss",
+            "fps": 24,
+            "name": "BF NOTE LEFT MISS",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -117,
+                -51
+            ],
+            "anim": "singRIGHTmiss",
+            "fps": 24,
+            "name": "BF NOTE RIGHT MISS",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -91,
+                -96
+            ],
+            "anim": "singDOWNmiss",
+            "fps": 24,
+            "name": "BF NOTE DOWN MISS",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -53,
+                -41
+            ],
+            "anim": "hey",
+            "fps": 24,
+            "name": "BF HEY",
+            "indices": []
+        },
+        {
+            "loop": true,
+            "offsets": [
+                -56,
+                -46
+            ],
+            "anim": "scared",
+            "fps": 24,
+            "name": "BF idle shaking",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -37,
+                -28
+            ],
+            "anim": "hit",
+            "fps": 24,
+            "name": "BF hit",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -97,
+                -83
+            ],
+            "anim": "pre-attack",
+            "fps": 24,
+            "name": "bf pre attack",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                239,
+                223
+            ],
+            "anim": "attack",
+            "fps": 24,
+            "name": "boyfriend attack",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -58,
+                -60
+            ],
+            "anim": "dodge",
+            "fps": 24,
+            "name": "boyfriend dodge",
+            "indices": []
+        }
+    ],
+    "vocals_file": "",
+    "no_antialiasing": false,
+    "image": "characters/lefa/BoyFriend_Assets",
+    "position": [
+        1240,
+        600
+    ],
+    "healthicon": "bf",
+    "flip_x": true,
+    "healthbar_colors": [
+        48,
+        176,
+        209
+    ],
+    "camera_position": [
+        0,
+        150
+    ],
+    "sing_duration": 4,
+    "scale": 0.875,
+    "_editor_isPlayer": true
+}

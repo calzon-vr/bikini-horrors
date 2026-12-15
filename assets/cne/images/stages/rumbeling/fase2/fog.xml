@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Tex-Packer-EX v0.7.1 https://kitzsh.github.io/tex-packer-ex
+-->
+<TextureAtlas imagePath="fog.png" width="4865" height="4144">
+  <SubTexture name="Símbolo 4 instancia 10000" x="2447" y="2468"  width="2206" height="1491" frameX="-76" frameY="-7" frameWidth="2470" frameHeight="1561"/>
+  <SubTexture name="Símbolo 4 instancia 10001" x="2447" y="2468"  width="2206" height="1491" frameX="-76" frameY="-7" frameWidth="2470" frameHeight="1561"/>
+  <SubTexture name="Símbolo 4 instancia 10002" x="1" y="1"  width="2446" height="1429" frameX="-7" frameY="-124" frameWidth="2470" frameHeight="1561"/>
+  <SubTexture name="Símbolo 4 instancia 10003" x="1" y="1"  width="2446" height="1429" frameX="-7" frameY="-124" frameWidth="2470" frameHeight="1561"/>
+  <SubTexture name="Símbolo 4 instancia 10004" x="2449" y="1"  width="2415" height="1226" frameX="-42" frameY="-275" frameWidth="2470" frameHeight="1561"/>
+  <SubTexture name="Símbolo 4 instancia 10005" x="2449" y="1"  width="2415" height="1226" frameX="-42" frameY="-275" frameWidth="2470" frameHeight="1561"/>
+  <SubTexture name="Símbolo 4 instancia 10006" x="2449" y="1229"  width="2394" height="1237" frameX="-44" frameY="-293" frameWidth="2470" frameHeight="1561"/>
+  <SubTexture name="Símbolo 4 instancia 10007" x="2449" y="1229"  width="2394" height="1237" frameX="-44" frameY="-293" frameWidth="2470" frameHeight="1561"/>
+  <SubTexture name="Símbolo 4 instancia 10008" x="1" y="1432"  width="2444" height="1321" frameX="-13" frameY="-199" frameWidth="2470" frameHeight="1561"/>
+  <SubTexture name="Símbolo 4 instancia 10009" x="1" y="1432"  width="2444" height="1321" frameX="-13" frameY="-199" frameWidth="2470" frameHeight="1561"/>
+  <SubTexture name="Símbolo 4 instancia 10010" x="1" y="2755"  width="2270" height="1388" frameX="-50" frameY="-117" frameWidth="2470" frameHeight="1561"/>
+  <SubTexture name="Símbolo 4 instancia 10011" x="1" y="2755"  width="2270" height="1388" frameX="-50" frameY="-117" frameWidth="2470" frameHeight="1561"/>
+</TextureAtlas>

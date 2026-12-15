@@ -1,0 +1,486 @@
+{
+	"song": {
+		"song": "tu-puta-madre",
+		"bpm": 185,
+		"needsVoices": true,
+		"speed": 1.0,
+		"player1": "bf",
+		"player2": "dad",
+		"gfVersion": "gf",
+		"stage": "stage",
+		"notes": [
+			{
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"bpm": 185,
+				"changeBPM": true,
+				"altAnim": false,
+				"gfSection": false
+			},
+			{
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"bpm": 185,
+				"changeBPM": false,
+				"altAnim": false,
+				"gfSection": false
+			},
+			{
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"bpm": 185,
+				"changeBPM": false,
+				"altAnim": false,
+				"gfSection": false
+			},
+			{
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"bpm": 185,
+				"changeBPM": false,
+				"altAnim": false,
+				"gfSection": false
+			}
+		],
+		"events": [
+			[
+				0.0,
+				[
+					[
+						"Camera Zoom",
+						"false,3.5,camGame,4",
+						"linear,In,direct,false"
+					],
+					[
+						"Camera Position",
+						"890,640,false,4",
+						"CLASSIC,In,false"
+					],
+					[
+						"Stop Play Tweens",
+						"true",
+						""
+					],
+					[
+						"Screen Coverer",
+						"false,-16777216,1,4",
+						"linear,In,camHUD,front"
+					],
+					[
+						"CameraSpeed",
+						"0.07",
+						""
+					],
+					[
+						"Cinematic Bars",
+						"false,0.2,4",
+						"linear,In,camGame"
+					]
+				]
+			],
+			[243.243243243243, [["Change HUD Alpha", "true,0,4", "linear,In"]]],
+			[648.648648648649, [["Screen Coverer", "true,-16777216,0,16", "linear,In,camHUD,front"]]],
+			[
+				2594.59459459459,
+				[
+					[
+						"Camera Zoom",
+						"true,0.8,camGame,29",
+						"smootherStep,InOut,direct,false"
+					],
+					[
+						"Camera Movement",
+						"0,true,29,smootherStep",
+						"InOut,90,0"
+					]
+				]
+			],
+			[5189.18918918919, [["Set Default Cam Zoom", "1", "camGame"]]],
+			[
+				14918.9189189189,
+				[
+					[
+						"Screen Coverer",
+						"false,-16777216,1,4",
+						"linear,In,camHUD,back"
+					],
+					[
+						"Cinematic Bars",
+						"false,0,4",
+						"linear,In,camGame"
+					]
+				]
+			],
+			[
+				15567.5675675676,
+				[
+					[
+						"Change HUD Alpha",
+						"false,1,4",
+						"linear,In"
+					],
+					[
+						"Stop Play Tweens",
+						"false",
+						""
+					],
+					[
+						"Set Default Cam Zoom",
+						"0.8",
+						"camGame"
+					],
+					[
+						"Screen Coverer",
+						"false,-16777216,0,4",
+						"linear,In,camHUD,back"
+					]
+				]
+			],
+			[
+				33891.8918918919,
+				[
+					[
+						"Camera Position",
+						"1300,750,true,4",
+						"CLASSIC,In,false"
+					],
+					[
+						"Set Default Cam Zoom",
+						"0.7",
+						"camGame"
+					]
+				]
+			],
+			[36324.3243243243, [["Set Default Cam Zoom", "0.8", "camGame"]]],
+			[
+				46054.0540540541,
+				[
+					[
+						"Camera Position",
+						"1300,750,true,4",
+						"CLASSIC,In,false"
+					],
+					[
+						"Set Default Cam Zoom",
+						"0.7",
+						"camGame"
+					]
+				]
+			],
+			[
+				46702.7027027027,
+				[
+					[
+						"Set Default Cam Zoom",
+						"0.9",
+						"camGame"
+					],
+					[
+						"CameraSpeed",
+						"0.05",
+						""
+					]
+				]
+			],
+			[57405.4054054054, [["Set Default Cam Zoom", "0.85", "camGame"]]],
+			[
+				67459.4594594595,
+				[
+					[
+						"Stop Play Tweens",
+						"true",
+						""
+					],
+					[
+						"VideoSprite",
+						"THEFoodinTHEMicrowave",
+						""
+					]
+				]
+			],
+			[
+				72648.6486486487,
+				[
+					[
+						"CameraSpeed",
+						"0.05",
+						""
+					],
+					[
+						"Set Default Cam Zoom",
+						"0.8",
+						"camGame"
+					],
+					[
+						"Stop Play Tweens",
+						"false",
+						""
+					],
+					[
+						"Change HUD Alpha",
+						"false,0,4",
+						"linear,In"
+					]
+				]
+			],
+			[
+				80432.4324324324,
+				[
+					[
+						"Set Default Cam Zoom",
+						"0.9",
+						"camGame"
+					],
+					[
+						"Cinematic Bars",
+						"true,0.2,3",
+						"linear,In,camGame"
+					]
+				]
+			],
+			[80918.9189189189, [["Set Default Cam Zoom", "1", "camGame"]]],
+			[81243.2432432432, [["Set Default Cam Zoom", "1.1", "camGame"]]],
+			[
+				81567.5675675676,
+				[
+					[
+						"Set Default Cam Zoom",
+						"0.8",
+						"camGame"
+					],
+					[
+						"Cinematic Bars",
+						"true,0,4",
+						"linear,In,camGame"
+					]
+				]
+			],
+			[82054.0540540541, [["Change HUD Alpha", "true,1,4", "linear,In"]]],
+			[
+				93405.4054054054,
+				[
+					[
+						"Camera Position",
+						"1300,750,true,4",
+						"CLASSIC,In,false"
+					],
+					[
+						"Set Default Cam Zoom",
+						"0.7",
+						"camGame"
+					],
+					[
+						"Change HUD Alpha",
+						"true,0,4",
+						"linear,In"
+					]
+				]
+			],
+			[
+				94702.7027027027,
+				[
+					[
+						"CameraSpeed",
+						"0.07",
+						""
+					],
+					[
+						"Set Default Cam Zoom",
+						"0.8",
+						"camGame"
+					]
+				]
+			],
+			[99243.2432432432, [["Change HUD Alpha", "true,1,4", "linear,In"]]],
+			[
+				102648.648648649,
+				[
+					[
+						"Camera Position",
+						"1300,750,true,4",
+						"CLASSIC,In,false"
+					],
+					[
+						"Set Default Cam Zoom",
+						"0.7",
+						"camGame"
+					]
+				]
+			],
+			[105081.081081081, [["Set Default Cam Zoom", "0.8", "camGame"]]],
+			[106378.378378378, [["Set Default Cam Zoom", "1", "camGame"]]],
+			[107675.675675676, [["Set Default Cam Zoom", "0.8", "camGame"]]],
+			[108972.972972973, [["Set Default Cam Zoom", "1", "camGame"]]],
+			[110270.27027027, [["Set Default Cam Zoom", "0.8", "camGame"]]],
+			[111567.567567568, [["Set Default Cam Zoom", "1", "camGame"]]],
+			[112864.864864865, [["Set Default Cam Zoom", "0.8", "camGame"]]],
+			[
+				114162.162162162,
+				[
+					[
+						"Camera Position",
+						"1300,750,true,4",
+						"CLASSIC,In,false"
+					],
+					[
+						"Set Default Cam Zoom",
+						"0.7",
+						"camGame"
+					]
+				]
+			],
+			[114486.486486486, [["Camera Zoom", "false,0.9,camGame,4", "linear,In,direct,false"]]],
+			[114810.810810811, [["Camera Zoom", "false,1,camGame,4", "linear,In,direct,false"]]],
+			[115135.135135135, [["Camera Zoom", "true,1.1,camGame,4", "back,In,direct,false"]]],
+			[
+				115459.459459459,
+				[
+					[
+						"Camera Position",
+						"740,-850,false,4",
+						"CLASSIC,In,false"
+					],
+					[
+						"Camera Zoom",
+						"false,0.5,camGame,4",
+						"linear,In,direct,false"
+					],
+					[
+						"Camera Modulo Change",
+						"1,1",
+						"BEAT,0"
+					],
+					[
+						"CameraSpeed",
+						"0.02",
+						""
+					]
+				]
+			],
+			[115540.540540541, [["Change HUD Alpha", "false,0,4", "linear,In"]]],
+			[119837.837837838, [["Change HUD Alpha", "true,1,4", "linear,In"]]],
+			[120648.648648649, [["CameraSpeed", "0.07", ""]]],
+			[134918.918918919, [["Camera Zoom", "false,0.7,camGame,4", "linear,In,direct,false"]]],
+			[135243.243243243, [["Camera Zoom", "false,0.9,camGame,4", "linear,In,direct,false"]]],
+			[135567.567567568, [["Camera Zoom", "false,1.1,camGame,4", "linear,In,direct,false"]]],
+			[136185.810810811, [["Camera Zoom", "false,0.5,camGame,4", "linear,In,direct,false"]]],
+			[
+				136216.216216216,
+				[
+					[
+						"Camera Zoom",
+						"true,0.85,camGame,256",
+						"linear,In,direct,false"
+					],
+					[
+						"Camera Modulo Change",
+						"4,1",
+						"BEAT,0"
+					]
+				]
+			],
+			[156648.648648649, [["Camera Zoom", "true,1.4,camGame,4", "back,In,direct,false"]]],
+			[
+				156972.972972973,
+				[
+					[
+						"VideoSprite",
+						"SIMPspongeinmypants",
+						""
+					],
+					[
+						"Change HUD Alpha",
+						"false,0,4",
+						"linear,In"
+					],
+					[
+						"Camera Flash",
+						"false,-65536",
+						"4,camHUD"
+					]
+				]
+			],
+			[166702.702702703, [["Change HUD Alpha", "true,1,4", "linear,In"]]],
+			[177729.72972973, [["Cinematic Bars", "false,0.2,4", "linear,In,camGame"]]],
+			[178054.054054054, [["Play Animation", "1,idle", "true,NONE"]]],
+			[
+				188108.108108108,
+				[
+					[
+						"Set Default Cam Zoom",
+						"1",
+						"camGame"
+					],
+					[
+						"CameraSpeed",
+						"0.03",
+						""
+					]
+				]
+			],
+			[
+				198486.486486486,
+				[
+					[
+						"CameraSpeed",
+						"20",
+						""
+					],
+					[
+						"Stop Play Tweens",
+						"true",
+						""
+					],
+					[
+						"Camera Zoom",
+						"false,1.3,camGame,4",
+						"linear,In,direct,false"
+					]
+				]
+			],
+			[198972.972972973, [["Camera Zoom", "false,1.6,camGame,4", "linear,In,direct,false"]]],
+			[199459.459459459, [["Camera Zoom", "false,1.9,camGame,4", "linear,In,direct,false"]]],
+			[199945.945945946, [["Camera Zoom", "false,2.5,camGame,4", "linear,In,direct,false"]]],
+			[200432.432432432, [["Camera Zoom", "false,1,camGame,4", "linear,In,direct,false"]]],
+			[
+				200756.756756757,
+				[
+					[
+						"Set Default Cam Zoom",
+						"0.7",
+						"camGame"
+					],
+					[
+						"Camera Zoom",
+						"true,1.5,camGame,4",
+						"back,In,direct,false"
+					]
+				]
+			],
+			[
+				201081.081081081,
+				[
+					[
+						"Change HUD Alpha",
+						"false,0,4",
+						"linear,In"
+					],
+					[
+						"Camera Modulo Change",
+						"999999,2.4",
+						"BEAT,0"
+					]
+				]
+			]
+		],
+		"format": "psych_v1"
+	}
+}

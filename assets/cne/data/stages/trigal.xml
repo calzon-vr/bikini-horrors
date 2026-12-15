@@ -1,0 +1,17 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/trigal/" name="trigal" zoom="0.8">
+	<sprite x="-105" sprite="FNAF/backSky" y="185" type="none" scale="1.15" scrollx="0.55" name="fnaf_sky"/>
+	<sprite x="-386" sprite="FNAF/fog" y="181" scale="1.1" name="fnaf_fog_0"/>
+	<sprite x="-386" sprite="FNAF/fog" y="181" scale="1.1" name="fnaf_fog_1"/>
+	<sprite x="-386" sprite="FNAF/fog" y="181" scale="1.1" name="fnaf_fog_2"/>
+	<sprite x="-386" sprite="FNAF/fog" y="181" scale="1.1" name="fnaf_fog_3"/>
+	<sprite x="-80" sprite="FNAF/fenceOverlay" y="183" scale="1.1" scrollx="0.5" name="fnaf_fence"/>
+	<sprite x="-80" sprite="FNAF/fenceOverlay" y="183" scale="1.1" scrollx="0.5" name="fnaf_fence"/>
+	<sprite antialiasing="false" x="-3386" sprite="FNAF/frontFog" y="409" scale="1.1" name="fnaf_front_fog_0"/>
+	<sprite antialiasing="false" x="-3386" sprite="FNAF/frontFog" y="409" scale="1.1" name="fnaf_front_fog_1"/>
+	<sprite antialiasing="false" x="-3386" sprite="FNAF/frontFog" y="409" scale="1.1" name="fnaf_front_fog_2"/>
+	<sprite antialiasing="false" x="-3386" sprite="FNAF/frontFog" y="409" scale="1.1" name="fnaf_front_fog_3"/>
+	<girlfriend x="520" alpha="0" camyoffset="200" y="230"/>
+	<boyfriend camxoffset="-500" x="1600" camyoffset="-300" y="580"/>
+	<dad alpha="0" camxoffset="-50" camyoffset="-50" y="0"/>
+</stage>

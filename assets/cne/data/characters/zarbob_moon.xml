@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="fornite/moonsprites" camx="100" camy="-650" icon="icon-zardybob" color="#C45830" holdTime="6.1" holdNoteAnim="true">
+	<anim name="idle" anim="idle" x="124" y="823" loop="true"/>
+	<anim name="singUP" anim="urp" x="123.22" y="823.11" fps="40"/>
+	<anim name="singLEFT" anim="lefft" x="124" y="823" fps="40"/>
+	<anim name="singRIGHT" anim="rirright" x="123.8" y="822.8" fps="44"/>
+	<anim name="singDOWN" anim="dowm" x="123.15" y="823"/>
+</character>

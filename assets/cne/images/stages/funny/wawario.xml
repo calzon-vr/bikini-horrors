@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="wawario.png">
+	<!-- Created with Adobe Animate version 21.0.2.37893 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="wawarioattack0000" x="5" y="5" width="980" height="582" pivotX="590.45" pivotY="428.1"/>
+	<SubTexture name="wawarioattack0001" x="990" y="5" width="980" height="582"/>
+	<SubTexture name="wawarioattack0002" x="1975" y="5" width="980" height="582"/>
+	<SubTexture name="wawarioattack0003" x="1975" y="5" width="980" height="582"/>
+	<SubTexture name="wawarioattack0004" x="2960" y="5" width="980" height="582"/>
+	<SubTexture name="wawarioattack0005" x="2960" y="5" width="980" height="582"/>
+	<SubTexture name="wawarioattack0006" x="5" y="592" width="980" height="582"/>
+	<SubTexture name="wawarioattack0007" x="5" y="592" width="980" height="582"/>
+	<SubTexture name="wawarioattack0008" x="990" y="592" width="980" height="582"/>
+	<SubTexture name="wawarioattack0009" x="990" y="592" width="980" height="582"/>
+	<SubTexture name="wawarioidle0000" x="1975" y="592" width="964" height="473" pivotX="574.45" pivotY="319.5"/>
+	<SubTexture name="wawarioidle0001" x="1975" y="592" width="964" height="473"/>
+	<SubTexture name="wawarioidle0002" x="2944" y="592" width="964" height="473"/>
+	<SubTexture name="wawarioidle0003" x="2944" y="592" width="964" height="473"/>
+	<SubTexture name="wawarioidle0004" x="5" y="1179" width="964" height="473"/>
+	<SubTexture name="wawarioidle0005" x="5" y="1179" width="964" height="473"/>
+	<SubTexture name="wawarioidle0006" x="974" y="1179" width="964" height="473"/>
+	<SubTexture name="wawarioidle0007" x="974" y="1179" width="964" height="473"/>
+	<SubTexture name="wawarioidle0008" x="1943" y="1179" width="964" height="473"/>
+	<SubTexture name="wawarioidle0009" x="1943" y="1179" width="964" height="473"/>
+	<SubTexture name="wawariolaugh0000" x="2912" y="1179" width="961" height="478" pivotX="571.9" pivotY="324.95"/>
+	<SubTexture name="wawariolaugh0001" x="2912" y="1179" width="961" height="478"/>
+	<SubTexture name="wawariolaugh0002" x="5" y="1662" width="961" height="478"/>
+	<SubTexture name="wawariolaugh0003" x="5" y="1662" width="961" height="478"/>
+</TextureAtlas>

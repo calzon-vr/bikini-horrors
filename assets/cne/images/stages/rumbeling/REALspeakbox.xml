@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="REALspeakbox.png" width="2473" height="2325">
+	<SubTexture name="idle 0000" x="2091" y="1271" width="381" height="91" frameX="-0" frameY="-301" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0000" x="2091" y="1271" width="381" height="91" frameX="-0" frameY="-301" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0001" x="2091" y="1271" width="381" height="91" frameX="-0" frameY="-301" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0002" x="1677" y="1" width="413" height="1275" rotated="true" frameX="-18" frameY="-0" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0003" x="1" y="1911" width="1275" height="413" frameX="-18" frameY="-0" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0004" x="1" y="1" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0005" x="1" y="383" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0006" x="1" y="765" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0007" x="1" y="765" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0008" x="1" y="1147" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0009" x="1" y="1147" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0010" x="1295" y="1" width="381" height="1293" rotated="true" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0011" x="1295" y="1" width="381" height="1293" rotated="true" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0012" x="1" y="383" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0013" x="1" y="383" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0014" x="1" y="765" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0015" x="1" y="765" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0016" x="1" y="1147" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0017" x="1" y="1147" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0018" x="1295" y="1" width="381" height="1293" rotated="true" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0019" x="1295" y="1" width="381" height="1293" rotated="true" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0020" x="1" y="383" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0021" x="1" y="383" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0022" x="1" y="765" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0023" x="1" y="765" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0024" x="1" y="1147" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0025" x="1" y="1147" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0026" x="1295" y="1" width="381" height="1293" rotated="true" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0027" x="1295" y="1" width="381" height="1293" rotated="true" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0028" x="1" y="383" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0029" x="1" y="383" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0030" x="1" y="765" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0031" x="1" y="765" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0032" x="1" y="1147" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0033" x="1" y="1147" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0034" x="1295" y="1" width="381" height="1293" rotated="true" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0035" x="1295" y="1" width="381" height="1293" rotated="true" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0036" x="1" y="383" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0037" x="1" y="383" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0038" x="1" y="765" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0039" x="1" y="765" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0040" x="1" y="1147" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0041" x="1" y="1147" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0042" x="1295" y="1" width="381" height="1293" rotated="true" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0043" x="1295" y="1" width="381" height="1293" rotated="true" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0044" x="1" y="383" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0045" x="1" y="383" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0046" x="1" y="765" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0047" x="1" y="765" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0048" x="1" y="1147" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0049" x="1" y="1147" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0050" x="1295" y="1" width="381" height="1293" rotated="true" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0051" x="1295" y="1" width="381" height="1293" rotated="true" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0052" x="1" y="383" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0053" x="1" y="383" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0054" x="1" y="765" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0055" x="1" y="765" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0056" x="1" y="1147" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0057" x="1" y="1147" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0058" x="1295" y="1" width="381" height="1293" rotated="true" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0059" x="1295" y="1" width="381" height="1293" rotated="true" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0060" x="1" y="383" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0061" x="1" y="383" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0062" x="1" y="765" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0063" x="1" y="765" width="1293" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0064" x="1" y="1529" width="1283" height="381" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0065" x="2091" y="1" width="381" height="1269" rotated="true" frameX="-0" frameY="-30" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0066" x="1277" y="1911" width="1119" height="369" frameX="-0" frameY="-41" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0067" x="1295" y="1295" width="369" height="607" rotated="true" frameX="-0" frameY="-41" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0068" x="1677" y="1277" width="381" height="109" frameX="-0" frameY="-284" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0069" x="2059" y="1363" width="381" height="109" frameX="-0" frameY="-284" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0070" x="1285" y="1903" width="1" height="1" frameX="-0" frameY="-0" frameWidth="1316" frameHeight="413"/>
+	<SubTexture name="SANDY CHEEKS1 0071" x="1285" y="1903" width="1" height="1" frameX="-0" frameY="-0" frameWidth="1316" frameHeight="413"/>
+</TextureAtlas>

@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="1050" y="425" sprite="sirope/cris_grande" scale="3" camx="-200" camy="-200" icon="crisbobicon2">
+	<anim name="idle" anim="idle" y="-0.5" loop="true"/>
+	<anim name="singUP" anim="up" x="10.67" y="71.51"/>
+	<anim name="singLEFT" anim="left" x="160.33" y="-25.83"/>
+	<anim name="singRIGHT" anim="right" x="7.66" y="2.84"/>
+	<anim name="singDOWN" anim="down" x="72" y="-89"/>
+</character>

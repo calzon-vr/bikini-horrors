@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="wordlelings.png">
+	<!-- Created with Adobe Animate version 24.0.7.61 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="wordlelings instancia 10000" x="4" y="4" width="1128" height="171" frameX="-4" frameY="0" frameWidth="1132" frameHeight="172"/>
+	<SubTexture name="wordlelings instancia 10001" x="4" y="4" width="1128" height="171" frameX="-4" frameY="0" frameWidth="1132" frameHeight="172"/>
+	<SubTexture name="wordlelings instancia 10002" x="4" y="4" width="1128" height="171" frameX="-4" frameY="0" frameWidth="1132" frameHeight="172"/>
+	<SubTexture name="wordlelings instancia 10003" x="4" y="179" width="1132" height="148" frameX="0" frameY="-23" frameWidth="1132" frameHeight="172"/>
+	<SubTexture name="wordlelings instancia 10004" x="4" y="179" width="1132" height="148" frameX="0" frameY="-23" frameWidth="1132" frameHeight="172"/>
+	<SubTexture name="wordlelings instancia 10005" x="4" y="179" width="1132" height="148" frameX="0" frameY="-23" frameWidth="1132" frameHeight="172"/>
+	<SubTexture name="wordlelings instancia 10006" x="4" y="331" width="1094" height="120" frameX="-35" frameY="-52" frameWidth="1132" frameHeight="172"/>
+	<SubTexture name="wordlelings instancia 10007" x="4" y="331" width="1094" height="120" frameX="-35" frameY="-52" frameWidth="1132" frameHeight="172"/>
+	<SubTexture name="wordlelings instancia 10008" x="4" y="331" width="1094" height="120" frameX="-35" frameY="-52" frameWidth="1132" frameHeight="172"/>
+	<SubTexture name="wordlelings instancia 10009" x="4" y="455" width="1036" height="102" frameX="-67" frameY="-69" frameWidth="1132" frameHeight="172"/>
+	<SubTexture name="wordlelings instancia 10010" x="4" y="455" width="1036" height="102" frameX="-67" frameY="-69" frameWidth="1132" frameHeight="172"/>
+	<SubTexture name="wordlelings instancia 10011" x="4" y="561" width="1081" height="171" frameX="-31" frameY="0" frameWidth="1132" frameHeight="172"/>
+	<SubTexture name="wordlelings instancia 10012" x="4" y="561" width="1081" height="171" frameX="-31" frameY="0" frameWidth="1132" frameHeight="172"/>
+	<SubTexture name="wordlelings instancia 10013" x="4" y="561" width="1081" height="171" frameX="-31" frameY="0" frameWidth="1132" frameHeight="172"/>
+	<SubTexture name="wordlelings instancia 10014" x="4" y="736" width="1092" height="148" frameX="-28" frameY="-23" frameWidth="1132" frameHeight="172"/>
+	<SubTexture name="wordlelings instancia 10015" x="4" y="736" width="1092" height="148" frameX="-28" frameY="-23" frameWidth="1132" frameHeight="172"/>
+	<SubTexture name="wordlelings instancia 10016" x="4" y="736" width="1092" height="148" frameX="-28" frameY="-23" frameWidth="1132" frameHeight="172"/>
+	<SubTexture name="wordlelings instancia 10017" x="4" y="888" width="1058" height="120" frameX="-54" frameY="-52" frameWidth="1132" frameHeight="172"/>
+	<SubTexture name="wordlelings instancia 10018" x="4" y="888" width="1058" height="120" frameX="-54" frameY="-52" frameWidth="1132" frameHeight="172"/>
+	<SubTexture name="wordlelings instancia 10019" x="4" y="888" width="1058" height="120" frameX="-54" frameY="-52" frameWidth="1132" frameHeight="172"/>
+	<SubTexture name="wordlelings instancia 10020" x="4" y="1012" width="1036" height="102" frameX="-67" frameY="-69" frameWidth="1132" frameHeight="172"/>
+	<SubTexture name="wordlelings instancia 10021" x="4" y="1012" width="1036" height="102" frameX="-67" frameY="-69" frameWidth="1132" frameHeight="172"/>
+</TextureAtlas>

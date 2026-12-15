@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Heroic Packer v0.1.5 https://heroicpacker.heroeyad.dev/
+-->
+<TextureAtlas imagePath="warra_panic.png" width="5888" height="1889" spritePadding="3" borderPadding="1">
+	<SubTexture name="down0000" x="1652" y="1003" width="925" height="620" frameX="0" frameY="-128" frameWidth="925" frameHeight="748"/>
+	<SubTexture name="down0001" x="1" y="1081" width="823" height="748" frameX="-51" frameY="0" frameWidth="925" frameHeight="748"/>
+	<SubTexture name="down0002" x="1" y="1081" width="823" height="748" frameX="-51" frameY="0" frameWidth="925" frameHeight="748"/>
+	<SubTexture name="down0003" x="827" y="1003" width="822" height="748" frameX="-52" frameY="0" frameWidth="925" frameHeight="748"/>
+	<SubTexture name="down0004" x="827" y="1003" width="822" height="748" frameX="-52" frameY="0" frameWidth="925" frameHeight="748"/>
+	<SubTexture name="down0005" x="827" y="1003" width="822" height="748" frameX="-52" frameY="0" frameWidth="925" frameHeight="748"/>
+	<SubTexture name="idle0000" x="3446" y="926" width="805" height="962" frameX="0" frameY="0" frameWidth="805" frameHeight="962"/>
+	<SubTexture name="idle0001" x="3446" y="926" width="805" height="962" frameX="0" frameY="0" frameWidth="805" frameHeight="962"/>
+	<SubTexture name="idle0002" x="3446" y="926" width="805" height="962" frameX="0" frameY="0" frameWidth="805" frameHeight="962"/>
+	<SubTexture name="idle0003" x="4254" y="925" width="805" height="962" frameX="0" frameY="0" frameWidth="805" frameHeight="962"/>
+	<SubTexture name="idle0004" x="4254" y="925" width="805" height="962" frameX="0" frameY="0" frameWidth="805" frameHeight="962"/>
+	<SubTexture name="idle0005" x="4254" y="925" width="805" height="962" frameX="0" frameY="0" frameWidth="805" frameHeight="962"/>
+	<SubTexture name="left0000" x="2580" y="926" width="863" height="923" frameX="0" frameY="-14" frameWidth="951" frameHeight="937"/>
+	<SubTexture name="left0001" x="5062" y="1" width="825" height="937" frameX="-112" frameY="0" frameWidth="951" frameHeight="937"/>
+	<SubTexture name="left0002" x="5062" y="1" width="825" height="937" frameX="-112" frameY="0" frameWidth="951" frameHeight="937"/>
+	<SubTexture name="left0003" x="5062" y="941" width="825" height="937" frameX="-112" frameY="0" frameWidth="951" frameHeight="937"/>
+	<SubTexture name="left0004" x="5062" y="941" width="825" height="937" frameX="-112" frameY="0" frameWidth="951" frameHeight="937"/>
+	<SubTexture name="left0005" x="5062" y="941" width="825" height="937" frameX="-112" frameY="0" frameWidth="951" frameHeight="937"/>
+	<SubTexture name="right0000" x="2434" y="1" width="871" height="922" frameX="-65" frameY="0" frameWidth="936" frameHeight="922"/>
+	<SubTexture name="right0001" x="3308" y="1" width="826" height="922" frameX="0" frameY="0" frameWidth="936" frameHeight="922"/>
+	<SubTexture name="right0002" x="3308" y="1" width="826" height="922" frameX="0" frameY="0" frameWidth="936" frameHeight="922"/>
+	<SubTexture name="right0003" x="4137" y="1" width="826" height="921" frameX="0" frameY="-1" frameWidth="936" frameHeight="922"/>
+	<SubTexture name="right0004" x="4137" y="1" width="826" height="921" frameX="0" frameY="-1" frameWidth="936" frameHeight="922"/>
+	<SubTexture name="right0005" x="4137" y="1" width="826" height="921" frameX="0" frameY="-1" frameWidth="936" frameHeight="922"/>
+	<SubTexture name="up0000" x="1" y="1" width="792" height="1077" frameX="-12" frameY="0" frameWidth="816" frameHeight="1077"/>
+	<SubTexture name="up0001" x="796" y="1" width="816" height="999" frameX="0" frameY="-78" frameWidth="816" frameHeight="1077"/>
+	<SubTexture name="up0002" x="796" y="1" width="816" height="999" frameX="0" frameY="-78" frameWidth="816" frameHeight="1077"/>
+	<SubTexture name="up0003" x="1615" y="1" width="816" height="999" frameX="0" frameY="-78" frameWidth="816" frameHeight="1077"/>
+	<SubTexture name="up0004" x="1615" y="1" width="816" height="999" frameX="0" frameY="-78" frameWidth="816" frameHeight="1077"/>
+	<SubTexture name="up0005" x="1615" y="1" width="816" height="999" frameX="0" frameY="-78" frameWidth="816" frameHeight="1077"/>
+</TextureAtlas>

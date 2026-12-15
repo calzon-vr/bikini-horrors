@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="camera.png">
+	<!-- Created with Adobe Animate version 24.0.15.5 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="CameraFlip0000" x="1" y="1" width="2184" height="264" frameX="-12" frameY="-967" frameWidth="2237" frameHeight="1311"/>
+	<SubTexture name="CameraFlip0001" x="1" y="1" width="2184" height="264" frameX="-12" frameY="-967" frameWidth="2237" frameHeight="1311"/>
+	<SubTexture name="CameraFlip0002" x="2186" y="1" width="2184" height="727" frameX="-31" frameY="-545" frameWidth="2237" frameHeight="1311"/>
+	<SubTexture name="CameraFlip0003" x="4371" y="1" width="2195" height="1103" frameX="-32" frameY="-208" frameWidth="2237" frameHeight="1311"/>
+	<SubTexture name="CameraFlip0004" x="4371" y="1" width="2195" height="1103" frameX="-32" frameY="-208" frameWidth="2237" frameHeight="1311"/>
+	<SubTexture name="CameraFlip0005" x="1" y="1105" width="2199" height="1151" frameX="-18" frameY="-116" frameWidth="2237" frameHeight="1311"/>
+	<SubTexture name="CameraFlip0006" x="1" y="1105" width="2199" height="1151" frameX="-18" frameY="-116" frameWidth="2237" frameHeight="1311"/>
+	<SubTexture name="CameraFlip0007" x="2201" y="1105" width="2212" height="1200" frameX="-25" frameY="-62" frameWidth="2237" frameHeight="1311"/>
+	<SubTexture name="CameraFlip0008" x="2201" y="1105" width="2212" height="1200" frameX="-25" frameY="-62" frameWidth="2237" frameHeight="1311"/>
+	<SubTexture name="CameraFlip0009" x="4414" y="1105" width="2211" height="1256" frameX="-10" frameY="0" frameWidth="2237" frameHeight="1311"/>
+	<SubTexture name="CameraFlip0010" x="4414" y="1105" width="2211" height="1256" frameX="-10" frameY="0" frameWidth="2237" frameHeight="1311"/>
+	<SubTexture name="CameraFlip0011" x="1" y="2362" width="2221" height="1256" frameX="0" frameY="0" frameWidth="2237" frameHeight="1311"/>
+	<SubTexture name="CameraFlip0012" x="1" y="2362" width="2221" height="1256" frameX="0" frameY="0" frameWidth="2237" frameHeight="1311"/>
+	<SubTexture name="CameraFlip0013" x="2223" y="2362" width="2202" height="1256" frameX="-19" frameY="0" frameWidth="2237" frameHeight="1311"/>
+	<SubTexture name="CameraFlip0014" x="2223" y="2362" width="2202" height="1256" frameX="-19" frameY="0" frameWidth="2237" frameHeight="1311"/>
+	<SubTexture name="CameraFlip0015" x="4426" y="2362" width="2202" height="1256" frameX="-19" frameY="0" frameWidth="2237" frameHeight="1311"/>
+	<SubTexture name="CameraFlip0016" x="4426" y="2362" width="2202" height="1256" frameX="-19" frameY="0" frameWidth="2237" frameHeight="1311"/>
+	<SubTexture name="CameraFlip0017" x="1" y="3619" width="2202" height="1256" frameX="-19" frameY="0" frameWidth="2237" frameHeight="1311"/>
+	<SubTexture name="CameraFlip0018" x="1" y="3619" width="2202" height="1256" frameX="-19" frameY="0" frameWidth="2237" frameHeight="1311"/>
+	<SubTexture name="CameraLoop0000" x="2204" y="3619" width="2202" height="1256"/>
+	<SubTexture name="CameraLoop0001" x="2204" y="3619" width="2202" height="1256"/>
+	<SubTexture name="CameraLoop0002" x="2204" y="3619" width="2202" height="1256"/>
+	<SubTexture name="CameraLoop0003" x="2204" y="3619" width="2202" height="1256"/>
+	<SubTexture name="CameraLoop0004" x="2204" y="3619" width="2202" height="1256"/>
+	<SubTexture name="CameraLoop0005" x="4407" y="3619" width="2202" height="1256"/>
+	<SubTexture name="CameraLoop0006" x="4407" y="3619" width="2202" height="1256"/>
+	<SubTexture name="CameraLoop0007" x="4407" y="3619" width="2202" height="1256"/>
+	<SubTexture name="CameraLoop0008" x="4407" y="3619" width="2202" height="1256"/>
+	<SubTexture name="CameraLoop0009" x="4407" y="3619" width="2202" height="1256"/>
+</TextureAtlas>

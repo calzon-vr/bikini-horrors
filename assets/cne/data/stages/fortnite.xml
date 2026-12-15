@@ -1,0 +1,53 @@
+<!DOCTYPE codename-engine-stage>
+<stage startCamPosX="500" startCamPosY="200" folder="stages/fortnite/" zoom="0.7" name="fortnite">
+	<sprite x="-1880" scroll="0.9" sprite="zardysky" y="-1850" type="none" scale="1.2" name="sky"/>
+	<sprite x="-2000" sprite="zardymoon" y="-1850" type="none" alpha="0" scale="1.2" name="moon"/>
+	<sprite x="-1795" scroll="0.85" sprite="zardyclouds" y="-667" type="none" scale="1.2" name="clouds"/>
+	<sprite x="-1750" sprite="zardybehindgrass" y="-526" type="none" scale="1.2" scrollx="0.8" name="behindgrass"/>
+	<sprite x="-2023" sprite="zardywheatback" y="224" type="none" scale="1.2" name="trigoback"/>
+	<sprite x="-1993" sprite="zardywheatfront" y="135" type="none" scale="1.2" name="trigofront"/>
+	<sprite x="-2005" sprite="zardygrass" y="-528" type="none" scale="1.2" name="floor"/>
+
+	<!-- TRIGAL -->
+	<sprite x="-105" sprite="FNAF/backSky" y="185" type="none" alpha="0" scale="1.15" scrollx="0.55" name="fnaf_sky"/>
+	<sprite x="-386" sprite="FNAF/fog" y="181" scale="1.1" alpha="0" name="fnaf_fog_0"/>
+	<sprite x="-386" sprite="FNAF/fog" y="181" scale="1.1" alpha="0" name="fnaf_fog_1"/>
+	<sprite x="-386" sprite="FNAF/fog" y="181" scale="1.1" alpha="0" name="fnaf_fog_2"/>
+	<sprite x="-386" sprite="FNAF/fog" y="181" scale="1.1" alpha="0" name="fnaf_fog_3"/>
+	<sprite x="-80" sprite="FNAF/fenceOverlay" y="183" scale="1.1" alpha="0" scrollx="0.5" name="fnaf_fence"/>
+	<sprite x="-80" sprite="FNAF/fenceOverlay" y="183" scale="1.1" alpha="0" scrollx="0.5" name="fnaf_fence"/>
+	<sprite antialiasing="false" x="-3386" sprite="FNAF/frontFog" y="409" scale="1.1" alpha="0" name="fnaf_front_fog_0"/>
+	<sprite antialiasing="false" x="-3386" sprite="FNAF/frontFog" y="409" scale="1.1" alpha="0" name="fnaf_front_fog_1"/>
+	<sprite antialiasing="false" x="-3386" sprite="FNAF/frontFog" y="409" scale="1.1" alpha="0" name="fnaf_front_fog_2"/>
+	<sprite antialiasing="false" x="-3386" sprite="FNAF/frontFog" y="409" scale="1.1" alpha="0" name="fnaf_front_fog_3"/>
+
+	<!-- DAY -->
+	<sprite x="-1880" scroll="0.9" sprite="zardysky day" y="-1850" type="none" alpha="0" scale="1.2" name="sky_day"/>
+	<sprite x="-2000" sprite="zardy daysun" y="-1850" type="none" alpha="0" scale="1.2" name="sun_day"/>
+	<sprite x="-1795" scroll="0.85" sprite="zardyclouds day" y="-667" type="none" alpha="0" scale="1.2" name="clouds_day"/>
+	<sprite x="-1750" sprite="zardybehindgrass day" y="-526" type="none" alpha="0" scale="1.2" scrollx="0.8" name="behindgrass_day"/>
+	<sprite x="-2023" sprite="zardywheatback_day" y="200" type="none" alpha="0" scale="1.2" name="trigoback_day"/>
+	<sprite x="-1993" sprite="zardywheatfront_day" y="135" type="none" alpha="0" scale="1.2" name="trigofront_day"/>
+	<sprite x="-2005" sprite="zardygrass day" y="-528" type="none" alpha="0" scale="1.2" name="floor_day"/>
+
+
+	<!-- AFTERNOON -->
+	<sprite x="-1880" scroll="0.9" sprite="zardysky afternoon" y="-1850" type="none" alpha="0" scale="1.2" name="sky_afternoon"/>
+	<sprite x="-2000" sprite="zardyaftersun" y="-1850" type="none" alpha="0" scale="1.2" name="sun_afternoon"/>
+	<sprite x="-1795" scroll="0.85" sprite="zardyclouds afternoon" y="-667" type="none" alpha="0" scale="1.2" name="clouds_afternoon"/>
+	<sprite x="-1750" sprite="zardybehindgrass afternoon" y="-526" type="none" alpha="0" scale="1.2" scrollx="0.8" name="behindgrass_afternoon"/>
+	<sprite x="-2023" sprite="zardywheatback_afternoon" y="200" type="none" alpha="0" scale="1.2" name="trigoback_afternoon"/>
+	<sprite x="-1993" sprite="zardywheatfront_afternoon" y="135" type="none" alpha="0" scale="1.2" name="trigofront_afternoon"/>
+	<sprite x="-2005" sprite="zardygrass afternoon" y="-528" type="none" alpha="0" scale="1.2" name="floor_afternoon"/>
+	<sprite x="-1361.88888172931" sprite="spiderfortnitehud" y="-264.999999824115" type="loop" alpha="0" scale="1.62592592592593" name="spider1"/>
+	<sprite x="-2473.99999999881" sprite="spiderfortnitehud" y="-456" type="loop" alpha="0" scale="1.28333333333333" name="spider2"/>
+	<sprite x="-2943.33333333214" sprite="spiderfortnitehud" y="-595" type="loop" alpha="0" scale="1.02222222222222" name="spider3"/>
+	<sprite x="-1407.99999999881" sprite="spiderfortnitehud" y="-593" type="loop" alpha="0" name="spider4"/>
+
+	<sprite x="-2305" sprite="zarrrdyfly" y="-528" type="none" alpha="0" scale="0.7" name="zardyfly"/>
+	<sprite x="-1505" sprite="billy" y="-1555" type="loop" alpha="0" scale="0.7" name="billy"/>
+
+	<girlfriend x="-1767" y="-239" alpha="0" name="mic_gf_r"/>
+	<boyfriend camxoffset="-500" x="-300" camyoffset="-300" y="175"/>
+	<dad camxoffset="-50" x="-1881" camyoffset="-50" y="-1004"/>
+</stage>

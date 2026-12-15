@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Onlinedeath.png">
+	<!-- Created with Adobe Animate version 21.0.2.37893 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="death0000" x="46" y="46" width="1097" height="1265" pivotX="509.1" pivotY="1211.3"/>
+	<SubTexture name="death0001" x="46" y="46" width="1097" height="1265"/>
+	<SubTexture name="death0002" x="1193" y="46" width="1097" height="1265"/>
+	<SubTexture name="death0003" x="1193" y="46" width="1097" height="1265"/>
+	<SubTexture name="death0004" x="1193" y="46" width="1097" height="1265"/>
+	<SubTexture name="death0005" x="1193" y="46" width="1097" height="1265"/>
+	<SubTexture name="death0006" x="1193" y="46" width="1097" height="1265"/>
+	<SubTexture name="death0007" x="1193" y="46" width="1097" height="1265"/>
+	<SubTexture name="death0008" x="1193" y="46" width="1097" height="1265"/>
+	<SubTexture name="death0009" x="1193" y="46" width="1097" height="1265"/>
+	<SubTexture name="death0010" x="1193" y="46" width="1097" height="1265"/>
+	<SubTexture name="death0011" x="1193" y="46" width="1097" height="1265"/>
+	<SubTexture name="death0012" x="1193" y="46" width="1097" height="1265"/>
+	<SubTexture name="death0013" x="1193" y="46" width="1097" height="1265"/>
+	<SubTexture name="death0014" x="2340" y="46" width="1097" height="1265"/>
+	<SubTexture name="death0015" x="2340" y="46" width="1097" height="1265"/>
+	<SubTexture name="death0016" x="3487" y="46" width="1097" height="1265"/>
+	<SubTexture name="death0017" x="4634" y="46" width="1097" height="1265"/>
+	<SubTexture name="death0018" x="5781" y="46" width="1097" height="1265"/>
+	<SubTexture name="death0019" x="5781" y="46" width="1097" height="1265"/>
+	<SubTexture name="death0020" x="6928" y="46" width="1097" height="1265"/>
+	<SubTexture name="death0021" x="6928" y="46" width="1097" height="1265"/>
+	<SubTexture name="death0022" x="46" y="1361" width="1097" height="1265"/>
+	<SubTexture name="death0023" x="1193" y="1361" width="1097" height="1265"/>
+	<SubTexture name="death0024" x="2340" y="1361" width="1097" height="1265"/>
+	<SubTexture name="death0025" x="3487" y="1361" width="1097" height="1265"/>
+	<SubTexture name="deathaccept0000" x="4634" y="1361" width="942" height="837" pivotX="431.8" pivotY="783.05"/>
+	<SubTexture name="deathaccept0001" x="4634" y="1361" width="942" height="837"/>
+	<SubTexture name="deathaccept0002" x="4634" y="1361" width="942" height="837"/>
+	<SubTexture name="deathaccept0003" x="4634" y="1361" width="942" height="837"/>
+	<SubTexture name="deathaccept0004" x="4634" y="1361" width="942" height="837"/>
+	<SubTexture name="deathaccept0005" x="4634" y="1361" width="942" height="837"/>
+	<SubTexture name="deathaccept0006" x="5626" y="1361" width="942" height="837"/>
+	<SubTexture name="deathaccept0007" x="5626" y="1361" width="942" height="837"/>
+	<SubTexture name="deathaccept0008" x="5626" y="1361" width="942" height="837"/>
+	<SubTexture name="deathaccept0009" x="6618" y="1361" width="942" height="837"/>
+	<SubTexture name="deathaccept0010" x="6618" y="1361" width="942" height="837"/>
+	<SubTexture name="deathaccept0011" x="6618" y="1361" width="942" height="837"/>
+	<SubTexture name="deathaccept0012" x="46" y="2676" width="942" height="837"/>
+	<SubTexture name="deathaccept0013" x="46" y="2676" width="942" height="837"/>
+	<SubTexture name="deathaccept0014" x="46" y="2676" width="942" height="837"/>
+	<SubTexture name="deathaccept0015" x="46" y="2676" width="942" height="837"/>
+	<SubTexture name="deathaccept0016" x="46" y="2676" width="942" height="837"/>
+	<SubTexture name="deathaccept0017" x="46" y="2676" width="942" height="837"/>
+	<SubTexture name="deathaccept0018" x="46" y="2676" width="942" height="837"/>
+	<SubTexture name="deathaccept0019" x="1038" y="2676" width="942" height="837"/>
+	<SubTexture name="deathaccept0020" x="1038" y="2676" width="942" height="837"/>
+	<SubTexture name="deathaccept0021" x="2030" y="2676" width="942" height="837"/>
+	<SubTexture name="deathaccept0022" x="3022" y="2676" width="942" height="837"/>
+	<SubTexture name="deathaccept0023" x="3022" y="2676" width="942" height="837"/>
+	<SubTexture name="deathaccept0024" x="4014" y="2676" width="942" height="837"/>
+	<SubTexture name="deathaccept0025" x="4014" y="2676" width="942" height="837"/>
+	<SubTexture name="deathaccept0026" x="4014" y="2676" width="942" height="837"/>
+	<SubTexture name="deathaccept0027" x="4014" y="2676" width="942" height="837"/>
+	<SubTexture name="deathaccept0028" x="4014" y="2676" width="942" height="837"/>
+	<SubTexture name="deathaccept0029" x="4014" y="2676" width="942" height="837"/>
+	<SubTexture name="deathaccept0030" x="4014" y="2676" width="942" height="837"/>
+	<SubTexture name="deathaccept0031" x="4014" y="2676" width="942" height="837"/>
+	<SubTexture name="deathaccept0032" x="4014" y="2676" width="942" height="837"/>
+</TextureAtlas>

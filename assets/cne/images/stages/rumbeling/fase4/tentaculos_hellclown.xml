@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Tex-Packer-EX v0.7.1 https://kitzsh.github.io/tex-packer-ex
+-->
+<TextureAtlas imagePath="tentaculos_hellclown.png" width="4374" height="758">
+  <SubTexture name="tentaculos_hellclown instancia 10000" x="1" y="1"  width="1149" height="756" frameX="-0" frameY="-7" frameWidth="1181" frameHeight="865"/>
+  <SubTexture name="tentaculos_hellclown instancia 10001" x="1" y="1"  width="1149" height="756" frameX="-0" frameY="-7" frameWidth="1181" frameHeight="865"/>
+  <SubTexture name="tentaculos_hellclown instancia 10002" x="1" y="1"  width="1149" height="756" frameX="-0" frameY="-7" frameWidth="1181" frameHeight="865"/>
+  <SubTexture name="tentaculos_hellclown instancia 10003" x="2268" y="1"  width="1100" height="710" frameX="-51" frameY="-152" frameWidth="1181" frameHeight="865"/>
+  <SubTexture name="tentaculos_hellclown instancia 10004" x="2268" y="1"  width="1100" height="710" frameX="-51" frameY="-152" frameWidth="1181" frameHeight="865"/>
+  <SubTexture name="tentaculos_hellclown instancia 10005" x="2268" y="1"  width="1100" height="710" frameX="-51" frameY="-152" frameWidth="1181" frameHeight="865"/>
+  <SubTexture name="tentaculos_hellclown instancia 10006" x="3370" y="1"  width="1003" height="692" frameX="-162" frameY="-168" frameWidth="1181" frameHeight="865"/>
+  <SubTexture name="tentaculos_hellclown instancia 10007" x="3370" y="1"  width="1003" height="692" frameX="-162" frameY="-168" frameWidth="1181" frameHeight="865"/>
+  <SubTexture name="tentaculos_hellclown instancia 10008" x="3370" y="1"  width="1003" height="692" frameX="-162" frameY="-168" frameWidth="1181" frameHeight="865"/>
+  <SubTexture name="tentaculos_hellclown instancia 10009" x="1152" y="1"  width="1114" height="755" frameX="-62" frameY="-0" frameWidth="1181" frameHeight="865"/>
+  <SubTexture name="tentaculos_hellclown instancia 10010" x="1152" y="1"  width="1114" height="755" frameX="-62" frameY="-0" frameWidth="1181" frameHeight="865"/>
+  <SubTexture name="tentaculos_hellclown instancia 10011" x="1152" y="1"  width="1114" height="755" frameX="-62" frameY="-0" frameWidth="1181" frameHeight="865"/>
+</TextureAtlas>

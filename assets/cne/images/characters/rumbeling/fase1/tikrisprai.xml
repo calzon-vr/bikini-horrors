@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="tikrisprai.png" width="7440" height="7118">
+	<SubTexture name="down0000" x="1" y="1" width="933" height="862" frameX="-11" frameY="-9" frameWidth="945" frameHeight="872"/>
+	<SubTexture name="down0001" x="1" y="1" width="933" height="862" frameX="-11" frameY="-9" frameWidth="945" frameHeight="872"/>
+	<SubTexture name="down0002" x="935" y="1" width="913" height="870" frameX="-31" frameY="-1" frameWidth="945" frameHeight="872"/>
+	<SubTexture name="down0003" x="935" y="1" width="913" height="870" frameX="-31" frameY="-1" frameWidth="945" frameHeight="872"/>
+	<SubTexture name="down0004" x="6045" y="1743" width="943" height="871" frameX="-0" frameY="-0" frameWidth="945" frameHeight="872"/>
+	<SubTexture name="down0005" x="6045" y="1743" width="943" height="871" frameX="-0" frameY="-0" frameWidth="945" frameHeight="872"/>
+	<SubTexture name="down0006" x="1849" y="1" width="932" height="870" frameX="-12" frameY="-1" frameWidth="945" frameHeight="872"/>
+	<SubTexture name="down0007" x="1849" y="1" width="932" height="870" frameX="-12" frameY="-1" frameWidth="945" frameHeight="872"/>
+	<SubTexture name="down0008" x="935" y="1" width="913" height="870" frameX="-31" frameY="-1" frameWidth="945" frameHeight="872"/>
+	<SubTexture name="down0009" x="935" y="1" width="913" height="870" frameX="-31" frameY="-1" frameWidth="945" frameHeight="872"/>
+	<SubTexture name="down0010" x="6045" y="1743" width="943" height="871" frameX="-0" frameY="-0" frameWidth="945" frameHeight="872"/>
+	<SubTexture name="down0011" x="6045" y="1743" width="943" height="871" frameX="-0" frameY="-0" frameWidth="945" frameHeight="872"/>
+	<SubTexture name="idle0000" x="2782" y="1" width="928" height="870" frameX="-19" frameY="-1" frameWidth="948" frameHeight="872"/>
+	<SubTexture name="idle0001" x="3711" y="1" width="922" height="870" frameX="-25" frameY="-1" frameWidth="948" frameHeight="872"/>
+	<SubTexture name="idle0002" x="4634" y="1" width="920" height="870" frameX="-27" frameY="-1" frameWidth="948" frameHeight="872"/>
+	<SubTexture name="idle0003" x="5555" y="1" width="947" height="870" frameX="-0" frameY="-1" frameWidth="948" frameHeight="872"/>
+	<SubTexture name="idle0004" x="896" y="2614" width="941" height="871" frameX="-5" frameY="-0" frameWidth="948" frameHeight="872"/>
+	<SubTexture name="idle0005" x="1838" y="2614" width="931" height="871" frameX="-15" frameY="-0" frameWidth="948" frameHeight="872"/>
+	<SubTexture name="idle0006" x="2782" y="1" width="928" height="870" frameX="-19" frameY="-1" frameWidth="948" frameHeight="872"/>
+	<SubTexture name="idle0007" x="3711" y="1" width="922" height="870" frameX="-25" frameY="-1" frameWidth="948" frameHeight="872"/>
+	<SubTexture name="idle0008" x="4634" y="1" width="920" height="870" frameX="-27" frameY="-1" frameWidth="948" frameHeight="872"/>
+	<SubTexture name="idle0009" x="5555" y="1" width="947" height="870" frameX="-0" frameY="-1" frameWidth="948" frameHeight="872"/>
+	<SubTexture name="idle0010" x="896" y="2614" width="941" height="871" frameX="-5" frameY="-0" frameWidth="948" frameHeight="872"/>
+	<SubTexture name="idle0011" x="1838" y="2614" width="931" height="871" frameX="-15" frameY="-0" frameWidth="948" frameHeight="872"/>
+	<SubTexture name="left0000" x="6503" y="1" width="936" height="870" frameX="-0" frameY="-1" frameWidth="960" frameHeight="872"/>
+	<SubTexture name="left0001" x="6503" y="1" width="936" height="870" frameX="-0" frameY="-1" frameWidth="960" frameHeight="872"/>
+	<SubTexture name="left0002" x="1" y="864" width="929" height="870" frameX="-30" frameY="-1" frameWidth="960" frameHeight="872"/>
+	<SubTexture name="left0003" x="1" y="864" width="929" height="870" frameX="-30" frameY="-1" frameWidth="960" frameHeight="872"/>
+	<SubTexture name="left0004" x="2770" y="2614" width="941" height="871" frameX="-17" frameY="-0" frameWidth="960" frameHeight="872"/>
+	<SubTexture name="left0005" x="2770" y="2614" width="941" height="871" frameX="-17" frameY="-0" frameWidth="960" frameHeight="872"/>
+	<SubTexture name="left0006" x="931" y="872" width="946" height="870" frameX="-13" frameY="-1" frameWidth="960" frameHeight="872"/>
+	<SubTexture name="left0007" x="931" y="872" width="946" height="870" frameX="-13" frameY="-1" frameWidth="960" frameHeight="872"/>
+	<SubTexture name="left0008" x="1" y="864" width="929" height="870" frameX="-30" frameY="-1" frameWidth="960" frameHeight="872"/>
+	<SubTexture name="left0009" x="1" y="864" width="929" height="870" frameX="-30" frameY="-1" frameWidth="960" frameHeight="872"/>
+	<SubTexture name="left0010" x="2770" y="2614" width="941" height="871" frameX="-17" frameY="-0" frameWidth="960" frameHeight="872"/>
+	<SubTexture name="left0011" x="2770" y="2614" width="941" height="871" frameX="-17" frameY="-0" frameWidth="960" frameHeight="872"/>
+	<SubTexture name="right0000" x="1878" y="872" width="901" height="870" frameX="-14" frameY="-1" frameWidth="915" frameHeight="872"/>
+	<SubTexture name="right0001" x="1878" y="872" width="901" height="870" frameX="-14" frameY="-1" frameWidth="915" frameHeight="872"/>
+	<SubTexture name="right0002" x="2780" y="872" width="893" height="870" frameX="-2" frameY="-1" frameWidth="915" frameHeight="872"/>
+	<SubTexture name="right0003" x="2780" y="872" width="893" height="870" frameX="-2" frameY="-1" frameWidth="915" frameHeight="872"/>
+	<SubTexture name="right0004" x="1" y="2606" width="894" height="871" frameX="-0" frameY="-0" frameWidth="915" frameHeight="872"/>
+	<SubTexture name="right0005" x="1" y="2606" width="894" height="871" frameX="-0" frameY="-0" frameWidth="915" frameHeight="872"/>
+	<SubTexture name="right0006" x="3674" y="872" width="894" height="870" frameX="-1" frameY="-1" frameWidth="915" frameHeight="872"/>
+	<SubTexture name="right0007" x="3674" y="872" width="894" height="870" frameX="-1" frameY="-1" frameWidth="915" frameHeight="872"/>
+	<SubTexture name="right0008" x="2780" y="872" width="893" height="870" frameX="-2" frameY="-1" frameWidth="915" frameHeight="872"/>
+	<SubTexture name="right0009" x="2780" y="872" width="893" height="870" frameX="-2" frameY="-1" frameWidth="915" frameHeight="872"/>
+	<SubTexture name="right0010" x="1" y="2606" width="894" height="871" frameX="-0" frameY="-0" frameWidth="915" frameHeight="872"/>
+	<SubTexture name="right0011" x="1" y="2606" width="894" height="871" frameX="-0" frameY="-0" frameWidth="915" frameHeight="872"/>
+	<SubTexture name="tatatarara0000" x="4569" y="872" width="1157" height="870" frameX="-171" frameY="-176" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0001" x="4569" y="872" width="1157" height="870" frameX="-171" frameY="-176" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0002" x="5727" y="872" width="1017" height="870" frameX="-311" frameY="-176" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0003" x="921" y="1743" width="995" height="870" frameX="-333" frameY="-176" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0004" x="917" y="4380" width="913" height="894" rotated="true" frameX="-433" frameY="-133" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0005" x="1831" y="4380" width="913" height="894" rotated="true" frameX="-433" frameY="-133" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0006" x="2745" y="4380" width="946" height="894" rotated="true" frameX="-434" frameY="-100" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0007" x="3692" y="4380" width="938" height="894" rotated="true" frameX="-434" frameY="-108" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0008" x="895" y="3486" width="919" height="893" rotated="true" frameX="-435" frameY="-127" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0009" x="895" y="3486" width="919" height="893" rotated="true" frameX="-435" frameY="-127" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0010" x="4631" y="4381" width="915" height="894" rotated="true" frameX="-433" frameY="-131" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0011" x="1815" y="3486" width="1299" height="893" frameX="-28" frameY="-153" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0012" x="3115" y="3486" width="1300" height="893" frameX="-28" frameY="-153" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0013" x="1917" y="1743" width="1017" height="870" frameX="-311" frameY="-176" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0014" x="1" y="3478" width="893" height="893" frameX="-435" frameY="-153" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0015" x="4416" y="3486" width="893" height="893" frameX="-435" frameY="-153" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0016" x="5547" y="4381" width="946" height="894" rotated="true" frameX="-433" frameY="-100" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0017" x="6494" y="4381" width="938" height="894" rotated="true" frameX="-433" frameY="-108" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0018" x="5940" y="6171" width="957" height="946" rotated="true" frameX="-382" frameY="-89" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0019" x="5940" y="6171" width="957" height="946" rotated="true" frameX="-382" frameY="-89" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0020" x="5727" y="872" width="1017" height="870" frameX="-311" frameY="-176" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0021" x="921" y="1743" width="995" height="870" frameX="-333" frameY="-176" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0022" x="917" y="5275" width="1035" height="894" rotated="true" frameX="-433" frameY="-11" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0023" x="1953" y="5275" width="1035" height="894" rotated="true" frameX="-433" frameY="-11" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0024" x="2745" y="4380" width="946" height="894" rotated="true" frameX="-434" frameY="-100" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0025" x="3692" y="4380" width="938" height="894" rotated="true" frameX="-434" frameY="-108" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0026" x="3724" y="6171" width="1107" height="919" frameX="-221" frameY="-127" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0027" x="4832" y="6171" width="1107" height="919" frameX="-221" frameY="-127" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0028" x="3712" y="2614" width="1016" height="871" frameX="-311" frameY="-175" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0029" x="3712" y="2614" width="1016" height="871" frameX="-311" frameY="-175" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0030" x="2935" y="1743" width="995" height="870" frameX="-333" frameY="-176" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0031" x="2935" y="1743" width="995" height="870" frameX="-333" frameY="-176" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0032" x="2989" y="5275" width="942" height="894" rotated="true" frameX="-434" frameY="-104" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0033" x="3932" y="5276" width="942" height="894" rotated="true" frameX="-434" frameY="-104" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0034" x="5547" y="4381" width="946" height="894" rotated="true" frameX="-433" frameY="-100" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0035" x="6494" y="4381" width="938" height="894" rotated="true" frameX="-433" frameY="-108" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0036" x="1" y="5274" width="915" height="894" rotated="true" frameX="-434" frameY="-131" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0037" x="1" y="5274" width="915" height="894" rotated="true" frameX="-434" frameY="-131" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0038" x="5310" y="3487" width="911" height="893" rotated="true" frameX="-435" frameY="-135" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0039" x="3931" y="1743" width="1178" height="870" frameX="-150" frameY="-176" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0040" x="4729" y="2614" width="1177" height="871" frameX="-150" frameY="-175" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0041" x="3712" y="2614" width="1016" height="871" frameX="-311" frameY="-175" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0042" x="2935" y="1743" width="995" height="870" frameX="-333" frameY="-176" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0043" x="2935" y="1743" width="995" height="870" frameX="-333" frameY="-176" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0044" x="921" y="1743" width="995" height="870" frameX="-333" frameY="-176" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0045" x="6222" y="3487" width="931" height="893" rotated="true" frameX="-435" frameY="-115" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0046" x="4875" y="5276" width="931" height="894" rotated="true" frameX="-433" frameY="-115" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0047" x="5547" y="4381" width="946" height="894" rotated="true" frameX="-433" frameY="-100" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0048" x="3692" y="4380" width="938" height="894" rotated="true" frameX="-434" frameY="-108" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0049" x="1" y="5274" width="915" height="894" rotated="true" frameX="-434" frameY="-131" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0050" x="1" y="4380" width="915" height="893" rotated="true" frameX="-435" frameY="-131" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0051" x="5310" y="3487" width="911" height="893" rotated="true" frameX="-435" frameY="-135" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0052" x="5807" y="5276" width="911" height="894" rotated="true" frameX="-433" frameY="-135" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0053" x="917" y="6170" width="931" height="894" rotated="true" frameX="-433" frameY="-115" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0054" x="1849" y="6170" width="931" height="894" rotated="true" frameX="-434" frameY="-115" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0055" x="1" y="5274" width="915" height="894" rotated="true" frameX="-434" frameY="-131" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0056" x="1" y="4380" width="915" height="893" rotated="true" frameX="-435" frameY="-131" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0057" x="1" y="4380" width="915" height="893" rotated="true" frameX="-435" frameY="-131" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0058" x="1" y="6169" width="915" height="894" rotated="true" frameX="-433" frameY="-131" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="tatatarara0059" x="1" y="6169" width="915" height="894" rotated="true" frameX="-433" frameY="-131" frameWidth="1329" frameHeight="1047"/>
+	<SubTexture name="up0000" x="2781" y="6170" width="942" height="899" frameX="-9" frameY="-0" frameWidth="952" frameHeight="899"/>
+	<SubTexture name="up0001" x="2781" y="6170" width="942" height="899" frameX="-9" frameY="-0" frameWidth="952" frameHeight="899"/>
+	<SubTexture name="up0002" x="1" y="1735" width="919" height="870" frameX="-32" frameY="-24" frameWidth="952" frameHeight="899"/>
+	<SubTexture name="up0003" x="1" y="1735" width="919" height="870" frameX="-32" frameY="-24" frameWidth="952" frameHeight="899"/>
+	<SubTexture name="up0004" x="5907" y="2615" width="950" height="871" frameX="-0" frameY="-23" frameWidth="952" frameHeight="899"/>
+	<SubTexture name="up0005" x="5907" y="2615" width="950" height="871" frameX="-0" frameY="-23" frameWidth="952" frameHeight="899"/>
+	<SubTexture name="up0006" x="5110" y="1743" width="934" height="870" frameX="-17" frameY="-24" frameWidth="952" frameHeight="899"/>
+	<SubTexture name="up0007" x="5110" y="1743" width="934" height="870" frameX="-17" frameY="-24" frameWidth="952" frameHeight="899"/>
+	<SubTexture name="up0008" x="1" y="1735" width="919" height="870" frameX="-32" frameY="-24" frameWidth="952" frameHeight="899"/>
+	<SubTexture name="up0009" x="1" y="1735" width="919" height="870" frameX="-32" frameY="-24" frameWidth="952" frameHeight="899"/>
+	<SubTexture name="up0010" x="5907" y="2615" width="950" height="871" frameX="-0" frameY="-23" frameWidth="952" frameHeight="899"/>
+	<SubTexture name="up0011" x="5907" y="2615" width="950" height="871" frameX="-0" frameY="-23" frameWidth="952" frameHeight="899"/>
+</TextureAtlas>

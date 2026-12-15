@@ -1,0 +1,548 @@
+{
+	"song": {
+		"song": "guater-game-lefa-mix",
+		"bpm": 165,
+		"needsVoices": true,
+		"speed": 1.0,
+		"player1": "bf",
+		"player2": "dad",
+		"gfVersion": "gf",
+		"stage": "stage",
+		"notes": [
+			{
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"bpm": 165,
+				"changeBPM": true,
+				"altAnim": false,
+				"gfSection": false
+			},
+			{
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"bpm": 165,
+				"changeBPM": false,
+				"altAnim": false,
+				"gfSection": false
+			},
+			{
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"bpm": 165,
+				"changeBPM": false,
+				"altAnim": false,
+				"gfSection": false
+			},
+			{
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"bpm": 165,
+				"changeBPM": false,
+				"altAnim": false,
+				"gfSection": false
+			}
+		],
+		"events": [
+			[
+				43909.0909090909,
+				[
+					[
+						"Screen Coverer",
+						"false,000000,1,4",
+						"linear,In,camHUD,front"
+					],
+					[
+						"Change HUD Alpha",
+						"false,0,4",
+						"linear,In"
+					],
+					[
+						"Camera Modulo Change",
+						"999999,1",
+						"BEAT,0"
+					]
+				]
+			],
+			[
+				44727.2727272727,
+				[
+					[
+						"Lyrics",
+						"Add Text,do you want to play an underguater game?",
+						"-1,false"
+					],
+					[
+						"Lyrics",
+						"Set Color,#CEOOFF",
+						"-3342081,false"
+					],
+					[
+						"Bloom Effect",
+						"true,10,28",
+						"linear,In"
+					]
+				]
+			],
+			[46545.4545454545, [["Set Default Cam Zoom", "0.8", "camGame"]]],
+			[
+				47363.6363636364,
+				[
+					[
+						"Lyrics",
+						"Force remove all text,",
+						"-1,false"
+					],
+					[
+						"Bloom Effect",
+						"false,1,4",
+						"linear,In"
+					]
+				]
+			],
+			[
+				48000.0,
+				[
+					[
+						"Screen Coverer",
+						"false,000000,0,4",
+						"linear,In,camHUD,front"
+					],
+					[
+						"Camera Modulo Change",
+						"4,1",
+						"BEAT,0"
+					]
+				]
+			],
+			[
+				58687.5,
+				[
+					[
+						"Change HUD Alpha",
+						"true,1,4",
+						"linear,In"
+					],
+					[
+						"Set Default Cam Zoom",
+						"0.8",
+						"camGame"
+					]
+				]
+			],
+			[60187.5, [["Set Default Cam Zoom", "0.7", "camGame"]]],
+			[70500.0, [["Set Default Cam Zoom", "0.75", "camGame"]]],
+			[
+				71250.0,
+				[
+					[
+						"Set Default Cam Zoom",
+						"0.8",
+						"camGame"
+					],
+					[
+						"Saturation Effect",
+						"true,0.8,5",
+						"linear,In"
+					]
+				]
+			],
+			[
+				71812.5,
+				[
+					[
+						"CameraSpeed",
+						"20",
+						""
+					],
+					[
+						"Saturation Effect",
+						"false,0.01,4",
+						"linear,In"
+					],
+					[
+						"Camera Zoom",
+						"false,1.2,camGame,4",
+						"linear,In,direct,true"
+					]
+				]
+			],
+			[
+				72000.0,
+				[
+					[
+						"CameraSpeed",
+						"0.07",
+						""
+					],
+					[
+						"Saturation Effect",
+						"false,1,4",
+						"linear,In"
+					],
+					[
+						"Bloom Effect",
+						"false,4,4",
+						"linear,In"
+					],
+					[
+						"Set Default Cam Zoom",
+						"0.7",
+						"camGame"
+					]
+				]
+			],
+			[72093.75, [["Bloom Effect", "true,1,4", "linear,In"]]],
+			[
+				84000.0,
+				[
+					[
+						"CameraSpeed",
+						"0.1",
+						""
+					],
+					[
+						"Set Default Cam Zoom",
+						"0.8",
+						"camGame"
+					],
+					[
+						"Camera Modulo Change",
+						"1,1",
+						"BEAT,0"
+					]
+				]
+			],
+			[84352.9411764706, [["Set Default Cam Zoom", "0.9", "camGame"]]],
+			[84705.8823529412, [["Set Default Cam Zoom", "0.7", "camGame"]]],
+			[85411.7647058823, [["Set Default Cam Zoom", "0.8", "camGame"]]],
+			[85764.7058823529, [["Set Default Cam Zoom", "0.9", "camGame"]]],
+			[86117.6470588235, [["Set Default Cam Zoom", "0.8", "camGame"]]],
+			[86470.5882352941, [["Set Default Cam Zoom", "0.7", "camGame"]]],
+			[86823.5294117647, [["Set Default Cam Zoom", "0.8", "camGame"]]],
+			[87176.4705882353, [["Set Default Cam Zoom", "0.9", "camGame"]]],
+			[87529.4117647059, [["Set Default Cam Zoom", "0.7", "camGame"]]],
+			[88235.2941176471, [["Set Default Cam Zoom", "0.8", "camGame"]]],
+			[
+				88588.2352941177,
+				[
+					[
+						"Set Default Cam Zoom",
+						"0.9",
+						"camGame"
+					],
+					[
+						"Saturation Effect",
+						"true,0.01,1",
+						"linear,In"
+					]
+				]
+			],
+			[
+				88941.1764705882,
+				[
+					[
+						"Set Default Cam Zoom",
+						"0.8",
+						"camGame"
+					],
+					[
+						"Saturation Effect",
+						"false,1,4",
+						"linear,In"
+					],
+					[
+						"Bloom Effect",
+						"false,3,4",
+						"linear,In"
+					]
+				]
+			],
+			[89029.4117647059, [["Bloom Effect", "true,1,4", "linear,In"]]],
+			[89294.1176470588, [["Set Default Cam Zoom", "0.7", "camGame"]]],
+			[89647.0588235294, [["Set Default Cam Zoom", "0.8", "camGame"]]],
+			[90000.0, [["Set Default Cam Zoom", "0.9", "camGame"]]],
+			[90352.9411764706, [["Set Default Cam Zoom", "0.7", "camGame"]]],
+			[91058.8235294118, [["Set Default Cam Zoom", "0.8", "camGame"]]],
+			[91411.7647058823, [["Set Default Cam Zoom", "0.9", "camGame"]]],
+			[91764.7058823529, [["Set Default Cam Zoom", "0.8", "camGame"]]],
+			[92117.6470588235, [["Set Default Cam Zoom", "0.7", "camGame"]]],
+			[92470.5882352941, [["Set Default Cam Zoom", "0.8", "camGame"]]],
+			[92823.5294117647, [["Set Default Cam Zoom", "0.9", "camGame"]]],
+			[93176.4705882353, [["Set Default Cam Zoom", "0.7", "camGame"]]],
+			[93882.3529411765, [["Set Default Cam Zoom", "0.8", "camGame"]]],
+			[94235.2941176471, [["Set Default Cam Zoom", "0.9", "camGame"]]],
+			[94588.2352941177, [["Set Default Cam Zoom", "0.8", "camGame"]]],
+			[94941.1764705882, [["Set Default Cam Zoom", "0.7", "camGame"]]],
+			[95294.1176470588, [["Set Default Cam Zoom", "0.8", "camGame"]]],
+			[95647.0588235294, [["Set Default Cam Zoom", "0.9", "camGame"]]],
+			[96000.0, [["Set Default Cam Zoom", "0.7", "camGame"]]],
+			[96705.8823529412, [["Set Default Cam Zoom", "0.8", "camGame"]]],
+			[97058.8235294118, [["Set Default Cam Zoom", "0.9", "camGame"]]],
+			[97411.7647058823, [["Set Default Cam Zoom", "0.8", "camGame"]]],
+			[97764.7058823529, [["Set Default Cam Zoom", "0.7", "camGame"]]],
+			[98117.6470588235, [["Set Default Cam Zoom", "0.8", "camGame"]]],
+			[98470.5882352941, [["Set Default Cam Zoom", "0.9", "camGame"]]],
+			[98823.5294117647, [["Set Default Cam Zoom", "0.7", "camGame"]]],
+			[99529.4117647059, [["Set Default Cam Zoom", "0.8", "camGame"]]],
+			[99882.3529411765, [["Set Default Cam Zoom", "0.9", "camGame"]]],
+			[100235.294117647, [["Set Default Cam Zoom", "0.8", "camGame"]]],
+			[100588.235294118, [["Set Default Cam Zoom", "0.7", "camGame"]]],
+			[100941.176470588, [["Set Default Cam Zoom", "0.8", "camGame"]]],
+			[101294.117647059, [["Set Default Cam Zoom", "0.9", "camGame"]]],
+			[101647.058823529, [["Set Default Cam Zoom", "0.7", "camGame"]]],
+			[102352.941176471, [["Set Default Cam Zoom", "0.8", "camGame"]]],
+			[102705.882352941, [["Set Default Cam Zoom", "0.9", "camGame"]]],
+			[103058.823529412, [["Set Default Cam Zoom", "0.8", "camGame"]]],
+			[103411.764705882, [["Set Default Cam Zoom", "0.7", "camGame"]]],
+			[103764.705882353, [["Set Default Cam Zoom", "0.8", "camGame"]]],
+			[104117.647058824, [["Set Default Cam Zoom", "0.9", "camGame"]]],
+			[104470.588235294, [["Set Default Cam Zoom", "0.7", "camGame"]]],
+			[105176.470588235, [["Set Default Cam Zoom", "0.8", "camGame"]]],
+			[105529.411764706, [["Set Default Cam Zoom", "0.9", "camGame"]]],
+			[105882.352941176, [["Set Default Cam Zoom", "0.8", "camGame"]]],
+			[106235.294117647, [["Set Default Cam Zoom", "1", "camGame"]]],
+			[
+				106588.235294118,
+				[
+					[
+						"CameraSpeed",
+						"0.02",
+						""
+					],
+					[
+						"Bloom Effect",
+						"false,3,4",
+						"linear,In"
+					],
+					[
+						"Set Default Cam Zoom",
+						"0.7",
+						"camGame"
+					],
+					[
+						"Saturation Effect",
+						"false,1,4",
+						"linear,In"
+					],
+					[
+						"Camera Modulo Change",
+						"4,1",
+						"BEAT,0"
+					],
+					[
+						"Cinematic Bars",
+						"true,0.2,8",
+						"linear,In,camGame"
+					]
+				]
+			],
+			[106676.470588235, [["Bloom Effect", "true,1.5,4", "linear,In"]]],
+			[129176.470588235, [["Screen Coverer", "false,000000,1,2", "linear,In,camHUD,back"]]],
+			[
+				130676.470588235,
+				[
+					[
+						"Camera Modulo Change",
+						"9999999,1",
+						"BEAT,0"
+					],
+					[
+						"CameraSpeed",
+						"0.05",
+						""
+					],
+					[
+						"Saturation Effect",
+						"false,1,4",
+						"linear,In"
+					],
+					[
+						"Bloom Effect",
+						"false,1.2,4",
+						"linear,In"
+					]
+				]
+			],
+			[144176.470588235, [["Camera Modulo Change", "4,1", "BEAT,0"]]],
+			[156176.470588235, [["Set Default Cam Zoom", "1.2", "camGame"]]],
+			[168176.470588235, [["Set Default Cam Zoom", "1.1", "camGame"]]],
+			[178676.470588235, [["Set Default Cam Zoom", "1.2", "camGame"]]],
+			[179426.470588235, [["Set Default Cam Zoom", "1.4", "camGame"]]],
+			[
+				180176.470588235,
+				[
+					[
+						"Cinematic Bars",
+						"false,0,4",
+						"linear,In,camHUD"
+					],
+					[
+						"Set Default Cam Zoom",
+						"1",
+						"camGame"
+					],
+					[
+						"Camera Flash",
+						"false,FFFFFF",
+						"4,camHUD"
+					],
+					[
+						"CameraSpeed",
+						"0.08",
+						""
+					],
+					[
+						"Bloom Effect",
+						"false,1,4",
+						"linear,In"
+					],
+					[
+						"Saturation Effect",
+						"false,1,4",
+						"linear,In"
+					]
+				]
+			],
+			[
+				188647.058823529,
+				[
+					[
+						"Camera Position",
+						"300,650,true,16",
+						"quart,Out,false"
+					],
+					[
+						"Set Default Cam Zoom",
+						"1.2",
+						"camGame"
+					]
+				]
+			],
+			[189352.941176471, [["Set Default Cam Zoom", "1.4", "camGame"]]],
+			[190058.823529412, [["Set Default Cam Zoom", "1.6", "camGame"]]],
+			[190764.705882353, [["Set Default Cam Zoom", "0.9", "camGame"]]],
+			[191470.588235294, [["Set Default Cam Zoom", "1", "camGame"]]],
+			[
+				202764.705882353,
+				[
+					[
+						"Set Default Cam Zoom",
+						"0.85",
+						"camGame"
+					],
+					[
+						"Bloom Effect",
+						"false,8,4",
+						"linear,In"
+					],
+					[
+						"Camera Modulo Change",
+						"1,1",
+						"BEAT,0"
+					]
+				]
+			],
+			[202852.941176471, [["Bloom Effect", "true,1,4", "linear,In"]]],
+			[225264.705882353, [["Set Default Cam Zoom", "1.2", "camGame"]]],
+			[
+				225352.941176471,
+				[
+					[
+						"Set Default Cam Zoom",
+						"1.2",
+						"camGame"
+					],
+					[
+						"Bloom Effect",
+						"false,2,4",
+						"linear,In"
+					]
+				]
+			],
+			[225441.176470588, [["Bloom Effect", "true,1,4", "linear,In"]]],
+			[225705.882352941, [["Set Default Cam Zoom", "1", "camGame"]]],
+			[226764.705882353, [["Set Default Cam Zoom", "1.2", "camGame"]]],
+			[227117.647058824, [["Set Default Cam Zoom", "1", "camGame"]]],
+			[228176.470588235, [["Set Default Cam Zoom", "1.2", "camGame"]]],
+			[228529.411764706, [["Set Default Cam Zoom", "1", "camGame"]]],
+			[229588.235294118, [["Set Default Cam Zoom", "1.2", "camGame"]]],
+			[229941.176470588, [["Set Default Cam Zoom", "1.4", "camGame"]]],
+			[230294.117647059, [["Set Default Cam Zoom", "0.9", "camGame"]]],
+			[231000.0, [["Set Default Cam Zoom", "1.2", "camGame"]]],
+			[231352.941176471, [["Set Default Cam Zoom", "1", "camGame"]]],
+			[232411.764705882, [["Set Default Cam Zoom", "1.2", "camGame"]]],
+			[232764.705882353, [["Set Default Cam Zoom", "1", "camGame"]]],
+			[233823.529411765, [["Set Default Cam Zoom", "1.2", "camGame"]]],
+			[234176.470588235, [["Set Default Cam Zoom", "1", "camGame"]]],
+			[235235.294117647, [["Set Default Cam Zoom", "1.2", "camGame"]]],
+			[235588.235294118, [["Set Default Cam Zoom", "1.4", "camGame"]]],
+			[235941.176470588, [["Set Default Cam Zoom", "0.9", "camGame"]]],
+			[
+				236647.058823529,
+				[
+					[
+						"Set Default Cam Zoom",
+						"1",
+						"camGame"
+					],
+					[
+						"CameraSpeed",
+						"0.1",
+						""
+					]
+				]
+			],
+			[240647.058823529, [["Set Default Cam Zoom", "1.1", "camGame"]]],
+			[240980.392156863, [["Set Default Cam Zoom", "1.2", "camGame"]]],
+			[241313.725490196, [["Set Default Cam Zoom", "1.3", "camGame"]]],
+			[241647.058823529, [["Set Default Cam Zoom", "1.4", "camGame"]]],
+			[241980.392156863, [["Set Default Cam Zoom", "1", "camGame"]]],
+			[
+				245980.392156863,
+				[
+					[
+						"Camera Position",
+						"520,650,true,16",
+						"quart,Out,false"
+					],
+					[
+						"Set Default Cam Zoom",
+						"0.8",
+						"camGame"
+					]
+				]
+			],
+			[
+				247313.725490196,
+				[
+					[
+						"Change HUD Alpha",
+						"false,0,4",
+						"linear,In"
+					],
+					[
+						"Screen Coverer",
+						"false,000000,1,4",
+						"linear,In,camHUD,front"
+					],
+					[
+						"Camera Modulo Change",
+						"999999,1",
+						"BEAT,0"
+					]
+				]
+			],
+			[249980.392156863, [["Play Video", "DIGAMELO", ""]]],
+			[277980.392156863, [["Screen Coverer", "false,000000,1,4", "linear,In,camHUD,front"]]]
+		],
+		"format": "psych_v1"
+	}
+}

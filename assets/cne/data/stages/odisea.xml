@@ -1,0 +1,43 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/odisea/" startCamPosX="100" name="caf" zoom="0.45">
+	<sprite x="-1403" sprite="teatrofondo1" y="-701" name="teatrofondo1"/>
+	<sprite x="-1403" sprite="teatrofondoacto2" y="-701" alpha="0" name="teatrofondoacto2"/>
+	<sprite x="-1403" sprite="teatrofondoacto3" y="-701" alpha="0" name="teatrofondoacto3"/>
+	<sprite x="989" sprite="bolaspelota" y="-362" name="bolaspelota" scale="2" alpha="0">
+		<anim x="0" loop="false" y="0" fps="24" anim="caer" type="none" name="caer"/>
+		<anim x="0" loop="true" y="0" fps="24" anim="MUERTO" type="loop" name="MUERTO"/>
+	
+	</sprite>
+	<sprite x="770" sprite="bolasangel" y="-233" name="bolasangel" scale="2" alpha="1">
+		<anim x="0" loop="false" y="0" fps="24" anim="TODAENTERA" type="none" name="TODAENTERA"/>
+	
+	</sprite>
+	<sprite x="271" sprite="cortinasuperior1" y="-701" name="cortinasuperior1"/>
+	<girlfriend camxoffset="-250" x="1070" camyoffset="200" y="678"/>
+	<dad x="361" camyoffset="-180" y="142"/>
+	<boyfriend camxoffset="-250" x="1139" camyoffset="-30" y="-338"/>
+	<sprite x="-1403" sprite="elmejor" y="-701" alpha="0" name="elmejor"/>
+	<sprite x="163" sprite="lucecitas" y="131" name="lucecitas" scale="1.3"/>
+	<sprite x="-191" sprite="CORTINAS" y="-701" name="CORTINAS">
+		<anim x="0" loop="false" y="0" fps="20" anim="cerrar" type="none" name="cerrar"/>
+		<anim x="0" loop="false" y="0" fps="24" anim="abrir" type="none" name="abrir"/>
+	
+	</sprite>
+	<sprite x="-1403" sprite="teatropp1" y="-701" name="teatropp1"/>
+	<sprite x="4247" sprite="CHEZZAR" y="-160" name="CHEZZAR" scale="2" alpha="1">
+		<anim x="0" loop="true" y="0" fps="24" anim="MUERTO" type="loop" name="MUERTO"/>
+	
+	</sprite>
+	<sprite x="6348" sprite="taburete" y="1293" name="taburete" scale="2"/>
+	<sprite x="-892" sprite="focos1" y="-701" name="focos1"/>
+	<sprite x="-892" sprite="focosacto3" y="-701" alpha="0" name="focosacto3"/>
+	<sprite x="-1386" sprite="sillaspublico" y="1520" alpha="1" name="sillaspublico"/>
+	<sprite x="835" sprite="PUBLICO1" y="1520" name="PUBLICO1" scale="1" alpha="1">
+		<anim x="0" loop="false" y="0" fps="24" anim="anim" type="none" name="anim"/>
+	
+	</sprite>
+	<sprite x="835" sprite="PUBLICO2" y="1520" name="PUBLICO2" scale="1" alpha="1">
+		<anim x="0" loop="false" y="0" fps="24" anim="anim" type="none" name="anim"/>
+	
+	</sprite>
+</stage>

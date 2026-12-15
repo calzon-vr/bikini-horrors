@@ -1,0 +1,15 @@
+<!DOCTYPE codename-engine-character>
+<character x="-10" y="75" sprite="funny/falsobob" scale="0.55" camx="60" camy="-70" icon="icon-falso" color="#6758ff">
+	<anim name="idle" anim="idle" loop="true"/>
+	<anim name="singUP" anim="up" x="30" y="60" indices="0..9"/>
+	<anim name="singLEFT" anim="left" x="112" y="-16" indices="0..9"/>
+	<anim name="singRIGHT" anim="right" x="-58" y="-21" indices="0..9"/>
+	<anim name="singDOWN" anim="down" x="-7" y="-49" indices="0..9"/>
+	<anim name="dead" anim="dead" x="145" y="154" loop="true"/>
+	<anim name="catch" anim="catch" x="3" y="214"/>
+	<anim name="singUP-alt" anim="upalt" x="20" y="116"/>
+	<anim name="singDOWN-alt" anim="downalt" x="68" y="-47"/>
+	<anim name="singLEFT-alt" anim="leftalt" x="155" y="-12"/>
+	<anim name="singRIGHT-alt" anim="rightalt" x="36" y="30"/>
+	<anim name="walk" anim="walk" x="-49.09" y="-10.91" loop="true"/>
+</character>

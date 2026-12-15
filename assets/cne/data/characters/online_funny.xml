@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="funny/funny_bob" flipX="true" camx="-120" camy="-150" isPlayer="true" icon="icon-funny" gameOverChar="online_gameover" color="#e43f83">
+	<anim name="idle" anim="idle" loop="true"/>
+	<anim name="singUP" anim="up" x="91" y="484"/>
+	<anim name="singLEFT" anim="left" x="692" y="225"/>
+	<anim name="singRIGHT" anim="right" x="101" y="38"/>
+	<anim name="singDOWN" anim="down" x="-10" y="193"/>
+	<anim name="spinprep" anim="spinprep" x="160" y="-128"/>
+	<anim name="spin" anim="spin" x="118" loop="true" indices="0..3"/>
+</character>

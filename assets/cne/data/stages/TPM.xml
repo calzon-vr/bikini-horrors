@@ -1,0 +1,67 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/TPM/" startCamPosX="100" name="caf" zoom="0.8">
+	<sprite x="-1403" scroll="0.8" sprite="putofondo" y="-701" scale="0.5" name="putofondo"/>
+	<sprite x="-1151" scroll="0.8" sprite="putoacido" y="456" scale="0.5" name="putoacido" type="loop" loop="true"/>
+	<sprite antialiasing="false" x="-151" scroll="0.8" sprite="putocraneo" y="776" scale="0.5" name="putocraneo">
+		<anim x="0" loop="true" y="0" fps="24" anim="idle" type="loop" name="idle"/>
+
+	</sprite>
+	<sprite antialiasing="false" x="-1217" sprite="putopuente" y="-958" type="none" scale="0.5" name="putopuente"/>
+	
+
+	<sprite antialiasing="false" x="841" scroll="0.9" sprite="rope" y="57" name="rope1" scale="0.8">
+		<anim x="0" loop="true" y="0" fps="24" anim="normal" type="loop" name="idle"/>
+		<anim x="0" loop="false" y="0" fps="24" anim="broke" type="none" name="broke"/>
+	
+	</sprite>
+	<sprite antialiasing="false" x="1129" scroll="0.9" sprite="rope" y="52" name="rope2" scale="0.8">
+		<anim x="0" loop="true" y="0" fps="24" anim="normal" type="loop" name="idle"/>
+		<anim x="0" loop="false" y="0" fps="24" anim="broke" type="none" name="broke"/>
+
+	</sprite>
+	<sprite antialiasing="false" x="1408" scroll="0.9" sprite="rope" y="68" name="rope3" scale="0.8">
+		<anim x="0" loop="true" y="0" fps="24" anim="normal" type="loop" name="idle"/>
+		<anim x="0" loop="false" y="0" fps="24" anim="broke" type="none" name="broke"/>
+
+	</sprite>
+	<sprite antialiasing="false" x="1644" scroll="0.9" sprite="rope" y="53" name="rope4" scale="0.8">
+		<anim x="0" loop="true" y="0" fps="24" anim="normal" type="loop" name="idle"/>
+		<anim x="0" loop="false" y="0" fps="24" anim="broke" type="none" name="broke"/>
+
+	</sprite>
+	<sprite antialiasing="false" x="1864" scroll="0.9" sprite="rope" y="63" name="rope5" scale="0.8">
+		<anim x="0" loop="true" y="0" fps="24" anim="normal" type="loop" name="idle"/>
+		<anim x="0" loop="false" y="0" fps="24" anim="broke" type="none" name="broke"/>
+
+	</sprite>
+	<sprite antialiasing="false" x="753" scroll="0.9" sprite="tammy" y="401" angle="180" name="tammy" scale="0.8">
+		<anim x="0" loop="true" y="0" fps="24" anim="idle" type="loop" name="idle"/>
+		<anim x="4" loop="false" y="0" fps="24" anim="blink" type="none" name="blink"/>
+
+	</sprite>
+	<sprite antialiasing="false" x="1039" scroll="0.9" sprite="temmy" y="409" angle="180" name="temmy" scale="0.8">
+		<anim x="0" loop="true" y="0" fps="24" anim="idle" type="loop" name="idle"/>
+		<anim x="0" loop="false" y="0" fps="24" anim="look" type="none" name="look"/>
+
+	</sprite>
+	<sprite antialiasing="false" x="1312" scroll="0.9" sprite="timmy" y="402" angle="180" name="timmy" scale="0.8">
+		<anim x="0" loop="true" y="0" fps="24" anim="idle" type="loop" name="idle"/>
+
+	</sprite>
+	<sprite antialiasing="false" x="1560" scroll="0.9" sprite="tommy" y="399" angle="180" name="tommy" scale="0.8">
+		<anim x="0" loop="true" y="0" fps="24" anim="idle" type="loop" name="idle"/>
+		<anim x="36" loop="false" y="16" fps="24" anim="struggle" type="none" name="struggle"/>
+
+	</sprite>
+	<sprite antialiasing="false" x="1748" scroll="0.9" sprite="TAEIOUNNY_KENNY" y="399" angle="180" name="taeounny" scale="0.8">
+		<anim x="0" loop="true" y="0" fps="24" anim="idle" type="loop" name="idle"/>
+
+	</sprite>
+
+	<sprite antialiasing="false" x="2001" sprite="castigador" y="785" type="none" name="castigador" alpha="0"/>
+
+	<girlfriend camxoffset="-250" x="1070" camyoffset="200" y="678"/>
+	<dad x="61" camyoffset="-180" y="1042"/>
+	<boyfriend camxoffset="-250" x="219" camyoffset="-30" y="748"/>
+	<sprite x="200" sprite="gradiente" y="100" alpha="0.6" scale="1.3" name="gradiente"/>
+</stage>

@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="geometry/povgroot" camy="80" icon="icon-tung" color="#00FFD8" holdTime="6.1">
+	<anim name="idle" anim="idle" loop="true"/>
+	<anim name="singUP" anim="up" x="81" y="17"/>
+	<anim name="singLEFT" anim="left" x="118" y="-88"/>
+	<anim name="singRIGHT" anim="right" x="-60" y="65"/>
+	<anim name="singDOWN" anim="down" x="26" y="-14"/>
+</character>

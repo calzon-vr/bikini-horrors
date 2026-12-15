@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="tentaculos.png" width="3947" height="2741">
+	<SubTexture name="idle0000" x="3216" y="2009" width="345" height="115" frameX="-327" frameY="-660" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0000" x="3216" y="2009" width="345" height="115" frameX="-327" frameY="-660" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0001" x="3216" y="2009" width="345" height="115" frameX="-327" frameY="-660" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0002" x="3674" y="830" width="272" height="167" frameX="-363" frameY="-617" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0003" x="3674" y="830" width="272" height="167" frameX="-363" frameY="-617" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0004" x="3216" y="1736" width="452" height="272" rotated="true" frameX="-363" frameY="-330" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0005" x="3216" y="1736" width="452" height="272" rotated="true" frameX="-363" frameY="-330" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0006" x="3674" y="1" width="272" height="419" frameX="-363" frameY="-363" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0007" x="3674" y="1" width="272" height="419" frameX="-363" frameY="-363" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0008" x="3674" y="421" width="272" height="408" frameX="-363" frameY="-374" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0009" x="3674" y="421" width="272" height="408" frameX="-363" frameY="-374" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0010" x="3674" y="421" width="272" height="408" frameX="-363" frameY="-374" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0011" x="3674" y="421" width="272" height="408" frameX="-363" frameY="-374" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0012" x="3674" y="421" width="272" height="408" frameX="-363" frameY="-374" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0013" x="3674" y="421" width="272" height="408" frameX="-363" frameY="-374" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0014" x="3674" y="421" width="272" height="408" frameX="-363" frameY="-374" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0015" x="3674" y="421" width="272" height="408" frameX="-363" frameY="-374" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0016" x="3674" y="421" width="272" height="408" frameX="-363" frameY="-374" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0017" x="3674" y="421" width="272" height="408" frameX="-363" frameY="-374" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0018" x="3674" y="421" width="272" height="408" frameX="-363" frameY="-374" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0019" x="3674" y="421" width="272" height="408" frameX="-363" frameY="-374" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0020" x="3674" y="421" width="272" height="408" frameX="-363" frameY="-374" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0021" x="3674" y="421" width="272" height="408" frameX="-363" frameY="-374" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0022" x="3674" y="421" width="272" height="408" frameX="-363" frameY="-374" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0023" x="3674" y="421" width="272" height="408" frameX="-363" frameY="-374" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0024" x="3674" y="421" width="272" height="408" frameX="-363" frameY="-374" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0025" x="3674" y="421" width="272" height="408" frameX="-363" frameY="-374" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0026" x="3674" y="421" width="272" height="408" frameX="-363" frameY="-374" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0027" x="3674" y="421" width="272" height="408" frameX="-363" frameY="-374" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0028" x="3674" y="421" width="272" height="408" frameX="-363" frameY="-374" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0029" x="3674" y="421" width="272" height="408" frameX="-363" frameY="-374" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0030" x="3674" y="421" width="272" height="408" frameX="-363" frameY="-374" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0031" x="3674" y="421" width="272" height="408" frameX="-363" frameY="-374" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0032" x="3674" y="421" width="272" height="408" frameX="-363" frameY="-374" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0033" x="3674" y="421" width="272" height="408" frameX="-363" frameY="-374" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0034" x="3674" y="421" width="272" height="408" frameX="-363" frameY="-374" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0035" x="3216" y="1163" width="433" height="572" rotated="true" frameX="-63" frameY="-349" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0036" x="3216" y="1163" width="433" height="572" rotated="true" frameX="-63" frameY="-349" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0037" x="3216" y="1163" width="433" height="572" rotated="true" frameX="-63" frameY="-349" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0038" x="3216" y="1163" width="433" height="572" rotated="true" frameX="-63" frameY="-349" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0039" x="3216" y="1163" width="433" height="572" rotated="true" frameX="-63" frameY="-349" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0040" x="3216" y="1163" width="433" height="572" rotated="true" frameX="-63" frameY="-349" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0041" x="3216" y="1163" width="433" height="572" rotated="true" frameX="-63" frameY="-349" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0042" x="3216" y="1163" width="433" height="572" rotated="true" frameX="-63" frameY="-349" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0043" x="3216" y="1163" width="433" height="572" rotated="true" frameX="-63" frameY="-349" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0044" x="3216" y="1163" width="433" height="572" rotated="true" frameX="-63" frameY="-349" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0045" x="3216" y="1163" width="433" height="572" rotated="true" frameX="-63" frameY="-349" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0046" x="3216" y="1163" width="433" height="572" rotated="true" frameX="-63" frameY="-349" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0047" x="3216" y="1163" width="433" height="572" rotated="true" frameX="-63" frameY="-349" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0048" x="3216" y="1163" width="433" height="572" rotated="true" frameX="-63" frameY="-349" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0049" x="3216" y="1163" width="433" height="572" rotated="true" frameX="-63" frameY="-349" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0050" x="3216" y="1163" width="433" height="572" rotated="true" frameX="-63" frameY="-349" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0051" x="3216" y="1163" width="433" height="572" rotated="true" frameX="-63" frameY="-349" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0052" x="3216" y="1163" width="433" height="572" rotated="true" frameX="-63" frameY="-349" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0053" x="3216" y="1163" width="433" height="572" rotated="true" frameX="-63" frameY="-349" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0054" x="3216" y="1163" width="433" height="572" rotated="true" frameX="-63" frameY="-349" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0055" x="3216" y="1163" width="433" height="572" rotated="true" frameX="-63" frameY="-349" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0056" x="3216" y="1163" width="433" height="572" rotated="true" frameX="-63" frameY="-349" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0057" x="3216" y="1163" width="433" height="572" rotated="true" frameX="-63" frameY="-349" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0058" x="3216" y="1163" width="433" height="572" rotated="true" frameX="-63" frameY="-349" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0059" x="3216" y="1163" width="433" height="572" rotated="true" frameX="-63" frameY="-349" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0060" x="3216" y="1163" width="433" height="572" rotated="true" frameX="-63" frameY="-349" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0061" x="3216" y="1163" width="433" height="572" rotated="true" frameX="-63" frameY="-349" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0062" x="3216" y="1163" width="433" height="572" rotated="true" frameX="-63" frameY="-349" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0063" x="3216" y="1163" width="433" height="572" rotated="true" frameX="-63" frameY="-349" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0064" x="3224" y="1" width="449" height="580" rotated="true" frameX="-55" frameY="-340" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0065" x="3224" y="1" width="449" height="580" rotated="true" frameX="-55" frameY="-340" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0066" x="3224" y="1" width="449" height="580" rotated="true" frameX="-55" frameY="-340" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0067" x="3224" y="1" width="449" height="580" rotated="true" frameX="-55" frameY="-340" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0068" x="3224" y="1" width="449" height="580" rotated="true" frameX="-55" frameY="-340" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0069" x="3224" y="1" width="449" height="580" rotated="true" frameX="-55" frameY="-340" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0070" x="3224" y="582" width="449" height="580" rotated="true" frameX="-55" frameY="-340" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0071" x="3224" y="582" width="449" height="580" rotated="true" frameX="-55" frameY="-340" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0072" x="842" y="1732" width="730" height="485" frameX="-55" frameY="-340" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0073" x="842" y="1732" width="730" height="485" frameX="-55" frameY="-340" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0074" x="1633" y="1656" width="804" height="570" frameX="-56" frameY="-238" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0075" x="1633" y="1656" width="804" height="570" frameX="-56" frameY="-238" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0076" x="1246" y="1" width="450" height="856" rotated="true" frameX="-55" frameY="-339" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0077" x="1246" y="1" width="450" height="856" rotated="true" frameX="-55" frameY="-339" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0078" x="1" y="1" width="449" height="897" rotated="true" frameX="-56" frameY="-340" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0079" x="1" y="1" width="449" height="897" rotated="true" frameX="-56" frameY="-340" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0080" x="1" y="1694" width="840" height="533" frameX="-24" frameY="-301" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0081" x="1" y="1694" width="840" height="533" frameX="-24" frameY="-301" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0082" x="1697" y="1" width="712" height="830" rotated="true" frameX="-28" frameY="-146" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0083" x="1697" y="1" width="712" height="830" rotated="true" frameX="-28" frameY="-146" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0084" x="871" y="899" width="761" height="832" rotated="true" frameX="-23" frameY="-116" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0085" x="871" y="899" width="761" height="832" rotated="true" frameX="-23" frameY="-116" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0086" x="2410" y="830" width="784" height="825" rotated="true" frameX="-16" frameY="-100" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0087" x="2410" y="830" width="784" height="825" rotated="true" frameX="-16" frameY="-100" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0088" x="2410" y="830" width="784" height="825" rotated="true" frameX="-16" frameY="-100" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0089" x="2410" y="830" width="784" height="825" rotated="true" frameX="-16" frameY="-100" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0090" x="2410" y="830" width="784" height="825" rotated="true" frameX="-16" frameY="-100" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0091" x="2410" y="830" width="784" height="825" rotated="true" frameX="-16" frameY="-100" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0092" x="2410" y="830" width="784" height="825" rotated="true" frameX="-16" frameY="-100" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0093" x="2410" y="830" width="784" height="825" rotated="true" frameX="-16" frameY="-100" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0094" x="2410" y="830" width="784" height="825" rotated="true" frameX="-16" frameY="-100" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0095" x="2410" y="830" width="784" height="825" rotated="true" frameX="-16" frameY="-100" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0096" x="2410" y="830" width="784" height="825" rotated="true" frameX="-16" frameY="-100" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0097" x="2410" y="830" width="784" height="825" rotated="true" frameX="-16" frameY="-100" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0098" x="2410" y="830" width="784" height="825" rotated="true" frameX="-16" frameY="-100" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0099" x="2410" y="1" width="813" height="828" frameX="-20" frameY="-64" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0100" x="2410" y="1" width="813" height="828" frameX="-20" frameY="-64" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0101" x="2410" y="1" width="813" height="828" frameX="-20" frameY="-64" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0102" x="451" y="1" width="794" height="897" frameX="-24" frameY="-0" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0103" x="451" y="1" width="794" height="897" frameX="-24" frameY="-0" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0104" x="451" y="1" width="794" height="897" frameX="-24" frameY="-0" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0105" x="451" y="1" width="794" height="897" frameX="-24" frameY="-0" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0106" x="1" y="899" width="869" height="794" rotated="true" frameX="-24" frameY="-28" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0107" x="1" y="899" width="869" height="794" rotated="true" frameX="-24" frameY="-28" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0108" x="1697" y="832" width="708" height="784" rotated="true" frameX="-21" frameY="-146" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0109" x="1697" y="832" width="708" height="784" rotated="true" frameX="-21" frameY="-146" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0110" x="1697" y="832" width="708" height="784" rotated="true" frameX="-21" frameY="-146" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0111" x="3040" y="2164" width="578" height="513" frameX="-170" frameY="-320" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0112" x="3040" y="2164" width="578" height="513" frameX="-170" frameY="-320" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0113" x="1822" y="2227" width="595" height="493" frameX="-162" frameY="-340" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0114" x="1822" y="2227" width="595" height="493" frameX="-162" frameY="-340" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0115" x="612" y="2228" width="605" height="498" frameX="-157" frameY="-335" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0116" x="612" y="2228" width="605" height="498" frameX="-157" frameY="-335" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0117" x="612" y="2228" width="605" height="498" frameX="-157" frameY="-335" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0118" x="612" y="2228" width="605" height="498" frameX="-157" frameY="-335" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0119" x="612" y="2228" width="605" height="498" frameX="-157" frameY="-335" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0120" x="612" y="2228" width="605" height="498" frameX="-157" frameY="-335" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0121" x="612" y="2228" width="605" height="498" frameX="-157" frameY="-335" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0122" x="612" y="2228" width="605" height="498" frameX="-157" frameY="-335" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0123" x="612" y="2228" width="605" height="498" frameX="-157" frameY="-335" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0124" x="612" y="2228" width="605" height="498" frameX="-157" frameY="-335" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0125" x="612" y="2228" width="605" height="498" frameX="-157" frameY="-335" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0126" x="612" y="2228" width="605" height="498" frameX="-157" frameY="-335" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0127" x="612" y="2228" width="605" height="498" frameX="-157" frameY="-335" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0128" x="612" y="2228" width="605" height="498" frameX="-157" frameY="-335" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0129" x="612" y="2228" width="605" height="498" frameX="-157" frameY="-335" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0130" x="612" y="2228" width="605" height="498" frameX="-157" frameY="-335" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0131" x="612" y="2228" width="605" height="498" frameX="-157" frameY="-335" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0132" x="612" y="2228" width="605" height="498" frameX="-157" frameY="-335" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0133" x="612" y="2228" width="605" height="498" frameX="-157" frameY="-335" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0134" x="612" y="2228" width="605" height="498" frameX="-157" frameY="-335" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0135" x="612" y="2228" width="605" height="498" frameX="-157" frameY="-335" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0136" x="612" y="2228" width="605" height="498" frameX="-157" frameY="-335" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0137" x="612" y="2228" width="605" height="498" frameX="-157" frameY="-335" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0138" x="612" y="2228" width="605" height="498" frameX="-157" frameY="-335" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0139" x="612" y="2228" width="605" height="498" frameX="-157" frameY="-335" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0140" x="612" y="2228" width="605" height="498" frameX="-157" frameY="-335" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0141" x="612" y="2228" width="605" height="498" frameX="-157" frameY="-335" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0142" x="612" y="2228" width="605" height="498" frameX="-157" frameY="-335" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0143" x="1218" y="2227" width="603" height="489" frameX="-163" frameY="-344" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0144" x="1218" y="2227" width="603" height="489" frameX="-163" frameY="-344" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0145" x="2438" y="2164" width="601" height="527" frameX="-159" frameY="-317" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0146" x="2438" y="2164" width="601" height="527" frameX="-159" frameY="-317" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0147" x="1" y="2228" width="610" height="512" frameX="-119" frameY="-380" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0148" x="1" y="2228" width="610" height="512" frameX="-119" frameY="-380" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0149" x="2438" y="1656" width="777" height="507" frameX="-0" frameY="-514" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0150" x="2438" y="1656" width="777" height="507" frameX="-0" frameY="-514" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0151" x="2406" y="832" width="1" height="1" frameX="-0" frameY="-0" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0152" x="2406" y="832" width="1" height="1" frameX="-0" frameY="-0" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0153" x="2406" y="832" width="1" height="1" frameX="-0" frameY="-0" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0154" x="2406" y="832" width="1" height="1" frameX="-0" frameY="-0" frameWidth="956" frameHeight="1024"/>
+	<SubTexture name="tentaculo0155" x="2406" y="832" width="1" height="1" frameX="-0" frameY="-0" frameWidth="956" frameHeight="1024"/>
+</TextureAtlas>

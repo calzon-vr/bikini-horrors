@@ -1,0 +1,80 @@
+{
+    "animations": [
+        {
+            "loop": true,
+            "offsets": [
+                -115,
+                -96
+            ],
+            "anim": "idle",
+            "fps": 24,
+            "name": "idle",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -106,
+                -96
+            ],
+            "anim": "singUP",
+            "fps": 24,
+            "name": "up",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -114,
+                -96
+            ],
+            "anim": "singLEFT",
+            "fps": 24,
+            "name": "left",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -107,
+                -96
+            ],
+            "anim": "singRIGHT",
+            "fps": 24,
+            "name": "right",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -71,
+                -96
+            ],
+            "anim": "singDOWN",
+            "fps": 24,
+            "name": "down",
+            "indices": []
+        }
+    ],
+    "vocals_file": "",
+    "no_antialiasing": true,
+    "image": "characters/geometry/grootbobF",
+    "position": [
+        0,
+        0
+    ],
+    "healthicon": "icon-tung",
+    "flip_x": false,
+    "healthbar_colors": [
+        240,
+        112,
+        112
+    ],
+    "camera_position": [
+        350,
+        -80
+    ],
+    "sing_duration": 4,
+    "scale": 1.25,
+    "_editor_isPlayer": false
+}

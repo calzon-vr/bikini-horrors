@@ -1,0 +1,271 @@
+{
+	"song": {
+		"song": "Kekkan Draiton",
+		"bpm": 190,
+		"needsVoices": true,
+		"speed": 1.0,
+		"player1": "bf",
+		"player2": "dad",
+		"gfVersion": "gf",
+		"stage": "stage",
+		"notes": [
+			{
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"bpm": 190,
+				"changeBPM": true,
+				"altAnim": false,
+				"gfSection": false
+			},
+			{
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"bpm": 190,
+				"changeBPM": false,
+				"altAnim": false,
+				"gfSection": false
+			},
+			{
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"bpm": 190,
+				"changeBPM": false,
+				"altAnim": false,
+				"gfSection": false
+			},
+			{
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"lengthInSteps": 16,
+				"mustHitSection": true,
+				"bpm": 190,
+				"changeBPM": false,
+				"altAnim": false,
+				"gfSection": false
+			}
+		],
+		"events": [
+			[
+				0.0,
+				[
+					[
+						"Play Video",
+						"fuck",
+						""
+					],
+					[
+						"Bloom Effect",
+						"false,5,4",
+						"linear,In"
+					]
+				]
+			],
+			[11368.4210526316, [["Bloom Effect", "true,1,16", "expo,Out"]]],
+			[16421.0526315789, [["Camera Movement", "1,true,4,expo", "Out,0,0"]]],
+			[
+				21473.6842105263,
+				[
+					[
+						"Camera Movement",
+						"0,true,6,expo",
+						"Out,0,0"
+					],
+					[
+						"Camera Zoom",
+						"true,0.45,camGame,10",
+						"expo,Out,direct,false"
+					]
+				]
+			],
+			[26526.3157894737, [["Camera Movement", "1,true,6,expo", "Out,0,0"]]],
+			[30157.8947368421, [["Camera Zoom", "true,0.47,camGame,6", "expo,Out,direct,false"]]],
+			[
+				31578.9473684211,
+				[
+					[
+						"Camera Movement",
+						"0,true,6,expo",
+						"Out,0,0"
+					],
+					[
+						"Camera Zoom",
+						"true,0.45,camGame,4",
+						"quad,Out,direct,false"
+					]
+				]
+			],
+			[36631.5789473684, [["Camera Movement", "1,true,6,expo", "Out,0,0"]]],
+			[
+				41684.2105263158,
+				[
+					[
+						"Camera Movement",
+						"0,true,13,back",
+						"InOut,0,0"
+					],
+					[
+						"Camera Zoom",
+						"true,0.55,camGame,10",
+						"quad,Out,direct,false"
+					],
+					[
+						"Saturation Effect",
+						"true,0.5,15",
+						"expo,Out"
+					]
+				]
+			],
+			[46736.8421052632, [["Camera Movement", "1,true,13,back", "InOut,0,0"]]],
+			[50684.2105263158, [["Camera Zoom", "true,0.6,camGame,4", "expo,Out,direct,false"]]],
+			[
+				51789.4736842105,
+				[
+					[
+						"Saturation Effect",
+						"true,1,3",
+						"linear,In"
+					],
+					[
+						"Bloom Effect",
+						"false,6,4",
+						"linear,In"
+					],
+					[
+						"Camera Movement",
+						"0,true,6,expo",
+						"Out,0,0"
+					],
+					[
+						"Camera Zoom",
+						"true,0.4,camGame,10",
+						"quint,Out,direct,false"
+					]
+				]
+			],
+			[51868.4210526316, [["Bloom Effect", "true,1,10", "quad,Out"]]],
+			[56842.1052631579, [["Camera Movement", "1,true,4,circ", "Out,0,0"]]],
+			[61894.7368421053, [["Camera Movement", "0,true,4,circ", "Out,0,0"]]],
+			[66947.3684210526, [["Camera Movement", "1,true,4,circ", "Out,0,0"]]],
+			[
+				72000.0,
+				[
+					[
+						"Camera Movement",
+						"0,true,3.5,bounce",
+						"Out,0,0"
+					],
+					[
+						"Camera Zoom",
+						"true,0.53,camGame,3",
+						"bounce,Out,direct,false"
+					]
+				]
+			],
+			[72473.6842105263, [["Camera Movement", "1,true,3.5,bounce", "Out,0,0"]]],
+			[72947.3684210526, [["Camera Movement", "0,true,3.5,bounce", "Out,0,0"]]],
+			[73263.1578947368, [["Camera Zoom", "true,0.49,camGame,5", "bounce,Out,direct,false"]]],
+			[
+				74526.3157894737,
+				[
+					[
+						"Camera Zoom",
+						"true,0.55,camGame,7",
+						"expo,Out,direct,false"
+					],
+					[
+						"Saturation Effect",
+						"true,0.65,6",
+						"quad,Out"
+					]
+				]
+			],
+			[79578.9473684211, [["Camera Movement", "1,true,9,elastic", "InOut,0,0"]]],
+			[84631.5789473684, [["Camera Movement", "0,true,9,elastic", "InOut,0,0"]]],
+			[89684.2105263158, [["Camera Movement", "1,true,9,elastic", "InOut,0,0"]]],
+			[
+				92210.5263157895,
+				[
+					[
+						"Camera Movement",
+						"0,true,13,CLASSIC",
+						"In,150,0"
+					],
+					[
+						"Camera Zoom",
+						"true,0.42,camGame,14",
+						"quad,Out,direct,false"
+					],
+					[
+						"Saturation Effect",
+						"true,1,10",
+						"sine,Out"
+					]
+				]
+			],
+			[
+				93473.6842105263,
+				[
+					[
+						"Camera Movement",
+						"1,true,3,bounce",
+						"Out,0,0"
+					],
+					[
+						"Camera Zoom",
+						"true,0.65,camGame,3",
+						"bounce,Out,direct,false"
+					]
+				]
+			],
+			[
+				94973.6842105263,
+				[
+					[
+						"Camera Movement",
+						"0,true,1,CLASSIC",
+						"Out,0,0"
+					],
+					[
+						"Camera Zoom",
+						"false,0.6,camGame,3",
+						"bounce,Out,direct,false"
+					]
+				]
+			],
+			[95289.4736842105, [["Change Character", "dad", "groot_s"]]],
+			[95289.4736842105, [["Camera Movement", "1,false,9,elastic", "InOut,0,0"]]],
+			[120000.0, [["HScript Call", "changeNoteSkin", ""]]],
+			[142815.789473684, [["WHO", "Si un intento fallido de una Langosta tu quieres ser!", "pose"]]],
+			[146842.105263158, [["WHO", "Se un hermitaño, tacaño de un medio tamaño;", "laugh"]]],
+			[149684.210526316, [["WHO", "un Krustaceo Kascarudo mazo extraño y más bien crudo", "blush"]]],
+			[152526.315789474, [["WHO", "crudo sería tonto beber del hogar que te cobija hasta perecer", "cry"]]],
+			[156947.368421053, [["WHO", "Cual total fracaso, avaro como los de antaño", "laugh"]]],
+			[160105.263157895, [["WHO", "Un Krustaceo, mas kornudo, Traigan soga y hagan nudo.", "blush"]]],
+			[162947.368421053, [["WHO", "", "idle"]]],
+			[
+				167052.631578948,
+				[
+					[
+						"HScript Call",
+						"changeNoteSkinBack",
+						""
+					],
+					[
+						"Camera Zoom",
+						"true,0.65,camGame,4",
+						"linear,In,direct,false"
+					]
+				]
+			],
+			[206619.560712806, [["Bloom Effect", "false,4,4", "linear,In"]]],
+			[206737.670949026, [["Bloom Effect", "true,1,7", "quad,Out"]]]
+		],
+		"format": "psych_v1"
+	}
+}

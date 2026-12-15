@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="abuela/jordiwailll" flipX="true" camy="60" isPlayer="true" icon="icon-carol" color="#E200FF" holdNoteAnim="true">
+	<anim name="idle" anim="idle" x="-1" y="2" loop="true"/>
+	<anim name="singDOWN" anim="down" x="-2" y="-2" fps="16"/>
+	<anim name="singRIGHT" anim="right" x="-14" y="2" fps="16"/>
+	<anim name="singLEFT" anim="left" x="67" y="2" fps="16"/>
+	<anim name="singUP" anim="up" x="-1" y="19" fps="16"/>
+	<anim name="look" anim="quecojones" x="-1" y="19" fps="16"/>
+</character>

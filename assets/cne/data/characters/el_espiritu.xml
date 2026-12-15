@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="1200" y="-300" sprite="rempalago/ELESPIRITU" camx="-450" camy="300" isPlayer="true" icon="nothing" color="#000000" holdTime="6.1">
+	<anim name="idle" anim="idle"/>
+	<anim name="singUP" anim="up" x="-21" y="52"/>
+	<anim name="singRIGHT" anim="left" x="-35" y="-237"/>
+	<anim name="singLEFT" anim="right" x="225.8" y="-255.2"/>
+	<anim name="singDOWN" anim="down" x="27.15" y="-28"/>
+</character>

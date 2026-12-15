@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="spongephanes.png" width="2548" height="6742">
+	<SubTexture name="sponge_down0000" x="1" y="976" width="964" height="940" rotated="true" frameX="-0" frameY="-51" frameWidth="971" frameHeight="1017"/>
+	<SubTexture name="sponge_down0001" x="1" y="976" width="964" height="940" rotated="true" frameX="-0" frameY="-51" frameWidth="971" frameHeight="1017"/>
+	<SubTexture name="sponge_down0002" x="1138" y="944" width="1000" height="970" rotated="true" frameX="-0" frameY="-16" frameWidth="971" frameHeight="1017"/>
+	<SubTexture name="sponge_down0003" x="1138" y="944" width="1000" height="970" rotated="true" frameX="-0" frameY="-16" frameWidth="971" frameHeight="1017"/>
+	<SubTexture name="sponge_down0004" x="1138" y="944" width="1000" height="970" rotated="true" frameX="-0" frameY="-16" frameWidth="971" frameHeight="1017"/>
+	<SubTexture name="sponge_down0005" x="1138" y="944" width="1000" height="970" rotated="true" frameX="-0" frameY="-16" frameWidth="971" frameHeight="1017"/>
+	<SubTexture name="sponge_down0006" x="1138" y="944" width="1000" height="970" rotated="true" frameX="-0" frameY="-16" frameWidth="971" frameHeight="1017"/>
+	<SubTexture name="sponge_down0007" x="1138" y="944" width="1000" height="970" rotated="true" frameX="-0" frameY="-16" frameWidth="971" frameHeight="1017"/>
+	<SubTexture name="sponge_down0008" x="1138" y="944" width="1000" height="970" rotated="true" frameX="-0" frameY="-16" frameWidth="971" frameHeight="1017"/>
+	<SubTexture name="sponge_down0009" x="1138" y="944" width="1000" height="970" rotated="true" frameX="-0" frameY="-16" frameWidth="971" frameHeight="1017"/>
+	<SubTexture name="sponge_down0010" x="1138" y="944" width="1000" height="970" rotated="true" frameX="-0" frameY="-16" frameWidth="971" frameHeight="1017"/>
+	<SubTexture name="sponge_down0011" x="1138" y="944" width="1000" height="970" rotated="true" frameX="-0" frameY="-16" frameWidth="971" frameHeight="1017"/>
+	<SubTexture name="sponge_down0012" x="1138" y="944" width="1000" height="970" rotated="true" frameX="-0" frameY="-16" frameWidth="971" frameHeight="1017"/>
+	<SubTexture name="sponge_down0013" x="1138" y="944" width="1000" height="970" rotated="true" frameX="-0" frameY="-16" frameWidth="971" frameHeight="1017"/>
+	<SubTexture name="sponge_down0014" x="1138" y="944" width="1000" height="970" rotated="true" frameX="-0" frameY="-16" frameWidth="971" frameHeight="1017"/>
+	<SubTexture name="sponge_idle0000" x="1" y="3233" width="919" height="636" rotated="true" frameX="-19" frameY="-11" frameWidth="690" frameHeight="931"/>
+	<SubTexture name="sponge_idle0001" x="1" y="3233" width="919" height="636" rotated="true" frameX="-19" frameY="-11" frameWidth="690" frameHeight="931"/>
+	<SubTexture name="sponge_idle0002" x="1" y="3233" width="919" height="636" rotated="true" frameX="-19" frameY="-11" frameWidth="690" frameHeight="931"/>
+	<SubTexture name="sponge_idle0003" x="1920" y="1917" width="627" height="917" frameX="-24" frameY="-13" frameWidth="690" frameHeight="931"/>
+	<SubTexture name="sponge_idle0004" x="1920" y="1917" width="627" height="917" frameX="-24" frameY="-13" frameWidth="690" frameHeight="931"/>
+	<SubTexture name="sponge_idle0005" x="1" y="3872" width="917" height="627" rotated="true" frameX="-24" frameY="-13" frameWidth="690" frameHeight="931"/>
+	<SubTexture name="sponge_idle0006" x="1" y="3872" width="917" height="627" rotated="true" frameX="-24" frameY="-13" frameWidth="690" frameHeight="931"/>
+	<SubTexture name="sponge_idle0007" x="1" y="5831" width="632" height="910" frameX="-23" frameY="-20" frameWidth="690" frameHeight="931"/>
+	<SubTexture name="sponge_idle0008" x="1" y="5831" width="632" height="910" frameX="-23" frameY="-20" frameWidth="690" frameHeight="931"/>
+	<SubTexture name="sponge_idle0009" x="1" y="5831" width="632" height="910" frameX="-23" frameY="-20" frameWidth="690" frameHeight="931"/>
+	<SubTexture name="sponge_idle0010" x="636" y="5831" width="647" height="908" frameX="-19" frameY="-22" frameWidth="690" frameHeight="931"/>
+	<SubTexture name="sponge_idle0011" x="636" y="5831" width="647" height="908" frameX="-19" frameY="-22" frameWidth="690" frameHeight="931"/>
+	<SubTexture name="sponge_idle0012" x="636" y="5831" width="647" height="908" frameX="-19" frameY="-22" frameWidth="690" frameHeight="931"/>
+	<SubTexture name="sponge_idle0013" x="919" y="5043" width="911" height="658" rotated="true" frameX="-13" frameY="-19" frameWidth="690" frameHeight="931"/>
+	<SubTexture name="sponge_idle0014" x="919" y="5043" width="911" height="658" rotated="true" frameX="-13" frameY="-19" frameWidth="690" frameHeight="931"/>
+	<SubTexture name="sponge_idle0015" x="1" y="5169" width="911" height="659" rotated="true" frameX="-13" frameY="-19" frameWidth="690" frameHeight="931"/>
+	<SubTexture name="sponge_idle0016" x="1" y="5169" width="911" height="659" rotated="true" frameX="-13" frameY="-19" frameWidth="690" frameHeight="931"/>
+	<SubTexture name="sponge_idle0017" x="1" y="5169" width="911" height="659" rotated="true" frameX="-13" frameY="-19" frameWidth="690" frameHeight="931"/>
+	<SubTexture name="sponge_idle0018" x="1" y="4502" width="915" height="664" rotated="true" frameX="-8" frameY="-15" frameWidth="690" frameHeight="931"/>
+	<SubTexture name="sponge_idle0019" x="1" y="4502" width="915" height="664" rotated="true" frameX="-8" frameY="-15" frameWidth="690" frameHeight="931"/>
+	<SubTexture name="sponge_idle0020" x="1840" y="4677" width="664" height="915" frameX="-8" frameY="-15" frameWidth="690" frameHeight="931"/>
+	<SubTexture name="sponge_idle0021" x="1840" y="4677" width="664" height="915" frameX="-8" frameY="-15" frameWidth="690" frameHeight="931"/>
+	<SubTexture name="sponge_idle0022" x="1840" y="4677" width="664" height="915" frameX="-8" frameY="-15" frameWidth="690" frameHeight="931"/>
+	<SubTexture name="sponge_idle0023" x="1847" y="2837" width="662" height="917" frameX="-8" frameY="-14" frameWidth="690" frameHeight="931"/>
+	<SubTexture name="sponge_idle0024" x="1847" y="2837" width="662" height="917" frameX="-8" frameY="-14" frameWidth="690" frameHeight="931"/>
+	<SubTexture name="sponge_idle0025" x="1845" y="3757" width="662" height="917" frameX="-8" frameY="-14" frameWidth="690" frameHeight="931"/>
+	<SubTexture name="sponge_idle0026" x="1845" y="3757" width="662" height="917" frameX="-8" frameY="-14" frameWidth="690" frameHeight="931"/>
+	<SubTexture name="sponge_idle0027" x="1" y="2583" width="920" height="647" rotated="true" frameX="-14" frameY="-11" frameWidth="690" frameHeight="931"/>
+	<SubTexture name="sponge_idle0028" x="1" y="2583" width="920" height="647" rotated="true" frameX="-14" frameY="-11" frameWidth="690" frameHeight="931"/>
+	<SubTexture name="sponge_idle0029" x="1" y="2583" width="920" height="647" rotated="true" frameX="-14" frameY="-11" frameWidth="690" frameHeight="931"/>
+	<SubTexture name="sponge_idle0030" x="924" y="2598" width="920" height="646" rotated="true" frameX="-14" frameY="-11" frameWidth="690" frameHeight="931"/>
+	<SubTexture name="sponge_idle0031" x="924" y="2598" width="920" height="646" rotated="true" frameX="-14" frameY="-11" frameWidth="690" frameHeight="931"/>
+	<SubTexture name="sponge_left0000" x="921" y="4147" width="916" height="893" rotated="true" frameX="-0" frameY="-17" frameWidth="916" frameHeight="933"/>
+	<SubTexture name="sponge_left0001" x="921" y="4147" width="916" height="893" rotated="true" frameX="-0" frameY="-17" frameWidth="916" frameHeight="933"/>
+	<SubTexture name="sponge_left0002" x="923" y="3247" width="919" height="897" rotated="true" frameX="-19" frameY="-14" frameWidth="916" frameHeight="933"/>
+	<SubTexture name="sponge_left0003" x="923" y="3247" width="919" height="897" rotated="true" frameX="-19" frameY="-14" frameWidth="916" frameHeight="933"/>
+	<SubTexture name="sponge_left0004" x="923" y="3247" width="919" height="897" rotated="true" frameX="-19" frameY="-14" frameWidth="916" frameHeight="933"/>
+	<SubTexture name="sponge_left0005" x="923" y="3247" width="919" height="897" rotated="true" frameX="-19" frameY="-14" frameWidth="916" frameHeight="933"/>
+	<SubTexture name="sponge_left0006" x="923" y="3247" width="919" height="897" rotated="true" frameX="-19" frameY="-14" frameWidth="916" frameHeight="933"/>
+	<SubTexture name="sponge_left0007" x="923" y="3247" width="919" height="897" rotated="true" frameX="-19" frameY="-14" frameWidth="916" frameHeight="933"/>
+	<SubTexture name="sponge_left0008" x="923" y="3247" width="919" height="897" rotated="true" frameX="-19" frameY="-14" frameWidth="916" frameHeight="933"/>
+	<SubTexture name="sponge_left0009" x="923" y="3247" width="919" height="897" rotated="true" frameX="-19" frameY="-14" frameWidth="916" frameHeight="933"/>
+	<SubTexture name="sponge_left0010" x="923" y="3247" width="919" height="897" rotated="true" frameX="-19" frameY="-14" frameWidth="916" frameHeight="933"/>
+	<SubTexture name="sponge_left0011" x="923" y="3247" width="919" height="897" rotated="true" frameX="-19" frameY="-14" frameWidth="916" frameHeight="933"/>
+	<SubTexture name="sponge_left0012" x="923" y="3247" width="919" height="897" rotated="true" frameX="-19" frameY="-14" frameWidth="916" frameHeight="933"/>
+	<SubTexture name="sponge_left0013" x="923" y="3247" width="919" height="897" rotated="true" frameX="-19" frameY="-14" frameWidth="916" frameHeight="933"/>
+	<SubTexture name="sponge_left0014" x="923" y="3247" width="919" height="897" rotated="true" frameX="-19" frameY="-14" frameWidth="916" frameHeight="933"/>
+	<SubTexture name="sponge_right0000" x="968" y="1917" width="949" height="678" rotated="true" frameX="-5" frameY="-10" frameWidth="705" frameHeight="960"/>
+	<SubTexture name="sponge_right0001" x="968" y="1917" width="949" height="678" rotated="true" frameX="-5" frameY="-10" frameWidth="705" frameHeight="960"/>
+	<SubTexture name="sponge_right0002" x="1" y="1919" width="949" height="661" rotated="true" frameX="-0" frameY="-10" frameWidth="705" frameHeight="960"/>
+	<SubTexture name="sponge_right0003" x="1" y="1919" width="949" height="661" rotated="true" frameX="-0" frameY="-10" frameWidth="705" frameHeight="960"/>
+	<SubTexture name="sponge_right0004" x="1" y="1919" width="949" height="661" rotated="true" frameX="-0" frameY="-10" frameWidth="705" frameHeight="960"/>
+	<SubTexture name="sponge_right0005" x="1" y="1919" width="949" height="661" rotated="true" frameX="-0" frameY="-10" frameWidth="705" frameHeight="960"/>
+	<SubTexture name="sponge_right0006" x="1" y="1919" width="949" height="661" rotated="true" frameX="-0" frameY="-10" frameWidth="705" frameHeight="960"/>
+	<SubTexture name="sponge_right0007" x="1" y="1919" width="949" height="661" rotated="true" frameX="-0" frameY="-10" frameWidth="705" frameHeight="960"/>
+	<SubTexture name="sponge_right0008" x="1" y="1919" width="949" height="661" rotated="true" frameX="-0" frameY="-10" frameWidth="705" frameHeight="960"/>
+	<SubTexture name="sponge_right0009" x="1" y="1919" width="949" height="661" rotated="true" frameX="-0" frameY="-10" frameWidth="705" frameHeight="960"/>
+	<SubTexture name="sponge_right0010" x="1" y="1919" width="949" height="661" rotated="true" frameX="-0" frameY="-10" frameWidth="705" frameHeight="960"/>
+	<SubTexture name="sponge_right0011" x="1" y="1919" width="949" height="661" rotated="true" frameX="-0" frameY="-10" frameWidth="705" frameHeight="960"/>
+	<SubTexture name="sponge_right0012" x="1" y="1919" width="949" height="661" rotated="true" frameX="-0" frameY="-10" frameWidth="705" frameHeight="960"/>
+	<SubTexture name="sponge_right0013" x="1" y="1919" width="949" height="661" rotated="true" frameX="-0" frameY="-10" frameWidth="705" frameHeight="960"/>
+	<SubTexture name="sponge_right0014" x="1" y="1919" width="949" height="661" rotated="true" frameX="-0" frameY="-10" frameWidth="705" frameHeight="960"/>
+	<SubTexture name="sponge_scary0000" x="1286" y="5704" width="729" height="745" frameX="-0" frameY="-0" frameWidth="729" frameHeight="745"/>
+	<SubTexture name="sponge_up0000" x="1" y="1" width="1134" height="972" rotated="true" frameX="-3" frameY="-0" frameWidth="975" frameHeight="1134"/>
+	<SubTexture name="sponge_up0001" x="1" y="1" width="1134" height="972" rotated="true" frameX="-3" frameY="-0" frameWidth="975" frameHeight="1134"/>
+	<SubTexture name="sponge_up0002" x="1138" y="1" width="1099" height="940" rotated="true" frameX="-0" frameY="-32" frameWidth="975" frameHeight="1134"/>
+	<SubTexture name="sponge_up0003" x="1138" y="1" width="1099" height="940" rotated="true" frameX="-0" frameY="-32" frameWidth="975" frameHeight="1134"/>
+	<SubTexture name="sponge_up0004" x="1138" y="1" width="1099" height="940" rotated="true" frameX="-0" frameY="-32" frameWidth="975" frameHeight="1134"/>
+	<SubTexture name="sponge_up0005" x="1138" y="1" width="1099" height="940" rotated="true" frameX="-0" frameY="-32" frameWidth="975" frameHeight="1134"/>
+	<SubTexture name="sponge_up0006" x="1138" y="1" width="1099" height="940" rotated="true" frameX="-0" frameY="-32" frameWidth="975" frameHeight="1134"/>
+	<SubTexture name="sponge_up0007" x="1138" y="1" width="1099" height="940" rotated="true" frameX="-0" frameY="-32" frameWidth="975" frameHeight="1134"/>
+	<SubTexture name="sponge_up0008" x="1138" y="1" width="1099" height="940" rotated="true" frameX="-0" frameY="-32" frameWidth="975" frameHeight="1134"/>
+	<SubTexture name="sponge_up0009" x="1138" y="1" width="1099" height="940" rotated="true" frameX="-0" frameY="-32" frameWidth="975" frameHeight="1134"/>
+	<SubTexture name="sponge_up0010" x="1138" y="1" width="1099" height="940" rotated="true" frameX="-0" frameY="-32" frameWidth="975" frameHeight="1134"/>
+	<SubTexture name="sponge_up0011" x="1138" y="1" width="1099" height="940" rotated="true" frameX="-0" frameY="-32" frameWidth="975" frameHeight="1134"/>
+	<SubTexture name="sponge_up0012" x="1138" y="1" width="1099" height="940" rotated="true" frameX="-0" frameY="-32" frameWidth="975" frameHeight="1134"/>
+	<SubTexture name="sponge_up0013" x="1138" y="1" width="1099" height="940" rotated="true" frameX="-0" frameY="-32" frameWidth="975" frameHeight="1134"/>
+	<SubTexture name="sponge_up0014" x="1138" y="1" width="1099" height="940" rotated="true" frameX="-0" frameY="-32" frameWidth="975" frameHeight="1134"/>
+	<SubTexture name="sponge_up0015" x="1138" y="1" width="1099" height="940" rotated="true" frameX="-0" frameY="-32" frameWidth="975" frameHeight="1134"/>
+</TextureAtlas>

@@ -1,0 +1,13 @@
+<!DOCTYPE codename-engine-character>
+<character x="600" y="-150" sprite="TPM/tymmyow" camx="-160" camy="80" icon="icon-tymmy" color="#F83A50" holdTime="6.1">
+	<anim name="idle" anim="idle" loop="true"/>
+	<anim name="singUP" anim="up" x="106" y="218"/>
+	<anim name="singLEFT" anim="left" x="162" y="100"/>
+	<anim name="singRIGHT" anim="right" x="51" y="107"/>
+	<anim name="singDOWN" anim="down" x="128" y="16"/>
+	<anim name="idle-alt" anim="iALT" loop="true"/>
+	<anim name="singUP-alt" anim="uALT" x="106" y="218"/>
+	<anim name="singLEFT-alt" anim="lALT" x="162" y="100"/>
+	<anim name="singRIGHT-alt" anim="rALT" x="51" y="107"/>
+	<anim name="singDOWN-alt" anim="dALT" x="128" y="16"/>
+</character>

@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="wawaluigi.png">
+	<!-- Created with Adobe Animate version 21.0.2.37893 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="wawaluigiattack0000" x="5" y="5" width="879" height="893" pivotX="549.7" pivotY="492.35"/>
+	<SubTexture name="wawaluigiattack0001" x="5" y="5" width="879" height="893"/>
+	<SubTexture name="wawaluigiattack0002" x="889" y="5" width="879" height="893"/>
+	<SubTexture name="wawaluigiattack0003" x="889" y="5" width="879" height="893"/>
+	<SubTexture name="wawaluigiattack0004" x="1773" y="5" width="879" height="893"/>
+	<SubTexture name="wawaluigiattack0005" x="1773" y="5" width="879" height="893"/>
+	<SubTexture name="wawaluigiattack0006" x="2657" y="5" width="879" height="893"/>
+	<SubTexture name="wawaluigiattack0007" x="2657" y="5" width="879" height="893"/>
+	<SubTexture name="wawaluigiattack0008" x="5" y="903" width="879" height="893"/>
+	<SubTexture name="wawaluigiattack0009" x="5" y="903" width="879" height="893"/>
+	<SubTexture name="wawaluigiidle0000" x="889" y="903" width="637" height="832" pivotX="338.3" pivotY="431.45"/>
+	<SubTexture name="wawaluigiidle0001" x="889" y="903" width="637" height="832"/>
+	<SubTexture name="wawaluigiidle0002" x="1531" y="903" width="637" height="832"/>
+	<SubTexture name="wawaluigiidle0003" x="1531" y="903" width="637" height="832"/>
+	<SubTexture name="wawaluigiidle0004" x="2173" y="903" width="637" height="832"/>
+	<SubTexture name="wawaluigiidle0005" x="2173" y="903" width="637" height="832"/>
+	<SubTexture name="wawaluigiidle0006" x="2815" y="903" width="637" height="832"/>
+	<SubTexture name="wawaluigiidle0007" x="2815" y="903" width="637" height="832"/>
+	<SubTexture name="wawaluigiidle0008" x="5" y="1801" width="637" height="832"/>
+	<SubTexture name="wawaluigiidle0009" x="5" y="1801" width="637" height="832"/>
+	<SubTexture name="wawaluigilaugh0000" x="647" y="1801" width="628" height="871" pivotX="329.85" pivotY="470.6"/>
+	<SubTexture name="wawaluigilaugh0001" x="647" y="1801" width="628" height="871"/>
+	<SubTexture name="wawaluigilaugh0002" x="1280" y="1801" width="628" height="871"/>
+	<SubTexture name="wawaluigilaugh0003" x="1280" y="1801" width="628" height="871"/>
+</TextureAtlas>

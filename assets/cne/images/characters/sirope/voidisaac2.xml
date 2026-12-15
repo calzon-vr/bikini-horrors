@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Tex-Packer-EX v0.7.2 https://kitzsh.github.io/tex-packer-ex
+-->
+<TextureAtlas imagePath="voidisaac2.png" width="5232" height="5477">
+  <SubTexture name="colordown0000.png" x="5" y="4876"  width="467" height="479" frameX="-0" frameY="-24" frameWidth="467" frameHeight="505"/>
+  <SubTexture name="colordown0001.png" x="5" y="4876"  width="467" height="479" frameX="-0" frameY="-24" frameWidth="467" frameHeight="505"/>
+  <SubTexture name="colordown0002.png" x="5" y="4876"  width="467" height="479" frameX="-0" frameY="-24" frameWidth="467" frameHeight="505"/>
+  <SubTexture name="colordown0003.png" x="4718" y="547" width="505" height="461" rotated="true"  frameX="-3" frameY="-0" frameWidth="467" frameHeight="505"/>
+  <SubTexture name="colordown0004.png" x="4718" y="547" width="505" height="461" rotated="true"  frameX="-3" frameY="-0" frameWidth="467" frameHeight="505"/>
+  <SubTexture name="colordown0005.png" x="4718" y="547" width="505" height="461" rotated="true"  frameX="-3" frameY="-0" frameWidth="467" frameHeight="505"/>
+  <SubTexture name="colordown0006.png" x="4718" y="547" width="505" height="461" rotated="true"  frameX="-3" frameY="-0" frameWidth="467" frameHeight="505"/>
+  <SubTexture name="colordown0007.png" x="4718" y="547" width="505" height="461" rotated="true"  frameX="-3" frameY="-0" frameWidth="467" frameHeight="505"/>
+  <SubTexture name="colordown0008.png" x="4718" y="547" width="505" height="461" rotated="true"  frameX="-3" frameY="-0" frameWidth="467" frameHeight="505"/>
+  <SubTexture name="colordown0009.png" x="4718" y="547" width="505" height="461" rotated="true"  frameX="-3" frameY="-0" frameWidth="467" frameHeight="505"/>
+  <SubTexture name="colordown0010.png" x="4718" y="547" width="505" height="461" rotated="true"  frameX="-3" frameY="-0" frameWidth="467" frameHeight="505"/>
+  <SubTexture name="colordown0011.png" x="4718" y="547" width="505" height="461" rotated="true"  frameX="-3" frameY="-0" frameWidth="467" frameHeight="505"/>
+  <SubTexture name="colordown0012.png" x="4718" y="547" width="505" height="461" rotated="true"  frameX="-3" frameY="-0" frameWidth="467" frameHeight="505"/>
+  <SubTexture name="colordown0013.png" x="4718" y="547" width="505" height="461" rotated="true"  frameX="-3" frameY="-0" frameWidth="467" frameHeight="505"/>
+  <SubTexture name="colordown0014.png" x="4718" y="547" width="505" height="461" rotated="true"  frameX="-3" frameY="-0" frameWidth="467" frameHeight="505"/>
+  <SubTexture name="colordown0015.png" x="4718" y="547" width="505" height="461" rotated="true"  frameX="-3" frameY="-0" frameWidth="467" frameHeight="505"/>
+  <SubTexture name="colordown0016.png" x="4718" y="547" width="505" height="461" rotated="true"  frameX="-3" frameY="-0" frameWidth="467" frameHeight="505"/>
+  <SubTexture name="colordown0017.png" x="4718" y="547" width="505" height="461" rotated="true"  frameX="-3" frameY="-0" frameWidth="467" frameHeight="505"/>
+  <SubTexture name="colordown0018.png" x="4718" y="547" width="505" height="461" rotated="true"  frameX="-3" frameY="-0" frameWidth="467" frameHeight="505"/>
+  <SubTexture name="colordown0019.png" x="4718" y="547" width="505" height="461" rotated="true"  frameX="-3" frameY="-0" frameWidth="467" frameHeight="505"/>
+  <SubTexture name="coloridle0000.png" x="4602" y="3134"  width="461" height="637" frameX="-0" frameY="-0" frameWidth="461" frameHeight="637"/>
+  <SubTexture name="coloridle0001.png" x="4602" y="3134"  width="461" height="637" frameX="-0" frameY="-0" frameWidth="461" frameHeight="637"/>
+  <SubTexture name="coloridle0002.png" x="4602" y="3134"  width="461" height="637" frameX="-0" frameY="-0" frameWidth="461" frameHeight="637"/>
+  <SubTexture name="coloridle0003.png" x="4612" y="1027"  width="460" height="637" frameX="-0" frameY="-0" frameWidth="461" frameHeight="637"/>
+  <SubTexture name="coloridle0004.png" x="4612" y="1027"  width="460" height="637" frameX="-0" frameY="-0" frameWidth="461" frameHeight="637"/>
+  <SubTexture name="coloridle0005.png" x="4612" y="1027"  width="460" height="637" frameX="-0" frameY="-0" frameWidth="461" frameHeight="637"/>
+  <SubTexture name="colorleft0000.png" x="687" y="4405"  width="480" height="626" frameX="-0" frameY="-7" frameWidth="488" frameHeight="634"/>
+  <SubTexture name="colorleft0001.png" x="687" y="4405"  width="480" height="626" frameX="-0" frameY="-7" frameWidth="488" frameHeight="634"/>
+  <SubTexture name="colorleft0002.png" x="687" y="4405"  width="480" height="626" frameX="-0" frameY="-7" frameWidth="488" frameHeight="634"/>
+  <SubTexture name="colorleft0003.png" x="4602" y="2490"  width="466" height="634" frameX="-22" frameY="-0" frameWidth="488" frameHeight="634"/>
+  <SubTexture name="colorleft0004.png" x="4602" y="2490"  width="466" height="634" frameX="-22" frameY="-0" frameWidth="488" frameHeight="634"/>
+  <SubTexture name="colorleft0005.png" x="4602" y="2490"  width="466" height="634" frameX="-22" frameY="-0" frameWidth="488" frameHeight="634"/>
+  <SubTexture name="colorleft0006.png" x="4602" y="2490"  width="466" height="634" frameX="-22" frameY="-0" frameWidth="488" frameHeight="634"/>
+  <SubTexture name="colorleft0007.png" x="4602" y="2490"  width="466" height="634" frameX="-22" frameY="-0" frameWidth="488" frameHeight="634"/>
+  <SubTexture name="colorleft0008.png" x="4602" y="2490"  width="466" height="634" frameX="-22" frameY="-0" frameWidth="488" frameHeight="634"/>
+  <SubTexture name="colorleft0009.png" x="4602" y="2490"  width="466" height="634" frameX="-22" frameY="-0" frameWidth="488" frameHeight="634"/>
+  <SubTexture name="colorleft0010.png" x="4602" y="2490"  width="466" height="634" frameX="-22" frameY="-0" frameWidth="488" frameHeight="634"/>
+  <SubTexture name="colorleft0011.png" x="4602" y="2490"  width="466" height="634" frameX="-22" frameY="-0" frameWidth="488" frameHeight="634"/>
+  <SubTexture name="colorleft0012.png" x="4602" y="2490"  width="466" height="634" frameX="-22" frameY="-0" frameWidth="488" frameHeight="634"/>
+  <SubTexture name="colorleft0013.png" x="4602" y="2490"  width="466" height="634" frameX="-22" frameY="-0" frameWidth="488" frameHeight="634"/>
+  <SubTexture name="colorleft0014.png" x="4602" y="2490"  width="466" height="634" frameX="-22" frameY="-0" frameWidth="488" frameHeight="634"/>
+  <SubTexture name="colorleft0015.png" x="4602" y="2490"  width="466" height="634" frameX="-22" frameY="-0" frameWidth="488" frameHeight="634"/>
+  <SubTexture name="colorleft0016.png" x="4602" y="2490"  width="466" height="634" frameX="-22" frameY="-0" frameWidth="488" frameHeight="634"/>
+  <SubTexture name="colorleft0017.png" x="4602" y="2490"  width="466" height="634" frameX="-22" frameY="-0" frameWidth="488" frameHeight="634"/>
+  <SubTexture name="colorleft0018.png" x="4602" y="2490"  width="466" height="634" frameX="-22" frameY="-0" frameWidth="488" frameHeight="634"/>
+  <SubTexture name="colorleft0019.png" x="4602" y="2490"  width="466" height="634" frameX="-22" frameY="-0" frameWidth="488" frameHeight="634"/>
+  <SubTexture name="colorright0000.png" x="4612" y="1674"  width="460" height="637" frameX="-29" frameY="-3" frameWidth="489" frameHeight="640"/>
+  <SubTexture name="colorright0001.png" x="4612" y="1674"  width="460" height="637" frameX="-29" frameY="-3" frameWidth="489" frameHeight="640"/>
+  <SubTexture name="colorright0002.png" x="4612" y="1674"  width="460" height="637" frameX="-29" frameY="-3" frameWidth="489" frameHeight="640"/>
+  <SubTexture name="colorright0003.png" x="4719" y="3781"  width="460" height="638" frameX="-0" frameY="-0" frameWidth="489" frameHeight="640"/>
+  <SubTexture name="colorright0004.png" x="4719" y="3781"  width="460" height="638" frameX="-0" frameY="-0" frameWidth="489" frameHeight="640"/>
+  <SubTexture name="colorright0005.png" x="4719" y="3781"  width="460" height="638" frameX="-0" frameY="-0" frameWidth="489" frameHeight="640"/>
+  <SubTexture name="colorright0006.png" x="4719" y="3781"  width="460" height="638" frameX="-0" frameY="-0" frameWidth="489" frameHeight="640"/>
+  <SubTexture name="colorright0007.png" x="4719" y="3781"  width="460" height="638" frameX="-0" frameY="-0" frameWidth="489" frameHeight="640"/>
+  <SubTexture name="colorright0008.png" x="4719" y="3781"  width="460" height="638" frameX="-0" frameY="-0" frameWidth="489" frameHeight="640"/>
+  <SubTexture name="colorright0009.png" x="4719" y="3781"  width="460" height="638" frameX="-0" frameY="-0" frameWidth="489" frameHeight="640"/>
+  <SubTexture name="colorright0010.png" x="4719" y="3781"  width="460" height="638" frameX="-0" frameY="-0" frameWidth="489" frameHeight="640"/>
+  <SubTexture name="colorright0011.png" x="4719" y="3781"  width="460" height="638" frameX="-0" frameY="-0" frameWidth="489" frameHeight="640"/>
+  <SubTexture name="colorright0012.png" x="4719" y="3781"  width="460" height="638" frameX="-0" frameY="-0" frameWidth="489" frameHeight="640"/>
+  <SubTexture name="colorright0013.png" x="4719" y="3781"  width="460" height="638" frameX="-0" frameY="-0" frameWidth="489" frameHeight="640"/>
+  <SubTexture name="colorright0014.png" x="4719" y="3781"  width="460" height="638" frameX="-0" frameY="-0" frameWidth="489" frameHeight="640"/>
+  <SubTexture name="colorright0015.png" x="4719" y="3781"  width="460" height="638" frameX="-0" frameY="-0" frameWidth="489" frameHeight="640"/>
+  <SubTexture name="colorright0016.png" x="4719" y="3781"  width="460" height="638" frameX="-0" frameY="-0" frameWidth="489" frameHeight="640"/>
+  <SubTexture name="colorright0017.png" x="4719" y="3781"  width="460" height="638" frameX="-0" frameY="-0" frameWidth="489" frameHeight="640"/>
+  <SubTexture name="colorright0018.png" x="4719" y="3781"  width="460" height="638" frameX="-0" frameY="-0" frameWidth="489" frameHeight="640"/>
+  <SubTexture name="colorright0019.png" x="4719" y="3781"  width="460" height="638" frameX="-0" frameY="-0" frameWidth="489" frameHeight="640"/>
+  <SubTexture name="colorup0000.png" x="4248" y="4337"  width="461" height="698" frameX="-0" frameY="-0" frameWidth="461" frameHeight="698"/>
+  <SubTexture name="colorup0001.png" x="4248" y="4337"  width="461" height="698" frameX="-0" frameY="-0" frameWidth="461" frameHeight="698"/>
+  <SubTexture name="colorup0002.png" x="4248" y="4337"  width="461" height="698" frameX="-0" frameY="-0" frameWidth="461" frameHeight="698"/>
+  <SubTexture name="colorup0003.png" x="5" y="4405" width="672" height="461" rotated="true"  frameX="-0" frameY="-24" frameWidth="461" frameHeight="698"/>
+  <SubTexture name="colorup0004.png" x="5" y="4405" width="672" height="461" rotated="true"  frameX="-0" frameY="-24" frameWidth="461" frameHeight="698"/>
+  <SubTexture name="colorup0005.png" x="5" y="4405" width="672" height="461" rotated="true"  frameX="-0" frameY="-24" frameWidth="461" frameHeight="698"/>
+  <SubTexture name="colorup0006.png" x="5" y="4405" width="672" height="461" rotated="true"  frameX="-0" frameY="-24" frameWidth="461" frameHeight="698"/>
+  <SubTexture name="colorup0007.png" x="5" y="4405" width="672" height="461" rotated="true"  frameX="-0" frameY="-24" frameWidth="461" frameHeight="698"/>
+  <SubTexture name="colorup0008.png" x="5" y="4405" width="672" height="461" rotated="true"  frameX="-0" frameY="-24" frameWidth="461" frameHeight="698"/>
+  <SubTexture name="colorup0009.png" x="5" y="4405" width="672" height="461" rotated="true"  frameX="-0" frameY="-24" frameWidth="461" frameHeight="698"/>
+  <SubTexture name="colorup0010.png" x="5" y="4405" width="672" height="461" rotated="true"  frameX="-0" frameY="-24" frameWidth="461" frameHeight="698"/>
+  <SubTexture name="colorup0011.png" x="5" y="4405" width="672" height="461" rotated="true"  frameX="-0" frameY="-24" frameWidth="461" frameHeight="698"/>
+  <SubTexture name="colorup0012.png" x="5" y="4405" width="672" height="461" rotated="true"  frameX="-0" frameY="-24" frameWidth="461" frameHeight="698"/>
+  <SubTexture name="colorup0013.png" x="5" y="4405" width="672" height="461" rotated="true"  frameX="-0" frameY="-24" frameWidth="461" frameHeight="698"/>
+  <SubTexture name="colorup0014.png" x="5" y="4405" width="672" height="461" rotated="true"  frameX="-0" frameY="-24" frameWidth="461" frameHeight="698"/>
+  <SubTexture name="colorup0015.png" x="5" y="4405" width="672" height="461" rotated="true"  frameX="-0" frameY="-24" frameWidth="461" frameHeight="698"/>
+  <SubTexture name="colorup0016.png" x="5" y="4405" width="672" height="461" rotated="true"  frameX="-0" frameY="-24" frameWidth="461" frameHeight="698"/>
+  <SubTexture name="colorup0017.png" x="5" y="4405" width="672" height="461" rotated="true"  frameX="-0" frameY="-24" frameWidth="461" frameHeight="698"/>
+  <SubTexture name="colorup0018.png" x="5" y="4405" width="672" height="461" rotated="true"  frameX="-0" frameY="-24" frameWidth="461" frameHeight="698"/>
+  <SubTexture name="colorup0019.png" x="5" y="4405" width="672" height="461" rotated="true"  frameX="-0" frameY="-24" frameWidth="461" frameHeight="698"/>
+  <SubTexture name="wings0000.png" x="4718" y="5"  width="481" height="532" frameX="-558" frameY="-1902" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0001.png" x="4718" y="5"  width="481" height="532" frameX="-558" frameY="-1902" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0002.png" x="3061" y="3313" width="432" height="486" rotated="true"  frameX="-553" frameY="-2031" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0003.png" x="3061" y="3313" width="432" height="486" rotated="true"  frameX="-553" frameY="-2031" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0004.png" x="2132" y="4872"  width="460" height="431" frameX="-565" frameY="-2008" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0005.png" x="2132" y="4872"  width="460" height="431" frameX="-565" frameY="-2008" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0006.png" x="2132" y="4872"  width="460" height="431" frameX="-565" frameY="-2008" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0007.png" x="2132" y="4872"  width="460" height="431" frameX="-565" frameY="-2008" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0008.png" x="482" y="5041"  width="462" height="431" frameX="-565" frameY="-2014" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0009.png" x="482" y="5041"  width="462" height="431" frameX="-565" frameY="-2014" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0010.png" x="2132" y="4872"  width="460" height="431" frameX="-565" frameY="-2008" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0011.png" x="2132" y="4872"  width="460" height="431" frameX="-565" frameY="-2008" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0012.png" x="1177" y="4713"  width="473" height="432" frameX="-558" frameY="-2023" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0013.png" x="1177" y="4713"  width="473" height="432" frameX="-558" frameY="-2023" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0014.png" x="1660" y="4713"  width="462" height="431" frameX="-565" frameY="-2014" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0015.png" x="1660" y="4713"  width="462" height="431" frameX="-565" frameY="-2014" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0016.png" x="4719" y="4943"  width="486" height="468" frameX="-553" frameY="-1996" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0017.png" x="4719" y="4943"  width="486" height="468" frameX="-553" frameY="-1996" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0018.png" x="4719" y="4429"  width="508" height="504" frameX="-546" frameY="-1941" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0019.png" x="4069" y="5" width="639" height="1012" rotated="true"  frameX="-288" frameY="-1806" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0020.png" x="1618" y="5" width="901" height="1390" rotated="true"  frameX="-81" frameY="-1587" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0021.png" x="1618" y="5" width="901" height="1390" rotated="true"  frameX="-81" frameY="-1587" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0022.png" x="1618" y="5" width="901" height="1390" rotated="true"  frameX="-81" frameY="-1587" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0023.png" x="2644" y="1320" width="744" height="1310" rotated="true"  frameX="-120" frameY="-1711" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0024.png" x="2644" y="1320" width="744" height="1310" rotated="true"  frameX="-120" frameY="-1711" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0025.png" x="2644" y="1320" width="744" height="1310" rotated="true"  frameX="-120" frameY="-1711" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0026.png" x="2644" y="1320" width="744" height="1310" rotated="true"  frameX="-120" frameY="-1711" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0027.png" x="3299" y="5" width="760" height="1275" rotated="true"  frameX="-142" frameY="-1703" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0028.png" x="3299" y="5" width="760" height="1275" rotated="true"  frameX="-142" frameY="-1703" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0029.png" x="3299" y="5" width="760" height="1275" rotated="true"  frameX="-142" frameY="-1703" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0030.png" x="3299" y="5" width="760" height="1275" rotated="true"  frameX="-142" frameY="-1703" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0031.png" x="3299" y="5" width="760" height="1275" rotated="true"  frameX="-142" frameY="-1703" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0032.png" x="2529" y="5" width="760" height="1305" rotated="true"  frameX="-124" frameY="-1706" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0033.png" x="2529" y="5" width="760" height="1305" rotated="true"  frameX="-124" frameY="-1706" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0034.png" x="2529" y="5" width="760" height="1305" rotated="true"  frameX="-124" frameY="-1706" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0035.png" x="2529" y="5" width="760" height="1305" rotated="true"  frameX="-124" frameY="-1706" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0036.png" x="5" y="3791"  width="1373" height="604" frameX="-105" frameY="-1865" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0037.png" x="5" y="3791"  width="1373" height="604" frameX="-105" frameY="-1865" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0038.png" x="5" y="3791"  width="1373" height="604" frameX="-105" frameY="-1865" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0039.png" x="4160" y="2724" width="432" height="1603" rotated="true"  frameX="-0" frameY="-2063" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0040.png" x="4160" y="2724" width="432" height="1603" rotated="true"  frameX="-0" frameY="-2063" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0041.png" x="4160" y="2724" width="432" height="1603" rotated="true"  frameX="-0" frameY="-2063" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0042.png" x="4171" y="1027" width="431" height="1453" rotated="true"  frameX="-74" frameY="-2015" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0043.png" x="4171" y="1027" width="431" height="1453" rotated="true"  frameX="-74" frameY="-2015" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0044.png" x="1618" y="1405"  width="1016" height="1050" frameX="-306" frameY="-1287" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0045.png" x="1618" y="1405"  width="1016" height="1050" frameX="-306" frameY="-1287" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0046.png" x="1618" y="1405"  width="1016" height="1050" frameX="-306" frameY="-1287" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0047.png" x="2032" y="2640"  width="1464" height="663" frameX="-60" frameY="-1134" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0048.png" x="2032" y="2640"  width="1464" height="663" frameX="-60" frameY="-1134" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0049.png" x="2032" y="2640"  width="1464" height="663" frameX="-60" frameY="-1134" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0050.png" x="2032" y="2640"  width="1464" height="663" frameX="-60" frameY="-1134" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0051.png" x="2032" y="2640"  width="1464" height="663" frameX="-60" frameY="-1134" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0052.png" x="2032" y="2640"  width="1464" height="663" frameX="-60" frameY="-1134" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0053.png" x="5" y="3119"  width="1443" height="662" frameX="-72" frameY="-1144" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0054.png" x="5" y="3119"  width="1443" height="662" frameX="-72" frameY="-1144" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0055.png" x="5" y="3119"  width="1443" height="662" frameX="-72" frameY="-1144" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0056.png" x="5" y="3119"  width="1443" height="662" frameX="-72" frameY="-1144" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0057.png" x="5" y="3119"  width="1443" height="662" frameX="-72" frameY="-1144" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0058.png" x="5" y="3119"  width="1443" height="662" frameX="-72" frameY="-1144" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0059.png" x="5" y="3119"  width="1443" height="662" frameX="-72" frameY="-1144" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0060.png" x="5" y="3119"  width="1443" height="662" frameX="-72" frameY="-1144" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0061.png" x="3506" y="1290" width="655" height="1424" rotated="true"  frameX="-82" frameY="-1158" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0062.png" x="3506" y="1290" width="655" height="1424" rotated="true"  frameX="-82" frameY="-1158" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0063.png" x="3506" y="1290" width="655" height="1424" rotated="true"  frameX="-82" frameY="-1158" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0064.png" x="3506" y="1290" width="655" height="1424" rotated="true"  frameX="-82" frameY="-1158" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0065.png" x="3506" y="1290" width="655" height="1424" rotated="true"  frameX="-82" frameY="-1158" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0066.png" x="3506" y="1290" width="655" height="1424" rotated="true"  frameX="-82" frameY="-1158" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0067.png" x="3506" y="1290" width="655" height="1424" rotated="true"  frameX="-82" frameY="-1158" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0068.png" x="3506" y="2724" width="644" height="1424" rotated="true"  frameX="-77" frameY="-1181" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0069.png" x="3506" y="2724" width="644" height="1424" rotated="true"  frameX="-77" frameY="-1181" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0070.png" x="3506" y="2724" width="644" height="1424" rotated="true"  frameX="-77" frameY="-1181" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0071.png" x="3506" y="2724" width="644" height="1424" rotated="true"  frameX="-77" frameY="-1181" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0072.png" x="1458" y="3313"  width="928" height="789" frameX="-338" frameY="-1250" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0073.png" x="1458" y="3313"  width="928" height="789" frameX="-338" frameY="-1250" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0074.png" x="2328" y="4165"  width="519" height="697" frameX="-513" frameY="-1397" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0075.png" x="2328" y="4165"  width="519" height="697" frameX="-513" frameY="-1397" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0076.png" x="3719" y="4337"  width="519" height="697" frameX="-538" frameY="-1397" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0077.png" x="3719" y="4337"  width="519" height="697" frameX="-538" frameY="-1397" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0078.png" x="3061" y="4158"  width="648" height="834" frameX="-442" frameY="-1301" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0079.png" x="3061" y="4158"  width="648" height="834" frameX="-442" frameY="-1301" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0080.png" x="2396" y="3313"  width="655" height="842" frameX="-470" frameY="-1298" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0081.png" x="2396" y="3313"  width="655" height="842" frameX="-470" frameY="-1298" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0082.png" x="1388" y="4112" width="930" height="591" rotated="true"  frameX="-490" frameY="-1155" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0083.png" x="1388" y="4112" width="930" height="591" rotated="true"  frameX="-490" frameY="-1155" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0084.png" x="5" y="2510" width="2017" height="599" rotated="true"  frameX="-479" frameY="-31" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0085.png" x="954" y="5155" width="652" height="253" rotated="true"  frameX="-665" frameY="-1087" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0086.png" x="5" y="5"  width="1603" height="2495" frameX="-0" frameY="-0" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0087.png" x="3256" y="5044" width="587" height="254" rotated="true"  frameX="-668" frameY="-977" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0088.png" x="5" y="5"  width="1603" height="2495" frameX="-0" frameY="-0" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0089.png" x="2602" y="5002" width="644" height="254" rotated="true"  frameX="-668" frameY="-910" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0090.png" x="5" y="5"  width="1603" height="2495" frameX="-0" frameY="-0" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0091.png" x="3853" y="5045" width="569" height="254" rotated="true"  frameX="-668" frameY="-1059" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0092.png" x="5" y="5"  width="1603" height="2495" frameX="-0" frameY="-0" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0093.png" x="3853" y="5045" width="569" height="254" rotated="true"  frameX="-668" frameY="-1059" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0094.png" x="5" y="5"  width="1603" height="2495" frameX="-0" frameY="-0" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0095.png" x="3853" y="5045" width="569" height="254" rotated="true"  frameX="-668" frameY="-1059" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0096.png" x="5" y="5"  width="1603" height="2495" frameX="-0" frameY="-0" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0097.png" x="3853" y="5045" width="569" height="254" rotated="true"  frameX="-668" frameY="-1059" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0098.png" x="5" y="5"  width="1603" height="2495" frameX="-0" frameY="-0" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0099.png" x="5" y="5"  width="1603" height="2495" frameX="-0" frameY="-0" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0100.png" x="5" y="5"  width="1603" height="2495" frameX="-0" frameY="-0" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0101.png" x="5" y="5"  width="1603" height="2495" frameX="-0" frameY="-0" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0102.png" x="5" y="5"  width="1603" height="2495" frameX="-0" frameY="-0" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0103.png" x="5" y="5"  width="1603" height="2495" frameX="-0" frameY="-0" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0104.png" x="5" y="5"  width="1603" height="2495" frameX="-0" frameY="-0" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0105.png" x="5" y="5"  width="1603" height="2495" frameX="-0" frameY="-0" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0106.png" x="5" y="5"  width="1603" height="2495" frameX="-0" frameY="-0" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0107.png" x="5" y="5"  width="1603" height="2495" frameX="-0" frameY="-0" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0108.png" x="5" y="5"  width="1603" height="2495" frameX="-0" frameY="-0" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0109.png" x="5" y="5"  width="1603" height="2495" frameX="-0" frameY="-0" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0110.png" x="5" y="5"  width="1603" height="2495" frameX="-0" frameY="-0" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0111.png" x="5" y="5"  width="1603" height="2495" frameX="-0" frameY="-0" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0112.png" x="5" y="5"  width="1603" height="2495" frameX="-0" frameY="-0" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0113.png" x="5" y="5"  width="1603" height="2495" frameX="-0" frameY="-0" frameWidth="1603" frameHeight="2495"/>
+  <SubTexture name="wings0114.png" x="5" y="5"  width="1603" height="2495" frameX="-0" frameY="-0" frameWidth="1603" frameHeight="2495"/>
+</TextureAtlas>

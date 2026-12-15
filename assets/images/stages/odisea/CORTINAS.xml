@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="CORTINAS.png" width="3673" height="2504">
+	<SubTexture name="abrir0000" x="0.99" y="0.99" width="1221.66" height="633.6" frameX="-0" frameY="-0" frameWidth="1221.66" frameHeight="633.6"/>
+	<SubTexture name="abrir0001" x="1225.62" y="1251.36" width="1220.67" height="627.66" frameX="-0" frameY="-0" frameWidth="1220.67" frameHeight="627.66"/>
+	<SubTexture name="abrir0002" x="1225.62" y="1251.36" width="1220.67" height="627.66" frameX="-0" frameY="-0" frameWidth="1220.67" frameHeight="627.66"/>
+	<SubTexture name="abrir0003" x="1225.62" y="1251.36" width="1220.67" height="627.66" frameX="-0" frameY="-0" frameWidth="1220.67" frameHeight="627.66"/>
+	<SubTexture name="abrir0004" x="1225.62" y="1251.36" width="1220.67" height="627.66" frameX="-0" frameY="-0" frameWidth="1220.67" frameHeight="627.66"/>
+	<SubTexture name="abrir0005" x="0.99" y="1268.19" width="1220.67" height="627.66" frameX="-0" frameY="-0" frameWidth="1220.67" frameHeight="627.66"/>
+	<SubTexture name="abrir0006" x="0.99" y="1268.19" width="1220.67" height="627.66" frameX="-0" frameY="-0" frameWidth="1220.67" frameHeight="627.66"/>
+	<SubTexture name="abrir0007" x="0.99" y="1268.19" width="1220.67" height="627.66" frameX="-0" frameY="-0" frameWidth="1220.67" frameHeight="627.66"/>
+	<SubTexture name="abrir0008" x="1225.62" y="0.99" width="1221.66" height="626.67" frameX="-0" frameY="-0" frameWidth="1221.66" frameHeight="626.67"/>
+	<SubTexture name="abrir0009" x="1225.62" y="0.99" width="1221.66" height="626.67" frameX="-0" frameY="-0" frameWidth="1221.66" frameHeight="626.67"/>
+	<SubTexture name="abrir0010" x="2450.25" y="0.99" width="1221.66" height="626.67" frameX="-0" frameY="-0" frameWidth="1221.66" frameHeight="626.67"/>
+	<SubTexture name="abrir0011" x="2450.25" y="0.99" width="1221.66" height="626.67" frameX="-0" frameY="-0" frameWidth="1221.66" frameHeight="626.67"/>
+	<SubTexture name="abrir0012" x="1224.6299999999999" y="1881.99" width="1219.68" height="620.73" frameX="-0" frameY="-0" frameWidth="1219.68" frameHeight="620.73"/>
+	<SubTexture name="abrir0013" x="1225.62" y="630.63" width="1221.66" height="617.76" frameX="-0" frameY="-0" frameWidth="1221.66" frameHeight="617.76"/>
+	<SubTexture name="abrir0014" x="1225.62" y="630.63" width="1221.66" height="617.76" frameX="-0" frameY="-0" frameWidth="1221.66" frameHeight="617.76"/>
+	<SubTexture name="abrir0015" x="1225.62" y="630.63" width="1221.66" height="617.76" frameX="-0" frameY="-0" frameWidth="1221.66" frameHeight="617.76"/>
+	<SubTexture name="cerrar0000" x="0.99" y="1898.82" width="1218.69" height="333.63" frameX="-0" frameY="-0" frameWidth="1218.69" frameHeight="333.63"/>
+	<SubTexture name="cerrar0001" x="0.99" y="1898.82" width="1218.69" height="333.63" frameX="-0" frameY="-0" frameWidth="1218.69" frameHeight="333.63"/>
+	<SubTexture name="cerrar0002" x="2449.2599999999998" y="1263.24" width="1220.67" height="530.64" frameX="-0" frameY="-0" frameWidth="1220.67" frameHeight="530.64"/>
+	<SubTexture name="cerrar0003" x="2449.2599999999998" y="1263.24" width="1220.67" height="530.64" frameX="-0" frameY="-0" frameWidth="1220.67" frameHeight="530.64"/>
+	<SubTexture name="cerrar0004" x="0.99" y="637.56" width="1221.66" height="627.66" frameX="-0" frameY="-0" frameWidth="1221.66" frameHeight="627.66"/>
+	<SubTexture name="cerrar0005" x="2450.25" y="630.63" width="1221.66" height="629.64" frameX="-0" frameY="-0" frameWidth="1221.66" frameHeight="629.64"/>
+	<SubTexture name="cerrar0006" x="2450.25" y="630.63" width="1221.66" height="629.64" frameX="-0" frameY="-0" frameWidth="1221.66" frameHeight="629.64"/>
+	<SubTexture name="cerrar0007" x="2449.2599999999998" y="1796.85" width="1220.67" height="627.66" frameX="-0" frameY="-0" frameWidth="1220.67" frameHeight="627.66"/>
+	<SubTexture name="cerrar0008" x="2449.2599999999998" y="1796.85" width="1220.67" height="627.66" frameX="-0" frameY="-0" frameWidth="1220.67" frameHeight="627.66"/>
+	<SubTexture name="cerrar0009" x="2449.2599999999998" y="1796.85" width="1220.67" height="627.66" frameX="-0" frameY="-0" frameWidth="1220.67" frameHeight="627.66"/>
+	<SubTexture name="cerrar0010" x="0.99" y="0.99" width="1221.66" height="633.6" frameX="-0" frameY="-0" frameWidth="1221.66" frameHeight="633.6"/>
+	<SubTexture name="cerrar0011" x="0.99" y="0.99" width="1221.66" height="633.6" frameX="-0" frameY="-0" frameWidth="1221.66" frameHeight="633.6"/>
+	<SubTexture name="cerrar0012" x="0.99" y="0.99" width="1221.66" height="633.6" frameX="-0" frameY="-0" frameWidth="1221.66" frameHeight="633.6"/>
+</TextureAtlas>

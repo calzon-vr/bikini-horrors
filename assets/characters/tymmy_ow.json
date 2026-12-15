@@ -1,0 +1,135 @@
+{
+    "animations": [
+        {
+            "loop": true,
+            "offsets": [
+                0,
+                0
+            ],
+            "anim": "idle",
+            "fps": 24,
+            "name": "idle",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                106,
+                218
+            ],
+            "anim": "singUP",
+            "fps": 24,
+            "name": "up",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                162,
+                100
+            ],
+            "anim": "singLEFT",
+            "fps": 24,
+            "name": "left",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                51,
+                107
+            ],
+            "anim": "singRIGHT",
+            "fps": 24,
+            "name": "right",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                128,
+                16
+            ],
+            "anim": "singDOWN",
+            "fps": 24,
+            "name": "down",
+            "indices": []
+        },
+        {
+            "loop": true,
+            "offsets": [
+                0,
+                0
+            ],
+            "anim": "idle-alt",
+            "fps": 24,
+            "name": "iALT",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                106,
+                218
+            ],
+            "anim": "singUP-alt",
+            "fps": 24,
+            "name": "uALT",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                162,
+                100
+            ],
+            "anim": "singLEFT-alt",
+            "fps": 24,
+            "name": "lALT",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                51,
+                107
+            ],
+            "anim": "singRIGHT-alt",
+            "fps": 24,
+            "name": "rALT",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                128,
+                16
+            ],
+            "anim": "singDOWN-alt",
+            "fps": 24,
+            "name": "dALT",
+            "indices": []
+        }
+    ],
+    "vocals_file": "",
+    "no_antialiasing": false,
+    "image": "characters/TPM/tymmyow",
+    "position": [
+        800,
+        -150
+    ],
+    "healthicon": "icon-tymmy",
+    "flip_x": false,
+    "healthbar_colors": [
+        248,
+        58,
+        80
+    ],
+    "camera_position": [
+        -160,
+        80
+    ],
+    "sing_duration": 4,
+    "scale": 1.0,
+    "_editor_isPlayer": false
+}

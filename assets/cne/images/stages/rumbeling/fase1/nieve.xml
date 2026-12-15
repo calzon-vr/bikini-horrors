@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Tex-Packer-EX v0.7.1 https://kitzsh.github.io/tex-packer-ex
+-->
+<TextureAtlas imagePath="nieve.png" width="4608" height="4389">
+  <SubTexture name="nieve_final instancia 10000" x="1" y="1467"  width="2052" height="1701" frameX="-98" frameY="-172" frameWidth="2670" frameHeight="1882"/>
+  <SubTexture name="nieve_final instancia 10001" x="1" y="1467"  width="2052" height="1701" frameX="-98" frameY="-172" frameWidth="2670" frameHeight="1882"/>
+  <SubTexture name="nieve_final instancia 10002" x="2517" y="1"  width="2090" height="1350" frameX="-99" frameY="-203" frameWidth="2670" frameHeight="1882"/>
+  <SubTexture name="nieve_final instancia 10003" x="2517" y="1"  width="2090" height="1350" frameX="-99" frameY="-203" frameWidth="2670" frameHeight="1882"/>
+  <SubTexture name="nieve_final instancia 10004" x="1" y="3170"  width="2013" height="1135" frameX="-6" frameY="-152" frameWidth="2670" frameHeight="1882"/>
+  <SubTexture name="nieve_final instancia 10005" x="1" y="3170"  width="2013" height="1135" frameX="-6" frameY="-152" frameWidth="2670" frameHeight="1882"/>
+  <SubTexture name="nieve_final instancia 10006" x="2055" y="2960"  width="2128" height="1428" frameX="-126" frameY="-6" frameWidth="2670" frameHeight="1882"/>
+  <SubTexture name="nieve_final instancia 10007" x="2055" y="2960"  width="2128" height="1428" frameX="-126" frameY="-6" frameWidth="2670" frameHeight="1882"/>
+  <SubTexture name="nieve_final instancia 10008" x="2055" y="1467"  width="2123" height="1491" frameX="-235" frameY="-38" frameWidth="2670" frameHeight="1882"/>
+  <SubTexture name="nieve_final instancia 10009" x="2055" y="1467"  width="2123" height="1491" frameX="-235" frameY="-38" frameWidth="2670" frameHeight="1882"/>
+  <SubTexture name="nieve_final instancia 10010" x="1" y="1"  width="2514" height="1464" frameX="-144" frameY="-33" frameWidth="2670" frameHeight="1882"/>
+  <SubTexture name="nieve_final instancia 10011" x="1" y="1"  width="2514" height="1464" frameX="-144" frameY="-33" frameWidth="2670" frameHeight="1882"/>
+</TextureAtlas>

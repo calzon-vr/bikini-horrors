@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="TAEIOUNNY_KENNY.png">
+  <SubTexture name="idle0000" x="0" y="0" width="218" height="481" frameX="0" frameY="0" frameWidth="218" frameHeight="481"/>
+  <SubTexture name="idle0001" x="0" y="0" width="218" height="481" frameX="0" frameY="0" frameWidth="218" frameHeight="481"/>
+  <SubTexture name="idle0002" x="0" y="0" width="218" height="481" frameX="0" frameY="0" frameWidth="218" frameHeight="481"/>
+  <SubTexture name="idle0003" x="432" y="0" width="216" height="474" frameX="0" frameY="0" frameWidth="216" frameHeight="474"/>
+  <SubTexture name="idle0004" x="648" y="0" width="214" height="468" frameX="0" frameY="0" frameWidth="214" frameHeight="468"/>
+  <SubTexture name="idle0005" x="648" y="468" width="213" height="461" frameX="-1" frameY="0" frameWidth="218" frameHeight="481"/>
+  <SubTexture name="idle0006" x="218" y="0" width="214" height="481" frameX="-1" frameY="0" frameWidth="218" frameHeight="481"/>
+  <SubTexture name="idle0007" x="218" y="0" width="214" height="481" frameX="-1" frameY="0" frameWidth="218" frameHeight="481"/>
+</TextureAtlas>

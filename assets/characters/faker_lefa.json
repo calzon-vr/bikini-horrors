@@ -1,0 +1,102 @@
+{
+    "animations": [
+        {
+            "loop": false,
+            "offsets": [
+                -88,
+                -105
+            ],
+            "anim": "idle",
+            "fps": 24,
+            "name": "idle",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -18,
+                -31
+            ],
+            "anim": "singUP",
+            "fps": 24,
+            "name": "up",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -22,
+                -100
+            ],
+            "anim": "singLEFT",
+            "fps": 24,
+            "name": "left",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -181,
+                -106
+            ],
+            "anim": "singRIGHT",
+            "fps": 24,
+            "name": "right",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -2,
+                -122
+            ],
+            "anim": "singDOWN",
+            "fps": 24,
+            "name": "down",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -97,
+                -105
+            ],
+            "anim": "talk",
+            "fps": 24,
+            "name": "voiceline",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -18,
+                317
+            ],
+            "anim": "die",
+            "fps": 24,
+            "name": "die",
+            "indices": []
+        }
+    ],
+    "vocals_file": "",
+    "no_antialiasing": false,
+    "image": "characters/lefa/micuerpoymilefa",
+    "position": [
+        0,
+        0
+    ],
+    "healthicon": "icon-faker",
+    "flip_x": false,
+    "healthbar_colors": [
+        255,
+        252,
+        0
+    ],
+    "camera_position": [
+        0,
+        200
+    ],
+    "sing_duration": 4,
+    "scale": 0.875,
+    "_editor_isPlayer": false
+}

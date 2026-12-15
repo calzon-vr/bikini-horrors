@@ -1,0 +1,18 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="bite/Juan_bite" isPlayer="true" icon="icon" color="#BEE12E" holdTime="6.1" holdNoteAnim="true">
+	<anim name="idle" anim="Idle" loop="true"/>
+	<anim name="singUP" anim="Up" y="1"/>
+	<anim name="singLEFT" anim="Right"/>
+	<anim name="singRIGHT" anim="Left"/>
+	<anim name="singDOWN" anim="Down" y="1"/>
+	<anim name="ChicoReaction" anim="ChicoReaction"/>
+	<anim name="DialogueChicoEnd" anim="DialogueChicoEnd"/>
+	<anim name="FlyOff" anim="FlyOff" y="2"/>
+	<anim name="GaryPause" anim="GaryPause" y="2"/>
+	<anim name="Outro" anim="Outro" y="1"/>
+	<anim name="Scream" anim="Scream" loop="true"/>
+	<anim name="singDOWNmiss" anim="MDown"/>
+	<anim name="singUPmiss" anim="MUp"/>
+	<anim name="singRIGHTmiss" anim="MLeft"/>
+	<anim name="singLEFTmiss" anim="MRight"/>
+</character>

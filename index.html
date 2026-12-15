@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BIKINI HORRORS ONLINE</title>
+<link rel="icon" href="assets/images/icons/icon-tummy.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="ui">
+    <!-- title -->
+    <section id="scr-title" class="screen">
+      <div class="bg-stack"></div>
+      <div class="title-block">
+        <h1 class="logo"><span class="l1">BIKINI</span> <span class="l2">HORRORS</span><br><span class="l3">ONLINE</span></h1>
+        <p class="press blink">PRESS ENTER OR CLICK</p>
+      </div>
+      <p class="footnote" id="boot-status">Loading…</p>
+    </section>
+    <!-- main menu -->
+    <section id="scr-main" class="screen hidden">
+      <div class="bg-stack"></div>
+      <div class="menu-logo"><span class="l1">BIKINI</span> <span class="l2">HORRORS</span> <span class="l3">ONLINE</span></div>
+      <nav class="menu-items" id="main-items">
+        <button data-act="play">PLAY</button>
+        <button data-act="multiplayer">MULTIPLAYER</button>
+        <button data-act="settings">SETTINGS</button>
+        <button data-act="credits">CREDITS</button>
+      </nav>
+      <p class="footnote">Psych Engine 1.0.4 · web port · ↑↓ / ENTER</p>
+    </section>
+    <!-- song select (solo + host) -->
+    <section id="scr-freeplay" class="screen hidden">
+      <div class="bg-stack"></div>
+      <div class="panel freeplay">
+        <h2 class="scr-title" id="fp-title">FREEPLAY</h2>
+        <ul id="fp-list" class="song-list"></ul>
+        <div class="fp-info"><span id="fp-score">PERSONAL BEST: 0</span></div>
+        <p class="hint" id="fp-hint">↑↓ select · ENTER play · ESC back</p>
+      </div>
+    </section>
+    <!-- loading -->
+    <section id="scr-loading" class="screen hidden">
+      <div class="bg-stack"></div>
+      <div class="loading-box"><p id="load-text">LOADING…</p><div class="bar"><div id="load-bar"></div></div><p class="hint" id="load-sub"></p></div>
+    </section>
+    <!-- settings -->
+    <section id="scr-settings" class="screen hidden">
+      <div class="bg-stack dim"></div>
+      <div class="panel settings"><h2 class="scr-title">SETTINGS</h2><ul id="set-list" class="opt-list"></ul>
+        <p class="hint">↑↓ select · ←→ change · ENTER rebind key · ESC back</p></div>
+    </section>
+    <!-- credits -->
+    <section id="scr-credits" class="screen hidden">
+      <div class="bg-stack dim"></div>
+      <div class="panel credits"><h2 class="scr-title">CREDITS</h2><div id="cred-list"></div><p class="hint">ESC back</p></div>
+    </section>
+    <!-- online lobby -->
+    <section id="scr-online" class="screen hidden">
+      <div class="bg-stack dim"></div>
+      <div class="panel online">
+        <h2 class="scr-title">MULTIPLAYER</h2>
+        <div id="on-home">
+          <label class="field">YOUR NAME <input id="on-name" maxlength="16" autocomplete="off" spellcheck="false"></label>
+          <nav class="menu-items small" id="on-items">
+            <button data-act="create">CREATE ROOM</button>
+            <button data-act="join">JOIN ROOM</button>
+            <button data-act="back">BACK</button>
+          </nav>
+        </div>
+        <div id="on-join" class="hidden">
+          <label class="field">ROOM CODE <input id="on-code" maxlength="8" autocomplete="off" spellcheck="false" placeholder="ABC123"></label>
+          <div class="row"><button class="btn" id="on-join-go">JOIN</button><button class="btn ghost" id="on-join-back">BACK</button></div>
+        </div>
+        <div id="on-room" class="hidden">
+          <div class="code-box"><span class="code-label">CODE</span><span id="on-roomcode">------</span><button class="btn small" id="on-copy">COPY</button></div>
+          <p id="on-status" class="status">…</p>
+          <div id="on-players" class="players"></div>
+          <div id="on-roles" class="hidden"><p class="sub">CHOOSE YOUR SIDE</p>
+            <div class="roles"><button class="role" data-role="opponent">OPPONENT <span class="cnt" id="role-c-opponent">0/1</span></button><button class="role" data-role="player">PLAYER <span class="cnt" id="role-c-player">0/1</span></button><button class="role" data-role="random">RANDOM <span class="cnt" id="role-c-random">0/2</span></button></div>
+            <p id="on-roles-who" class="hint"></p></div>
+          <div id="on-songpick" class="hidden"><p class="sub">CHOOSE A SONG</p><ul id="on-songs" class="song-list compact"></ul>
+            <div class="row"><button class="btn" id="on-start" disabled>START</button></div></div>
+          <p id="on-wait" class="sub hidden">The host is choosing the song…</p>
+          <div class="row"><button class="btn ghost" id="on-leave">LEAVE ROOM</button></div>
+        </div>
+        <p id="on-error" class="error hidden"></p>
+      </div>
+    </section>
+    <!-- results -->
+    <section id="scr-results" class="screen hidden">
+      <div class="bg-stack dim"></div>
+      <div class="panel results">
+        <h2 class="scr-title" id="res-title">RESULTS</h2>
+        <p id="res-song" class="sub"></p>
+        <div class="res-grid" id="res-grid"></div>
+        <p id="res-note" class="status"></p>
+        <div class="row" id="res-actions"><button class="btn" id="res-rematch">REMATCH</button><button class="btn ghost" id="res-change">CHANGE SONG</button><button class="btn ghost" id="res-leave">LEAVE</button></div>
+      </div>
+    </section>
+    <!-- in-game overlays -->
+    <div id="ov-pause" class="overlay hidden"><div class="pause-box"><h2 id="pause-song"></h2><nav class="menu-items small" id="pause-items"><button data-act="resume">RESUME</button><button data-act="restart">RESTART SONG</button><button data-act="exit">EXIT TO MENU</button></nav></div></div>
+    <div id="ov-online-hud" class="hidden"><div class="vs"><div class="me"><b id="hud-me-name">YOU</b><span id="hud-me-score">0</span></div><div class="mid">VS</div><div class="op"><b id="hud-op-name">RIVAL</b><span id="hud-op-score">0</span></div></div><p id="hud-op-extra"></p></div>
+    <div id="ov-online-quit" class="overlay hidden"><div class="pause-box"><h2>YOU CAN'T PAUSE IN MULTIPLAYER</h2><p class="sub">The song keeps playing. Quit the match?</p><nav class="menu-items small" id="quit-items"><button data-act="no">KEEP PLAYING</button><button data-act="yes">QUIT</button></nav></div></div>
+    <div id="toast" class="toast hidden"></div>
+    <div id="sync-count" class="hidden"></div>
+  </div>
+</div>
+<script src="vendor/fengari-web.js"></script>
+<script src="vendor/peerjs.min.js"></script>
+<script type="module" src="js/game.js"></script>
+<script>
+// Opened by double-clicking index.html (file://): browsers block the game's modules, audio and textures there.
+if (location.protocol === 'file:') {
+  var box = document.createElement('div');
+  box.id = 'file-warning';
+  box.innerHTML = '<h2>CAN\'T RUN BY DOUBLE-CLICKING INDEX.HTML</h2>' +
+    '<p>Browsers block the game files when <b>index.html</b> is opened directly from disk.</p>' +
+    '<p><b>On Windows:</b> close this tab and double-click <b>PLAY.bat</b> (in the same folder).</p>' +
+    '<p><b>Online:</b> upload it to GitHub Pages (see README.md) and open the https://…github.io/… address.</p>';
+  document.body.appendChild(box);
+}
+</script>
+</body>
+</html>

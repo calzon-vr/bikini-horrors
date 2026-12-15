@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="bite/Bobby" icon="icon" color="#BEE12E" holdTime="6.1" holdNoteAnim="true">
+	<anim name="idle" anim="Idle" loop="true"/>
+	<anim name="singUP" anim="Up" x="-8" y="54"/>
+	<anim name="singLEFT" anim="Left" x="94" y="7"/>
+	<anim name="singRIGHT" anim="Right" x="20" y="-15"/>
+	<anim name="singDOWN" anim="Down" x="32" y="-37"/>
+</character>

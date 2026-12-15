@@ -1,0 +1,28 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/funny/" name="funny" zoom="0.6">
+	<girlfriend x="1184" y="561"/>
+	<sprite type="none" sprite="online_bob_heaven" name="heaven"/>
+	<sprite type="none" sprite="online_bobbg" name="bg"/>
+	<sprite type="none" sprite="online_bob_floor" name="floor"/>
+	<sprite x="614" sprite="truck" y="238" scale="0.5" name="truck"/>
+	<sprite x="1275" sprite="wawaluigi" y="525" type="none" scale="0.6" name="wawaluigi">
+		<anim x="0" loop="true" y="0" fps="24" anim="wawaluigiidle" type="loop" name="idle"/>
+		<anim x="211.4" loop="true" y="60.9" fps="24" anim="wawaluigiattack" type="loop" name="attack"/>
+		<anim x="-8.45" loop="true" y="39.15" fps="24" anim="wawaluigilaugh" type="loop" name="laugh"/>
+	</sprite>
+	<sprite x="890" sprite="wawario" y="777" scale="0.61" name="wawario">
+		<anim x="0" loop="true" y="0" fps="24" anim="wawarioidle" type="loop" name="idle"/>
+		<anim x="16" loop="true" y="108.6" fps="24" anim="wawarioattack" type="loop" name="attack"/>
+		<anim x="-2.55" loop="true" y="5.45" fps="24" anim="wawariolaugh" type="loop" name="laugh"/>
+	</sprite>
+	<sprite x="493" sprite="online_bob_cartel" y="985" type="none" name="sign"/>
+	<dad scale="1.12" x="535" y="758"/>
+	<boyfriend scale="0.78" x="1864.66" y="911"/>
+	<sprite sprite="mic" name="mic" scale="0.61" x="683" y="1102"/>
+	<sprite sprite="lightsout" name="lightsout"/>
+	<sprite x="536" blend="overlay" sprite="spot" y="831" name="spot1"/>
+	<sprite x="1721" blend="overlay" sprite="spot" y="847" name="spot2"/>
+	<sprite x="-322" sprite="bigbob" y="-41" type="loop" scale="0.66" name="bigbob">
+		<anim x="0" loop="true" y="0" fps="24" anim="idle" type="loop" name="idle"/>
+	</sprite>
+</stage>

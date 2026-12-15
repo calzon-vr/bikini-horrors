@@ -1,0 +1,80 @@
+{
+    "animations": [
+        {
+            "loop": false,
+            "offsets": [
+                -252,
+                -157
+            ],
+            "anim": "idle",
+            "fps": 24,
+            "name": "idle",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -252,
+                -157
+            ],
+            "anim": "singUP",
+            "fps": 24,
+            "name": "up",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -252,
+                -157
+            ],
+            "anim": "singLEFT",
+            "fps": 24,
+            "name": "left",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -252,
+                -157
+            ],
+            "anim": "singRIGHT",
+            "fps": 24,
+            "name": "right",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -252,
+                -157
+            ],
+            "anim": "singDOWN",
+            "fps": 24,
+            "name": "down",
+            "indices": []
+        }
+    ],
+    "vocals_file": "",
+    "no_antialiasing": false,
+    "image": "characters/odisea/mamapitufo",
+    "position": [
+        -300,
+        -160
+    ],
+    "healthicon": "icon-spongeovanni",
+    "flip_x": false,
+    "healthbar_colors": [
+        255,
+        218,
+        85
+    ],
+    "camera_position": [
+        0,
+        170
+    ],
+    "sing_duration": 4,
+    "scale": 1.25,
+    "_editor_isPlayer": false
+}

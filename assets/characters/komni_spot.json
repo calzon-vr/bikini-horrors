@@ -1,0 +1,80 @@
+{
+    "animations": [
+        {
+            "loop": false,
+            "offsets": [
+                -1,
+                0
+            ],
+            "anim": "idle",
+            "fps": 24,
+            "name": "idle",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                20,
+                40
+            ],
+            "anim": "singUP",
+            "fps": 24,
+            "name": "up",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                98,
+                7
+            ],
+            "anim": "singLEFT",
+            "fps": 24,
+            "name": "left",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                54,
+                -9
+            ],
+            "anim": "singRIGHT",
+            "fps": 24,
+            "name": "right",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -6,
+                -78
+            ],
+            "anim": "singDOWN",
+            "fps": 24,
+            "name": "down",
+            "indices": []
+        }
+    ],
+    "vocals_file": "",
+    "no_antialiasing": false,
+    "image": "characters/geometry/Komnipov",
+    "position": [
+        0,
+        0
+    ],
+    "healthicon": "icon-komni",
+    "flip_x": false,
+    "healthbar_colors": [
+        0,
+        255,
+        216
+    ],
+    "camera_position": [
+        -200,
+        0
+    ],
+    "sing_duration": 4,
+    "scale": 1.0,
+    "_editor_isPlayer": true
+}

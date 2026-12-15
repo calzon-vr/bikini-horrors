@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Heroic Packer v0.1.4 BETA https://heroicpacker.heroeyad.dev/
+-->
+<TextureAtlas imagePath="trueno_left.png" width="2435" height="4619" spritePadding="3" borderPadding="1">
+	<SubTexture name="trueno1 instancia 10000" x="1267" y="1" width="1167" height="1765" frameX="-167" frameY="-26" frameWidth="1283" frameHeight="1778"/>
+	<SubTexture name="trueno1 instancia 10001" x="1267" y="1" width="1167" height="1765" frameX="-167" frameY="-26" frameWidth="1283" frameHeight="1778"/>
+	<SubTexture name="trueno1 instancia 10002" x="1219" y="1769" width="1212" height="1542" frameX="-118" frameY="-3" frameWidth="1283" frameHeight="1778"/>
+	<SubTexture name="trueno1 instancia 10003" x="1219" y="1769" width="1212" height="1542" frameX="-118" frameY="-3" frameWidth="1283" frameHeight="1778"/>
+	<SubTexture name="trueno1 instancia 10004" x="1" y="1" width="1263" height="1659" frameX="-67" frameY="-14" frameWidth="1283" frameHeight="1778"/>
+	<SubTexture name="trueno1 instancia 10005" x="1" y="1" width="1263" height="1659" frameX="-67" frameY="-14" frameWidth="1283" frameHeight="1778"/>
+	<SubTexture name="trueno1 instancia 10006" x="1" y="1663" width="1215" height="1638" frameX="-8" frameY="-29" frameWidth="1283" frameHeight="1778"/>
+	<SubTexture name="trueno1 instancia 10007" x="1" y="1663" width="1215" height="1638" frameX="-8" frameY="-29" frameWidth="1283" frameHeight="1778"/>
+	<SubTexture name="trueno1 instancia 10008" x="1" y="3304" width="1126" height="1314" frameX="-16" frameY="-75" frameWidth="1283" frameHeight="1778"/>
+	<SubTexture name="trueno1 instancia 10009" x="1" y="3304" width="1126" height="1314" frameX="-16" frameY="-75" frameWidth="1283" frameHeight="1778"/>
+	<SubTexture name="trueno1 instancia 10010" x="1130" y="3314" width="1065" height="1292" frameX="-57" frameY="-92" frameWidth="1283" frameHeight="1778"/>
+	<SubTexture name="trueno1 instancia 10011" x="1130" y="3314" width="1065" height="1292" frameX="-57" frameY="-92" frameWidth="1283" frameHeight="1778"/>
+	<SubTexture name="trueno1 instancia 10012" x="1130" y="3304" width="1" height="1" frameX="-1076" frameY="-724" frameWidth="1283" frameHeight="1778"/>
+	<SubTexture name="trueno1 instancia 10013" x="1130" y="3304" width="1" height="1" frameX="-1076" frameY="-724" frameWidth="1283" frameHeight="1778"/>
+</TextureAtlas>

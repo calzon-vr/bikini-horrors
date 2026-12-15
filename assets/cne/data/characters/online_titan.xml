@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="-80" y="-100" sprite="funny/titan_bob" scale="0.55" camx="60" camy="70" icon="icon-titan" color="#ff1c49">
+	<anim name="idle" anim="idle" loop="true"/>
+	<anim name="singUP" anim="up" x="-29.64" y="285.82"/>
+	<anim name="singLEFT" anim="left" x="459.64" y="204.82"/>
+	<anim name="singRIGHT" anim="right" x="57.82" y="-107.73"/>
+	<anim name="singDOWN" anim="down" x="-111.73" y="-180.91"/>
+</character>

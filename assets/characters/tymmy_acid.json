@@ -1,0 +1,80 @@
+{
+    "animations": [
+        {
+            "loop": true,
+            "offsets": [
+                0,
+                0
+            ],
+            "anim": "idle",
+            "fps": 24,
+            "name": "idle",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -38,
+                217
+            ],
+            "anim": "singUP",
+            "fps": 24,
+            "name": "up",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                262,
+                38
+            ],
+            "anim": "singLEFT",
+            "fps": 24,
+            "name": "left",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -64,
+                35
+            ],
+            "anim": "singRIGHT",
+            "fps": 24,
+            "name": "right",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -78,
+                -131
+            ],
+            "anim": "singDOWN",
+            "fps": 24,
+            "name": "down",
+            "indices": []
+        }
+    ],
+    "vocals_file": "",
+    "no_antialiasing": false,
+    "image": "characters/TPM/tymmyacid",
+    "position": [
+        600,
+        -280
+    ],
+    "healthicon": "icon-tymmy",
+    "flip_x": false,
+    "healthbar_colors": [
+        248,
+        58,
+        80
+    ],
+    "camera_position": [
+        50,
+        170
+    ],
+    "sing_duration": 4,
+    "scale": 1.0,
+    "_editor_isPlayer": false
+}

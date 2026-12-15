@@ -1,0 +1,124 @@
+{
+    "animations": [
+        {
+            "loop": false,
+            "offsets": [
+                -192,
+                -108
+            ],
+            "anim": "idle",
+            "fps": 24,
+            "name": "idle",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -192,
+                -108
+            ],
+            "anim": "singUP",
+            "fps": 24,
+            "name": "up",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -192,
+                -108
+            ],
+            "anim": "singLEFT",
+            "fps": 24,
+            "name": "left",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -192,
+                -108
+            ],
+            "anim": "singRIGHT",
+            "fps": 24,
+            "name": "right",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -192,
+                -108
+            ],
+            "anim": "singDOWN",
+            "fps": 24,
+            "name": "down",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -192,
+                -108
+            ],
+            "anim": "singUPmiss",
+            "fps": 24,
+            "name": "umiss",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -192,
+                -108
+            ],
+            "anim": "singLEFTmiss",
+            "fps": 24,
+            "name": "lmiss",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -192,
+                -108
+            ],
+            "anim": "singRIGHTmiss",
+            "fps": 24,
+            "name": "rmiss",
+            "indices": []
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -192,
+                -108
+            ],
+            "anim": "singDOWNmiss",
+            "fps": 24,
+            "name": "dmiss",
+            "indices": []
+        }
+    ],
+    "vocals_file": "",
+    "no_antialiasing": false,
+    "image": "characters/odisea/cobalea",
+    "position": [
+        800,
+        700
+    ],
+    "healthicon": "icon-cobalea",
+    "flip_x": true,
+    "healthbar_colors": [
+        255,
+        218,
+        85
+    ],
+    "camera_position": [
+        90,
+        70
+    ],
+    "sing_duration": 4,
+    "scale": 1.25,
+    "_editor_isPlayer": true
+}

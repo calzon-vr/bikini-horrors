@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="40" sprite="who/bob/final" camx="-110" camy="110" icon="icon-matasuegrasreal" color="#FFCE00">
+	<anim name="idle" anim="idle" x="-17" y="10" loop="true"/>
+	<anim name="singLEFT" anim="left" x="39.22" y="25.49"/>
+	<anim name="singDOWN" anim="down" x="-24.83" y="-51.7"/>
+	<anim name="singRIGHT" anim="right" x="-26.62" y="-8.42"/>
+	<anim name="singUP" anim="up" x="2.58" y="39.92"/>
+</character>

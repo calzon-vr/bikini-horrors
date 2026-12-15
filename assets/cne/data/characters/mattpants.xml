@@ -1,0 +1,17 @@
+<!DOCTYPE codename-engine-character>
+<character x="550" y="170" sprite="rempalago/mattpants" camx="30" camy="-70" icon="icon-mattbob" color="#FF8E00" holdTime="6.1">
+	<anim name="idle" anim="idle"/>
+	<anim name="singUP" anim="up" x="-20" y="290"/>
+	<anim name="singLEFT" anim="left" x="1" y="62"/>
+	<anim name="singRIGHT" anim="right" x="-95" y="70.8"/>
+	<anim name="singDOWN" anim="down" x="-48.85" y="144"/>
+	<anim name="transform" anim="transform" x="14" y="44"/>
+	<anim name="idle-alt" anim="ALTidle" x="-6" y="73"/>
+	<anim name="singUP-alt" anim="ALTup" x="-74" y="258"/>
+	<anim name="singDOWN-alt" anim="ALTdown" x="-18" y="35"/>
+	<anim name="singLEFT-alt" anim="ALTleft" x="16" y="204"/>
+	<anim name="singRIGHT-alt" anim="ALTright" x="-60" y="233"/>
+	<anim name="defeat" anim="defeat" x="30" y="-11" loop="true"/>
+	<anim name="sacudelo" anim="sacudelo" x="32" y="-44" loop="true"/>
+	<anim name="getup" anim="getup" x="3" y="26"/>
+</character>

@@ -1,0 +1,15 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/geometry/" name="kek" zoom="0.3">
+	<sprite x="-3987" scroll="0.3" sprite="1/skybox" y="-1999" type="none" scale="0.5" name="sky"/>
+	<sprite x="-3986" scroll="0.35" sprite="1/far_clouds" y="-2018" type="none" scale="0.5" name="sprite_4"/>
+	<sprite x="-3900" scroll="0.35" sprite="1/sun" y="-2018" type="none" scale="0.5" name="sprite_4"/>
+	<sprite x="-3968" scroll="0.38" sprite="1/far_trees" y="-1948" type="none" scale="0.5" name="sprite_5"/>
+	<sprite x="-3937" scroll="0.4" sprite="1/near_clouds" y="-1977" type="none" scale="0.5" name="sprite_6"/>
+	<sprite x="-3913" scroll="0.4" sprite="1/middle_trees" y="-1960" type="none" scale="0.5" name="sprite_8"/>
+	<sprite x="-3917" scroll="0.43" sprite="1/near_trees" y="-1988" type="none" scale="0.5" name="sprite_7"/>
+	<sprite x="-4080" sprite="1/platform" y="-2553" type="none" scale="0.65" name="platform"/>
+	<boyfriend x="470" y="-70"/>
+	<sprite x="-780" y="-300" scale="1.2" sprite="bg" type="none" name="glow"/>
+	<dad x="-870" y="-180"/>
+	<girlfriend/>
+</stage>

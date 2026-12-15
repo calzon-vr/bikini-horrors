@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="daimago.png" width="8190" height="5765">
+	<SubTexture name="idle0000" x="3794" y="3721" width="1783" height="1796" frameX="-2074" frameY="-2330" frameWidth="7789" frameHeight="4172"/>
+	<SubTexture name="idle0001" x="3794" y="3721" width="1783" height="1796" frameX="-2074" frameY="-2330" frameWidth="7789" frameHeight="4172"/>
+	<SubTexture name="idle0002" x="3794" y="3721" width="1783" height="1796" frameX="-2074" frameY="-2330" frameWidth="7789" frameHeight="4172"/>
+	<SubTexture name="idle0003" x="6476" y="1770" width="1706" height="1739" frameX="-2074" frameY="-2387" frameWidth="7789" frameHeight="4172"/>
+	<SubTexture name="idle0004" x="6476" y="1770" width="1706" height="1739" frameX="-2074" frameY="-2387" frameWidth="7789" frameHeight="4172"/>
+	<SubTexture name="idle0005" x="6476" y="1770" width="1706" height="1739" frameX="-2074" frameY="-2387" frameWidth="7789" frameHeight="4172"/>
+	<SubTexture name="idle0006" x="6476" y="1" width="1713" height="1768" frameX="-2074" frameY="-2358" frameWidth="7789" frameHeight="4172"/>
+	<SubTexture name="idle0007" x="6476" y="1" width="1713" height="1768" frameX="-2074" frameY="-2358" frameWidth="7789" frameHeight="4172"/>
+	<SubTexture name="idle0008" x="6476" y="1" width="1713" height="1768" frameX="-2074" frameY="-2358" frameWidth="7789" frameHeight="4172"/>
+	<SubTexture name="left0000" x="4660" y="1" width="1815" height="1861" rotated="true" frameX="-1894" frameY="-2342" frameWidth="7789" frameHeight="4172"/>
+	<SubTexture name="left0001" x="4660" y="1" width="1815" height="1861" rotated="true" frameX="-1894" frameY="-2342" frameWidth="7789" frameHeight="4172"/>
+	<SubTexture name="left0002" x="4660" y="1863" width="1815" height="1857" rotated="true" frameX="-1904" frameY="-2342" frameWidth="7789" frameHeight="4172"/>
+	<SubTexture name="left0003" x="4660" y="1863" width="1815" height="1857" rotated="true" frameX="-1904" frameY="-2342" frameWidth="7789" frameHeight="4172"/>
+	<SubTexture name="up0000" x="1" y="2014" width="1997" height="1902" rotated="true" frameX="-2038" frameY="-2175" frameWidth="7789" frameHeight="4172"/>
+	<SubTexture name="up0001" x="1" y="2014" width="1997" height="1902" rotated="true" frameX="-2038" frameY="-2175" frameWidth="7789" frameHeight="4172"/>
+	<SubTexture name="up0002" x="1" y="3917" width="1896" height="1847" frameX="-2044" frameY="-2325" frameWidth="7789" frameHeight="4172"/>
+	<SubTexture name="up0003" x="1" y="3917" width="1896" height="1847" frameX="-2044" frameY="-2325" frameWidth="7789" frameHeight="4172"/>
+	<SubTexture name="down0000" x="1" y="1" width="1518" height="2012" rotated="true" frameX="-2082" frameY="-2583" frameWidth="7789" frameHeight="4172"/>
+	<SubTexture name="down0001" x="1" y="1" width="1518" height="2012" rotated="true" frameX="-2082" frameY="-2583" frameWidth="7789" frameHeight="4172"/>
+	<SubTexture name="down0002" x="1520" y="1" width="1633" height="2005" rotated="true" frameX="-2081" frameY="-2487" frameWidth="7789" frameHeight="4172"/>
+	<SubTexture name="down0003" x="1520" y="1" width="1633" height="2005" rotated="true" frameX="-2081" frameY="-2487" frameWidth="7789" frameHeight="4172"/>
+	<SubTexture name="right0000" x="1898" y="3917" width="1895" height="1715" frameX="-2102" frameY="-2411" frameWidth="7789" frameHeight="4172"/>
+	<SubTexture name="right0001" x="1898" y="3917" width="1895" height="1715" frameX="-2102" frameY="-2411" frameWidth="7789" frameHeight="4172"/>
+	<SubTexture name="right0002" x="6476" y="3510" width="1710" height="1701" rotated="true" frameX="-2079" frameY="-2416" frameWidth="7789" frameHeight="4172"/>
+	<SubTexture name="right0003" x="6476" y="3510" width="1710" height="1701" rotated="true" frameX="-2079" frameY="-2416" frameWidth="7789" frameHeight="4172"/>
+	<SubTexture name="lanzar0000" x="3154" y="1" width="1505" height="1984" frameX="-71" frameY="-0" frameWidth="1579" frameHeight="1984"/>
+	<SubTexture name="lanzar0001" x="3154" y="1" width="1505" height="1984" frameX="-71" frameY="-0" frameWidth="1579" frameHeight="1984"/>
+	<SubTexture name="lanzar0002" x="1999" y="2007" width="1972" height="1579" rotated="true" frameX="-0" frameY="-4" frameWidth="1579" frameHeight="1984"/>
+	<SubTexture name="lanzar0003" x="1999" y="2007" width="1972" height="1579" rotated="true" frameX="-0" frameY="-4" frameWidth="1579" frameHeight="1984"/>
+	<SubTexture name="lanzar0004" x="1999" y="2007" width="1972" height="1579" rotated="true" frameX="-0" frameY="-4" frameWidth="1579" frameHeight="1984"/>
+	<SubTexture name="lanzar0005" x="1999" y="2007" width="1972" height="1579" rotated="true" frameX="-0" frameY="-4" frameWidth="1579" frameHeight="1984"/>
+</TextureAtlas>

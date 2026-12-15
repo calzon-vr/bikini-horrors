@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Tex-Packer-EX v0.7.1 https://kitzsh.github.io/tex-packer-ex
+-->
+<TextureAtlas imagePath="pakmabg.png" width="1633" height="3978">
+  <SubTexture name="pakma0000" x="1" y="1991"  width="1631" height="1986" frameX="-0" frameY="-0" frameWidth="1631" frameHeight="1988"/>
+  <SubTexture name="pakma0001" x="1" y="1991"  width="1631" height="1986" frameX="-0" frameY="-0" frameWidth="1631" frameHeight="1988"/>
+  <SubTexture name="pakma0002" x="1" y="1"  width="1630" height="1988" frameX="-0" frameY="-0" frameWidth="1631" frameHeight="1988"/>
+  <SubTexture name="pakma0003" x="1" y="1"  width="1630" height="1988" frameX="-0" frameY="-0" frameWidth="1631" frameHeight="1988"/>
+</TextureAtlas>
